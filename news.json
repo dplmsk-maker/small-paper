@@ -51,7 +51,7 @@
    "day": "2026-12-25",
    "at": "2026-12-25T11:14:00Z",
    "n": 1,
-   "place": "War",
+   "place": "Ukraine",
    "line": "The Christmas truce is mostly holding despite some attacks",
    "why": "The 48-hour pause ends tonight. Ukraine and European leaders want it to last longer, but Russia has not answered.",
    "links": [
@@ -64,22 +64,24 @@
      "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
     }
    ],
-   "group": "ukraine"
+   "group": "ukraine",
+   "main": true
   },
   {
    "day": "2026-12-25",
    "at": "2026-12-25T11:14:00Z",
    "n": 2,
    "place": "Bangladesh",
-   "line": "A former leader plans to go home despite a death sentence",
-   "why": "Sheikh Hasina fled to India in 2024 after big protests. Officials say they will arrest her if she comes back.",
+   "line": "Bangladesh's ex-leader plans to return and risks arrest",
+   "why": "Sheikh Hasina fled to India in 2024 after big protests. A court sentenced her to death, and officials say they will arrest her.",
    "links": [
     {
      "name": "3News",
      "url": "https://3news.com/news/world/sheikh-hasina-return-bangladesh-death-sentence"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": true
   },
   {
    "day": "2026-12-25",
@@ -94,13 +96,14 @@
      "url": "https://www.clickorlando.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
    "at": "2026-12-24T23:48:00Z",
    "n": 1,
-   "place": "War",
+   "place": "Ukraine",
    "line": "Russia and Ukraine blame each other for breaking a truce",
    "why": "The 48-hour Christmas pause in fighting began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
    "links": [
@@ -113,7 +116,8 @@
      "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
     }
    ],
-   "group": "ukraine"
+   "group": "ukraine",
+   "main": true
   },
   {
    "day": "2026-12-24",
@@ -132,7 +136,8 @@
      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": true
   },
   {
    "day": "2026-12-24",
@@ -147,7 +152,8 @@
      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
@@ -166,7 +172,8 @@
      "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
@@ -181,7 +188,8 @@
      "url": "https://news.un.org/en/story/2026/12/1169065"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
@@ -200,7 +208,8 @@
      "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
@@ -215,7 +224,8 @@
      "url": "https://www.dawn.com/news/2053409/hezbollah-blocks-beirut-roads-for-hours"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
@@ -234,7 +244,8 @@
      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-24",
@@ -253,14 +264,15 @@
      "url": "https://www.nacionale.com/en/articles/is-christmas-eve-supermoon-biggest-supermoon-2026-how-big-uk"
     }
    ],
-   "group": "world"
+   "group": "world",
+   "main": false
   },
   {
    "day": "2026-12-25",
    "at": "2026-12-25T11:36:00Z",
    "n": 4,
    "group": "ukraine",
-   "place": "Kyiv",
+   "place": "Ukraine",
    "line": "About 2,100 buildings in Kyiv have no heating",
    "why": "Russian attacks on December 22 and 23 damaged the heating system. Repairs may take five to seven days.",
    "links": [
@@ -272,14 +284,15 @@
      "name": "Ukrainska Pravda via MY.UA",
      "url": "https://my.ua/en/news/cluster/2026-12-25-kyiv-sets-up-emergency-support-hubs-as-2100-apartment-blocks-remain-without-heating"
     }
-   ]
+   ],
+   "main": false
   },
   {
    "day": "2026-12-24",
    "at": "2026-12-24T23:48:00Z",
    "n": 10,
    "group": "ukraine",
-   "place": "War",
+   "place": "Ukraine",
    "line": "Ukraine got back 251 bodies, believed to be its soldiers",
    "why": "Russia got 22 bodies in return. Experts in Ukraine will now find out who the dead are.",
    "links": [
@@ -291,14 +304,15 @@
      "name": "TheJournal.ie",
      "url": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/"
     }
-   ]
+   ],
+   "main": false
   },
   {
    "day": "2026-12-24",
    "at": "2026-12-24T23:48:00Z",
    "n": 11,
    "group": "ukraine",
-   "place": "Corruption",
+   "place": "Ukraine",
    "line": "Three people are charged over money to protect power sites",
    "why": "Investigators say they planned to steal money meant to shield power sites near Kyiv from attacks. A court has not decided yet.",
    "links": [
@@ -306,7 +320,8 @@
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/"
     }
-   ]
+   ],
+   "main": false
   }
  ]
 }
