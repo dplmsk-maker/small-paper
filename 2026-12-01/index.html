@@ -20,12 +20,13 @@ html,dialog,dialog *{touch-action:pan-x pan-y} /* no zoom from taps or pinching 
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
 main{max-width:960px;margin:auto;padding:clamp(20px,3vw,34px) clamp(20px,4vw,32px) 24px;overflow-x:clip;touch-action:pan-y}
 h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
-header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:22px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:16px}
 h1{white-space:nowrap}h1 a{color:inherit;text-decoration:none}
-#when{color:var(--dim);font-size:16px;text-align:right}
-#tick{display:flex;align-items:center;gap:12px;width:100%;height:44px;padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
+#stats{min-height:44px;margin:-10px -12px -10px 0;padding:0 12px;border:0;background:none;color:var(--dim);font:400 16px Inter,system-ui,sans-serif;cursor:pointer}
+@media(hover:hover){#stats:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}}
+#tick{display:flex;align-items:center;width:100%;height:44px;padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
 #tick b,#board b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
-#line{flex:1;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),#0000)}
+#line{flex:1;overflow:hidden;white-space:nowrap}
 #line div{display:inline-flex;animation:run var(--time) linear infinite}
 #line span{padding-right:30px}
 @keyframes run{to{transform:translateX(-50%)}}
@@ -48,7 +49,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #line .move{color:var(--ink)}
 #all span::first-letter{text-transform:uppercase}
 @media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
-#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:26px 0 16px;padding:4px 0;background:var(--bg)}
+#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:16px 0 8px;padding:4px 0;background:var(--bg)}
 h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days>button,#cal header button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
 #pick{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}
@@ -68,15 +69,15 @@ h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-
 #view{position:relative}
 #view.moving{overflow-y:clip}
 #view .out{position:absolute;inset:0 0 auto}
-.sum{margin:0 0 30px;font-size:18px;line-height:1.55}
-.sum:has(+.picks){margin-bottom:14px}
-.picks{margin:0 0 26px;font-size:16px}
+.sum{margin:0 0 20px;font-size:18px;line-height:1.55}
+.when{margin:0 0 6px;line-height:1.3;color:var(--dim);font-size:15px}
+.picks{padding-top:8px;border-top:1px solid var(--line);font-size:16px}
 .picks p{display:grid;grid-template-columns:152px minmax(0,1fr);gap:0 12px;margin:0}
-.picks a,.picks span{padding:3px 0}
+.picks a,.picks span{padding:2px 0}
 .picks a{overflow:hidden;color:inherit;white-space:nowrap;text-overflow:ellipsis;text-decoration-color:var(--dim);text-decoration-thickness:1px;text-underline-offset:3px}
-.picks span{color:var(--dim)}
+.picks span{color:var(--dim);white-space:nowrap}
 @media(hover:hover){.picks a:hover{text-decoration-color:currentColor}}
-summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:9px 0;cursor:pointer;list-style:none}
+summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:7px 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary{scroll-margin-top:72px}
 summary span{color:var(--dim);font-size:16px}
@@ -105,23 +106,23 @@ summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
-@media(max-width:600px){main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-top:14px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
-header{padding-bottom:14px}h1{font-size:22px}#when{font-size:14px}
-#tick{height:40px;font-size:14.5px}
+@media(max-width:600px){main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-top:12px;padding-bottom:calc(54px + env(safe-area-inset-bottom))}
+header{padding-bottom:10px}h1{font-size:22px}#stats{font-size:15px}.when{margin-bottom:4px;font-size:13.5px}
+#tick{height:38px;font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 /* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
-#view{flex:1;display:flex;margin-top:20px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}h2{font-size:17px}
-.sum{margin-bottom:auto;padding-bottom:20px;font-size:15px;line-height:1.5}
-.sum:has(+.picks){margin-bottom:8px;padding:0}.picks{margin-bottom:auto;padding-bottom:10px;font-size:14.5px}.picks p{grid-template-columns:122px minmax(0,1fr);gap:0 8px}.picks span{font-size:14px}
-summary{grid-template-columns:122px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
+#view{flex:1;display:flex;margin-top:12px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}h2{font-size:17px}
+.sum{margin-bottom:auto;padding-bottom:12px;font-size:15px;line-height:1.45}
+.picks{padding-top:4px;font-size:14.5px;line-height:1.45}.picks a,.picks span{padding:1px 0}.picks p{grid-template-columns:124px minmax(0,1fr);gap:0 8px}.picks span{font-size:14px;letter-spacing:-.01em}
+summary{grid-template-columns:124px minmax(0,1fr) auto;gap:0 8px;padding:5.5px 0}
 summary span{font-size:14px}summary b{font-size:15.5px}
 .more{padding-left:0;font-size:15px}.more a{font-size:15px}
 #cal{width:100%;margin:auto 0 0;padding:12px 12px calc(16px + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:18px 18px 0 0}#grid{min-height:300px}
 #board{width:100%;height:100%;max-height:none;margin:0;padding:10px 20px 28px;border:0;border-radius:0}#all{columns:1}}
-@media(max-width:380px){summary{grid-template-columns:108px minmax(0,1fr) auto}summary span{font-size:13px}summary b{font-size:15px}}
+@media(max-width:380px){summary{grid-template-columns:110px minmax(0,1fr) auto;padding:5px 0}.picks p{grid-template-columns:110px minmax(0,1fr)}.picks{font-size:14px}summary span,.picks span{font-size:13px}summary b{font-size:15px}}
 </style></head><body><main>
-<header><h1><a href="../">Small Paper</a></h1><span id="when" role="status"></span></header>
-<button id="tick" type="button" aria-label="Show all numbers" aria-haspopup="dialog" hidden><span id="line" aria-hidden="true"></span><span aria-hidden="true">All</span></button>
+<header><h1><a href="../">Small Paper</a></h1><button id="stats" type="button" aria-haspopup="dialog" hidden>Stats</button></header>
+<button id="tick" type="button" aria-label="Show all numbers" aria-haspopup="dialog" hidden><span id="line" aria-hidden="true"></span></button>
 <dialog id="board" aria-labelledby="title"><header><h1 id="title">All numbers</h1><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
 <p id="asof"></p><div id="all"></div></dialog>
 <p id="msg" hidden></p>
@@ -135,12 +136,13 @@ summary span{font-size:14px}summary b{font-size:15.5px}
 <h2 id="month" aria-live="polite">All days</h2>
 <button id="newer" type="button" aria-label="Month after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
 </header><div id="grid"><a href="../2026-12-26/" aria-label="26 December 2026">26</a><a href="../2026-12-25/" aria-label="25 December 2026">25</a><a href="../2026-12-24/" aria-label="24 December 2026">24</a><a href="../2026-12-23/" aria-label="23 December 2026">23</a><a href="../2026-12-22/" aria-label="22 December 2026">22</a><a href="../2026-12-21/" aria-label="21 December 2026">21</a><a href="../2026-12-20/" aria-label="20 December 2026">20</a><a href="../2026-12-19/" aria-label="19 December 2026">19</a><a href="../2026-12-18/" aria-label="18 December 2026">18</a><a href="../2026-12-17/" aria-label="17 December 2026">17</a><a href="../2026-12-16/" aria-label="16 December 2026">16</a><a href="../2026-12-15/" aria-label="15 December 2026">15</a><a href="../2026-12-14/" aria-label="14 December 2026">14</a><a href="../2026-12-13/" aria-label="13 December 2026">13</a><a href="../2026-12-12/" aria-label="12 December 2026">12</a><a href="../2026-12-11/" aria-label="11 December 2026">11</a><a href="../2026-12-10/" aria-label="10 December 2026">10</a><a href="../2026-12-09/" aria-label="9 December 2026">9</a><a href="../2026-12-08/" aria-label="8 December 2026">8</a><a href="../2026-12-07/" aria-label="7 December 2026">7</a><a href="../2026-12-06/" aria-label="6 December 2026">6</a><a href="../2026-12-05/" aria-label="5 December 2026">5</a><a href="../2026-12-04/" aria-label="4 December 2026">4</a><a href="../2026-12-03/" aria-label="3 December 2026">3</a><a href="../2026-12-02/" aria-label="2 December 2026">2</a><a href="../2026-12-01/" aria-label="1 December 2026">1</a><a href="../2026-11-30/" aria-label="30 November 2026">30</a><a href="../2026-11-29/" aria-label="29 November 2026">29</a><a href="../2026-11-28/" aria-label="28 November 2026">28</a><a href="../2026-11-27/" aria-label="27 November 2026">27</a><a href="../2026-11-26/" aria-label="26 November 2026">26</a></div></dialog>
-<div id="view" data-day="2026-12-01"><section><p class="sum">A heavy start to December. Russia strikes Kyiv in the middle of the day with missiles and drones, and six people die in the region. Fighting in Yemen has pushed 370,000 people from their homes. A US strike on a boat in the Caribbean kills six. A study says climate change made this El Niño 6.5 times more likely. Anthropic slows down its next AI model to work on safety. And in DR Congo, 200 volunteers start to test a vaccine against Ebola.</p><div class="picks"><p><span>Video of the day</span><a href="https://www.youtube.com/watch?v=jhK-WTUajYY" target="_blank" rel="noopener" title="FRANCE 24">New Ebola vaccine is tested</a></p><p><span>Music of the day</span><a href="https://www.youtube.com/watch?v=aCgw8J7p890" target="_blank" rel="noopener">Show Me the Way, Papa Wemba</a></p></div><details class="main" data-id="2026-12-01Fighting in Yemen has driven 370,000 people from home" name="2026-12-01"><summary><span>Main in the world</span><b>370,000 flee in Yemen</b></summary><div class="more"><p class="line">Fighting in Yemen has driven 370,000 people from home</p><p>The number comes from the World Food Programme. The Houthis also hit a gas station in Saudi Arabia.</p><a href="https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000" target="_blank" rel="noopener">Al Jazeera</a></div></details><details class="main" data-id="2026-12-01A daytime attack on Kyiv and its region killed six people" name="2026-12-01"><summary><span>Main in Ukraine</span><b>Daytime strike on Kyiv</b></summary><div class="more"><p class="line">A daytime attack on Kyiv and its region killed six people</p><p>Russia used 40 missiles and nearly 100 drones, Zelenskyy said. One more person died in Zaporizhzhia.</p><a href="https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv" target="_blank" rel="noopener">Al Jazeera</a></div></details><details class="main" data-id="2026-12-01Anthropic delays its next AI model by at least six weeks" name="2026-12-01"><summary><span>Main on AI</span><b>Anthropic slows down</b></summary><div class="more"><p class="line">Anthropic delays its next AI model by at least six weeks</p><p>Its boss says safety and security need more work. More than 100 people move to safety jobs.</p><a href="https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/" target="_blank" rel="noopener">Android Authority</a></div></details><details class="main" data-id="2026-12-01Study: warming made this El Niño 6.5 times more likely" name="2026-12-01"><summary><span>Main on Climate</span><b>Warming fed El Niño</b></summary><div class="more"><p class="line">Study: warming made this El Niño 6.5 times more likely</p><p>The study also says it is 0.61°C stronger. Other experts ask for caution.</p><a href="https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely" target="_blank" rel="noopener">Carbon Brief</a></div></details><details class="rest" data-id="2026-12-01rest" name="2026-12-01"><summary><span>Other news</span><b>3 stories</b></summary><div><details data-id="2026-12-01A US strike on a boat in the Caribbean killed six people" name="2026-12-01rest"><summary><b>US strike on boat kills six</b></summary><div class="more"><p class="line">A US strike on a boat in the Caribbean killed six people</p><p>The US says the boat carried drugs but gave no evidence. Such strikes have killed at least 246 people.</p><a href="https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea" target="_blank" rel="noopener">Al Jazeera</a></div></details><details data-id="2026-12-01Villagers in northeast India protest against a giant dam" name="2026-12-01rest"><summary><b>Indian villagers fight a dam</b></summary><div class="more"><p class="line">Villagers in northeast India protest against a giant dam</p><p>They say it would flood at least 27 villages. The government says it will prevent floods.</p><a href="https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan" target="_blank" rel="noopener">Al Jazeera</a></div></details><details data-id="2026-12-01A vaccine against the new Ebola strain is being tested" name="2026-12-01rest"><summary><b>Ebola vaccine test starts</b></summary><div class="more"><p class="line">A vaccine against the new Ebola strain is being tested</p><p>The trial in Ituri will include 200 volunteers. Results may come in early 2027.</p><a href="https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak" target="_blank" rel="noopener">Euronews</a></div></details></div></details></section></div>
+<div id="view" data-day="2026-12-01"><section><p class="when" data-at="2026-12-25T15:20:00Z">Updated 25 December</p><p class="sum">A heavy start to December. Russia strikes Kyiv in the middle of the day with missiles and drones, and six people die in the region. Fighting in Yemen has pushed 370,000 people from their homes. A US strike on a boat in the Caribbean kills six. A study says climate change made this El Niño 6.5 times more likely. Anthropic slows down its next AI model to work on safety. And in DR Congo, 200 volunteers start to test a vaccine against Ebola.</p><details class="main" data-id="2026-12-01Fighting in Yemen has driven 370,000 people from home" name="2026-12-01"><summary><span>Main in the world</span><b>370,000 flee in Yemen</b></summary><div class="more"><p class="line">Fighting in Yemen has driven 370,000 people from home</p><p>The number comes from the World Food Programme. The Houthis also hit a gas station in Saudi Arabia.</p><a href="https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000" target="_blank" rel="noopener">Al Jazeera</a></div></details><details class="main" data-id="2026-12-01A daytime attack on Kyiv and its region killed six people" name="2026-12-01"><summary><span>Main in Ukraine</span><b>Daytime strike on Kyiv</b></summary><div class="more"><p class="line">A daytime attack on Kyiv and its region killed six people</p><p>Russia used 40 missiles and nearly 100 drones, Zelenskyy said. One more person died in Zaporizhzhia.</p><a href="https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv" target="_blank" rel="noopener">Al Jazeera</a></div></details><details class="main" data-id="2026-12-01Anthropic delays its next AI model by at least six weeks" name="2026-12-01"><summary><span>Main on AI</span><b>Anthropic slows down</b></summary><div class="more"><p class="line">Anthropic delays its next AI model by at least six weeks</p><p>Its boss says safety and security need more work. More than 100 people move to safety jobs.</p><a href="https://www.androidauthority.com/anthropic-claude-model-delay-six-weeks-3741590/" target="_blank" rel="noopener">Android Authority</a></div></details><details class="main" data-id="2026-12-01Study: warming made this El Niño 6.5 times more likely" name="2026-12-01"><summary><span>Main on Climate</span><b>Warming fed El Niño</b></summary><div class="more"><p class="line">Study: warming made this El Niño 6.5 times more likely</p><p>The study also says it is 0.61°C stronger. Other experts ask for caution.</p><a href="https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely" target="_blank" rel="noopener">Carbon Brief</a></div></details><details class="rest" data-id="2026-12-01rest" name="2026-12-01"><summary><span>Other news</span><b>3 stories</b></summary><div><details data-id="2026-12-01A US strike on a boat in the Caribbean killed six people" name="2026-12-01rest"><summary><b>US strike on boat kills six</b></summary><div class="more"><p class="line">A US strike on a boat in the Caribbean killed six people</p><p>The US says the boat carried drugs but gave no evidence. Such strikes have killed at least 246 people.</p><a href="https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea" target="_blank" rel="noopener">Al Jazeera</a></div></details><details data-id="2026-12-01Villagers in northeast India protest against a giant dam" name="2026-12-01rest"><summary><b>Indian villagers fight a dam</b></summary><div class="more"><p class="line">Villagers in northeast India protest against a giant dam</p><p>They say it would flood at least 27 villages. The government says it will prevent floods.</p><a href="https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan" target="_blank" rel="noopener">Al Jazeera</a></div></details><details data-id="2026-12-01A vaccine against the new Ebola strain is being tested" name="2026-12-01rest"><summary><b>Ebola vaccine test starts</b></summary><div class="more"><p class="line">A vaccine against the new Ebola strain is being tested</p><p>The trial in Ituri will include 200 volunteers. Results may come in early 2027.</p><a href="https://www.euronews.com/2026/12/01/vaccine-trials-begin-against-ebola-strain-behind-dr-congos-worst-outbreak" target="_blank" rel="noopener">Euronews</a></div></details></div></details><div class="picks"><p><span>Video of the day</span><a href="https://www.youtube.com/watch?v=jhK-WTUajYY" target="_blank" rel="noopener" title="FRANCE 24">New Ebola vaccine is tested</a></p><p><span>Music of the day</span><a href="https://www.youtube.com/watch?v=aCgw8J7p890" target="_blank" rel="noopener">Show Me the Way, Papa Wemba</a></p><p><span>Release of the day</span><a href="https://www.netflix.com/title/81696435" target="_blank" rel="noopener" title="Netflix">Trinity, series</a></p></div></section></div>
 </main><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
-// Picks: {"2026-12-25":{video:{title,by,url}, music:{title,url}}}, two links under the paragraph.
+// Updated: {"2026-12-25":"<ISO time>"}, when the page of that day last changed. It stands above the paragraph.
+// Picks: {"2026-12-25":{video:{title,by,url}, music:{title,url}, release:{title,by,url}}}, three links under the other lines.
 // Tomorrow: {day:"2026-12-26", text:"<paragraph>", items:[stories without day and at]}, what is expected. It is the page after today until that day has news of its own.
 // short: the story in a few words. The page shows it until the reader opens the story.
 // Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url, move:"up"|"down", was}]}. move: compared with the previous value, was; left out when there is none or it is the same. An item with auto:"war-day" gets its value from warDay().
@@ -157,7 +159,7 @@ const dayName=k=>{const n=new Date(),near=i=>key(new Date(n.getFullYear(),n.getM
   return name+", "+c+" "+d.toLocaleDateString("en-GB",{month:"short"})+(a===n.getFullYear()?"":" "+a)};
 const date=(k,o)=>new Date(k+"T12:00").toLocaleDateString("en-GB",o);
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));
-  return m<2?"Updated just now":m<60?`Updated ${m} minutes ago`:m<120?"Updated 1 hour ago":m<2880?`Updated ${Math.floor(m/60)} hours ago`:`Updated ${Math.floor(m/1440)} days ago`};
+  return m<2?"Updated just now":m<60?`Updated ${m} minutes ago`:m<120?"Updated 1 hour ago":m<2880?`Updated ${Math.floor(m/60)} hours ago`:"Updated "+new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"long"})};
 // Stories are shown as text only, never as HTML, and only https links are kept.
 const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:MAIN.some(([g])=>g===x.group)?x.group:"world",main:x.main===true,place:str(x.place),line:str(x.line),short:str(x.short),why:str(x.why),
   links:(Array.isArray(x.links)?x.links:[]).filter(l=>/^https:\/\//.test(l?.url)).map(l=>({name:str(l.name)||"Source",url:l.url}))}))
@@ -170,22 +172,23 @@ const story=(x,label)=>{
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
 const section=([k,list])=>{const s=el("section"),used=new Set;
+  const t=str(updated?.[k])||list.reduce((a,x)=>x.at>a?x.at:a,"");if(t){const p=el("p",ago(t));p.className="when";p.dataset.at=t;s.append(p)}
   const text=str(k===ahead?tomorrow.text:days?.[k]);if(text){const p=el("p",text);p.className="sum";s.append(p)}
-  const box=el("div");box.className="picks";
-  for(const[kind,name]of[["video","Video of the day"],["music","Music of the day"]]){
-    const x=picks?.[k]?.[kind];if(!str(x?.title)||!/^https:\/\//.test(x.url))continue;
-    const p=el("p"),a=el("a",str(x.title));a.href=x.url;a.target="_blank";a.rel="noopener";if(str(x.by))a.title=str(x.by);p.append(el("span",name),a);box.append(p)}
-  if(box.children.length)s.append(box);
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);s.append(story(x,name))}}
   const rest=list.filter(x=>!used.has(x)).map(x=>story(x));
   if(rest.length){
     const d=el("details"),h=el("summary"),items=el("div");d.className="rest";d.dataset.id=k+"rest";d.setAttribute("name",k);
     h.append(el("span",k===ahead?"Also expected":used.size?"Other news":"News"),el("b",rest.length+(k===ahead?"":rest.length===1?" story":" stories")));items.append(...rest);d.append(h,items);s.append(d)}
+  const box=el("div");box.className="picks";
+  for(const[kind,name]of[["video","Video of the day"],["music","Music of the day"],["release","Release of the day"]]){
+    const x=picks?.[k]?.[kind];if(!str(x?.title)||!/^https:\/\//.test(x.url))continue;
+    const p=el("p"),a=el("a",str(x.title));a.href=x.url;a.target="_blank";a.rel="noopener";if(str(x.by))a.title=str(x.by);p.append(el("span",name),a);box.append(p)}
+  if(box.children.length)s.append(box);
   return s};
 let want=first; // the day to stay on; empty: always the newest day with news
-let last="",stories=[],days={},picks={},tomorrow=null,ahead="",list=[],at=0; // list: [day, its stories], newest first; at: the day on screen; ahead: the day that is only expected, always first in the list
+let stories=[],days={},updated={},picks={},tomorrow=null,ahead="",list=[],at=0; // list: [day, its stories], newest first; at: the day on screen; ahead: the day that is only expected, always first in the list
 const newest=()=>ahead?1:0; // the place of the newest day with news
-const head=()=>{$("when").textContent=last?ago(last):""};
+const head=()=>document.querySelectorAll(".when").forEach(p=>p.textContent=ago(p.dataset.at));
 // When a long row above folds, the row just opened must not slide out of sight.
 $("view").addEventListener("click",e=>{
   const s=e.target.closest("summary");
@@ -202,11 +205,10 @@ const show=raw=>{
   if(next.length){ahead=tomorrow.day;list.unshift([ahead,next])}
   at=list.findIndex(([k])=>k===want);if(at<0)at=list.length?newest():0;
   const open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
-  last=stories.reduce((a,x)=>x.at>a?x.at:a,"");
   peek=drag=null;$("view").className="";$("view").replaceChildren(...list.slice(at,at+1).map(section));
   document.querySelectorAll("details").forEach(d=>d.open=open.has(d.dataset.id));
   $("msg").hidden=!!stories.length;$("msg").textContent="No news yet. The next update will appear here.";
-  label();head();
+  label();
 };
 // Days sit side by side: older ones to the left. GAP is the space between two of them while they move.
 const GAP=40,MOVE={duration:280,easing:"cubic-bezier(.3,.7,.2,1)"};
@@ -256,8 +258,8 @@ const showStats=x=>{
   const mixed=[],lists=[...groups.values()];for(let n=0;mixed.length<items.length;n++)for(const a of lists)if(a[n])mixed.push(a[n]);
   const run=el("div");run.style.setProperty("--time",items.length*4+"s");
   for(const i of[...mixed,...mixed]){const e=el("span",i.label[0].toUpperCase()+i.label.slice(1)+" ");e.append(el("b",i.value));if(i.move)e.append(move(i));run.append(e)}
-  $("line").replaceChildren(run);$("tick").hidden=false};
-$("tick").addEventListener("click",()=>{$("asof").textContent=stats?.at?ago(stats.at):"";$("board").showModal()});
+  $("line").replaceChildren(run);$("tick").hidden=$("stats").hidden=false};
+for(const b of[$("stats"),$("tick")])b.addEventListener("click",()=>{$("asof").textContent=stats?.at?ago(stats.at):"";$("board").showModal()});
 $("shut").addEventListener("click",()=>$("board").close());
 for(const d of[$("board"),$("cal")])d.addEventListener("click",e=>{if(e.target===d){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
 // The calendar shows one month. Days without news can't be chosen.
@@ -318,12 +320,12 @@ setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;show
     if(!db){clearTimeout(t);return fail()}
     db.collection("stories").orderBy("day","desc").limit(MAX).onSnapshot(
       q=>{if(q.metadata?.fromCache&&!q.docs.length)return;clearTimeout(t);show(q.docs.map(d=>d.data()))},()=>{clearTimeout(t);fail()});
-    db.doc("stats/days").onSnapshot(d=>{if(d.exists){days=d.data().days;if(stories.length)show(stories)}},()=>{});
+    db.doc("stats/days").onSnapshot(d=>{if(d.exists){({days,updated}=d.data());if(stories.length)show(stories)}},()=>{});
     db.doc("stats/picks").onSnapshot(d=>{if(d.exists){picks=d.data().picks;if(stories.length)show(stories)}},()=>{});
     db.doc("stats/tomorrow").onSnapshot(d=>{if(d.exists){tomorrow=d.data();if(stories.length)show(stories)}},()=>{});
     db.doc("stats/latest").onSnapshot(d=>{if(d.exists)showStats(d.data())},()=>{});
   }else{
-    const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();days=j.days;picks=j.picks||{};tomorrow=j.tomorrow;show(j.stories);showStats(j.stats);
+    const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();days=j.days;updated=j.updated;picks=j.picks||{};tomorrow=j.tomorrow;show(j.stories);showStats(j.stats);
   }
 })().catch(fail);
 }

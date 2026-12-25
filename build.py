@@ -5,9 +5,10 @@ Every page has its news in the HTML, so search engines can read it without runni
 """
 import json
 import re
-from datetime import date
+from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 SITE = "https://dplmsk-maker.github.io/small-paper/"
 HERE = Path(__file__).parent
@@ -27,15 +28,11 @@ def story(x, label=""):
             f'<summary>{head}</summary><div class="more">{more}</div></details>')
 
 
-def section(day, stories, text, picks, ahead):
-    """One day. picks: its video and music. ahead: the day has no news yet, only what is expected."""
-    out, used = f'<p class="sum">{escape(text)}</p>' if text else "", []
-    rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
-                   + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
-                   for kind, name in [("video", "Video of the day"), ("music", "Music of the day")]
-                   if (x := picks.get(kind)) and x["url"].startswith("https://"))
-    if rows:
-        out += f'<div class="picks">{rows}</div>'
+def section(day, stories, text, picks, ahead, at):
+    """One day. at: when it last changed. picks: its video, music and release. ahead: the day has no news yet, only what is expected."""
+    when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
+    out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
+    out += f'<p class="sum">{escape(text)}</p>' if text else ""
     for group, name in MAIN:
         x = next((x for x in stories if x["main"] and x["group"] == group), None)
         if x:
@@ -46,6 +43,12 @@ def section(day, stories, text, picks, ahead):
         out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><span>{"Also expected" if ahead else "Other news" if used else "News"}</span>'
                 f'<b>{len(rest)}{"" if ahead else " story" if len(rest) == 1 else " stories"}</b></summary><div>'
                 + "".join(map(story, rest)) + "</div></details>")
+    rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
+                   + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
+                   for kind, name in [("video", "Video of the day"), ("music", "Music of the day"), ("release", "Release of the day")]
+                   if (x := picks.get(kind)) and x["url"].startswith("https://"))
+    if rows:
+        out += f'<div class="picks">{rows}</div>'
     return f"<section>{out}</section>"
 
 
@@ -77,6 +80,7 @@ def main():
         texts = {**texts, ahead: soon["text"]}
         days = {ahead: [{**x, "day": ahead, "at": news["stats"]["at"]} for x in sorted(soon["items"], key=lambda x: x["n"])], **days}
     order = list(days)
+    changed = {d: news.get("updated", {}).get(d) or max(x["at"] for x in days[d]) for d in order}
 
     def page(day, home):
         way = "./" if home else "../"
@@ -104,7 +108,7 @@ def main():
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
             ('<div id="grid"></div>', f'<div id="grid">{every}</div>'),
-            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], texts.get(day, ""), news.get("picks", {}).get(day, {}), day == ahead)}</div>'),
+            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], texts.get(day, ""), news.get("picks", {}).get(day, {}), day == ahead, changed[day])}</div>'),
         ]:
             assert html.count(old) == 1, f"template.html must have this exactly once: {old}"
             html = html.replace(old, new)
@@ -115,11 +119,11 @@ def main():
     for day in order:
         (HERE / day).mkdir(exist_ok=True)
         (HERE / day / "index.html").write_text(page(day, False))
-    urls = [(SITE, days[newest])] + [(f"{SITE}{d}/", days[d]) for d in order]
+    urls = [(SITE, changed[newest])] + [(f"{SITE}{d}/", changed[d]) for d in order]
     (HERE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc><lastmod>{max(x['at'] for x in a)[:10]}</lastmod></url>\n" for u, a in urls) + "</urlset>\n")
-    print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {len(news.get('picks', {}))} days with video and music, "
+        + "".join(f"<url><loc>{u}</loc><lastmod>{at[:10]}</lastmod></url>\n" for u, at in urls) + "</urlset>\n")
+    print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {len(news.get('picks', {}))} days with video, music and release, "
           + (f"expected: {ahead}" if ahead else "nothing expected"))
 
 

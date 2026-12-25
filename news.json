@@ -219,6 +219,39 @@
   "2026-11-27": "A stormy day, at sea and on land. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A tanker with 7,000 tonnes of diesel capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people, and Zelenskyy expects more. OpenAI sues Apple back over trade secrets. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island and takes at least six homes. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents: 272 cases in October, when 30 to 50 is normal. Nvidia stops AI servers going to four Asian countries, as the US tightens its export rules."
  },
+ "updated": {
+  "2026-12-25": "2026-12-25T15:20:00Z",
+  "2026-12-24": "2026-12-25T15:20:00Z",
+  "2026-12-23": "2026-12-25T15:20:00Z",
+  "2026-12-22": "2026-12-25T15:20:00Z",
+  "2026-12-21": "2026-12-25T15:20:00Z",
+  "2026-12-20": "2026-12-25T15:20:00Z",
+  "2026-12-19": "2026-12-25T15:20:00Z",
+  "2026-12-18": "2026-12-25T15:20:00Z",
+  "2026-12-17": "2026-12-25T15:20:00Z",
+  "2026-12-16": "2026-12-25T15:20:00Z",
+  "2026-12-15": "2026-12-25T15:20:00Z",
+  "2026-12-14": "2026-12-25T15:20:00Z",
+  "2026-12-13": "2026-12-25T15:20:00Z",
+  "2026-12-12": "2026-12-25T15:20:00Z",
+  "2026-12-11": "2026-12-25T15:20:00Z",
+  "2026-12-10": "2026-12-25T15:20:00Z",
+  "2026-12-09": "2026-12-25T15:20:00Z",
+  "2026-12-08": "2026-12-25T15:20:00Z",
+  "2026-12-07": "2026-12-25T15:20:00Z",
+  "2026-12-06": "2026-12-25T15:20:00Z",
+  "2026-12-05": "2026-12-25T15:20:00Z",
+  "2026-12-04": "2026-12-25T15:20:00Z",
+  "2026-12-03": "2026-12-25T15:20:00Z",
+  "2026-12-02": "2026-12-25T15:20:00Z",
+  "2026-12-01": "2026-12-25T15:20:00Z",
+  "2026-11-30": "2026-12-25T15:20:00Z",
+  "2026-11-29": "2026-12-25T15:20:00Z",
+  "2026-11-28": "2026-12-25T15:20:00Z",
+  "2026-11-27": "2026-12-25T15:20:00Z",
+  "2026-11-26": "2026-12-25T15:20:00Z",
+  "2026-12-26": "2026-12-25T15:20:00Z"
+ },
  "stories": [
   {
    "day": "2026-12-25",
@@ -3746,6 +3779,11 @@
    "music": {
     "title": "Enta Omri, Umm Kulthum",
     "url": "https://www.youtube.com/watch?v=9AsgCIQii0s"
+   },
+   "release": {
+    "title": "The Hunting Wives 2, series",
+    "by": "Netflix",
+    "url": "https://www.youtube.com/watch?v=Vhwp06fwk6k"
    }
   },
   "2026-11-27": {
@@ -3757,6 +3795,11 @@
    "music": {
     "title": "Sodade, Cesária Évora",
     "url": "https://www.youtube.com/watch?v=ku_WZoTtT8Q"
+   },
+   "release": {
+    "title": "o\\i by Peter Gabriel, album",
+    "by": "Peter Gabriel",
+    "url": "https://petergabriel.com/release/oi/"
    }
   },
   "2026-11-28": {
@@ -3768,6 +3811,11 @@
    "music": {
     "title": "Nuestro juramento, Julio Jaramillo",
     "url": "https://www.youtube.com/watch?v=N0X0a8resSU"
+   },
+   "release": {
+    "title": "12 Games of Christmas, show",
+    "by": "Netflix",
+    "url": "https://www.netflix.com/title/82723081"
    }
   },
   "2026-11-29": {
@@ -3779,6 +3827,11 @@
    "music": {
     "title": "Happy Together, The Turtles",
     "url": "https://www.youtube.com/watch?v=pSw8an1u3rc"
+   },
+   "release": {
+    "title": "Miles to Christmas, film",
+    "by": "Hallmark Channel",
+    "url": "https://www.tvinsider.com/show/miles-to-christmas/"
    }
   },
   "2026-11-30": {
@@ -3790,6 +3843,11 @@
    "music": {
     "title": "The Air That I Breathe, The Hollies",
     "url": "https://www.youtube.com/watch?v=S27uehI9FBo"
+   },
+   "release": {
+    "title": "Unspecial by Taeyeon, album",
+    "by": "SMTOWN",
+    "url": "https://www.youtube.com/watch?v=facbcD1b2B4"
    }
   },
   "2026-12-01": {
@@ -3801,6 +3859,11 @@
    "music": {
     "title": "Show Me the Way, Papa Wemba",
     "url": "https://www.youtube.com/watch?v=aCgw8J7p890"
+   },
+   "release": {
+    "title": "Trinity, series",
+    "by": "Netflix",
+    "url": "https://www.netflix.com/title/81696435"
    }
   },
   "2026-12-02": {
@@ -3812,6 +3875,11 @@
    "music": {
     "title": "My Way, Frank Sinatra",
     "url": "https://www.youtube.com/watch?v=qQzdAsjWGPg"
+   },
+   "release": {
+    "title": "Bad Monkey 2, series",
+    "by": "Apple TV",
+    "url": "https://www.apple.com/tv-pr/originals/bad-monkey/"
    }
   },
   "2026-12-03": {
@@ -3823,6 +3891,11 @@
    "music": {
     "title": "We Are the World, USA for Africa",
     "url": "https://www.youtube.com/watch?v=9AjkUyX0rVw"
+   },
+   "release": {
+    "title": "Rayman Legends Retold, game",
+    "by": "Ubisoft",
+    "url": "https://www.ubisoft.com/en-us/games/rayman-legends-retold"
    }
   },
   "2026-12-04": {
@@ -3834,6 +3907,11 @@
    "music": {
     "title": "Heat Wave, Martha and the Vandellas",
     "url": "https://www.youtube.com/watch?v=eJy5sgc7TeU"
+   },
+   "release": {
+    "title": "Violent Night 2, film",
+    "by": "Universal Pictures",
+    "url": "https://www.universalpictures.com/movies/violent-night-2/"
    }
   },
   "2026-12-05": {
@@ -3845,6 +3923,11 @@
    "music": {
     "title": "I Don't Remember, Peter Gabriel",
     "url": "https://www.youtube.com/watch?v=9k_ZRyws8Uc"
+   },
+   "release": {
+    "title": "Gift, Korean series",
+    "by": "Netflix",
+    "url": "https://www.netflix.com/title/83132023"
    }
   },
   "2026-12-06": {
@@ -3856,6 +3939,11 @@
    "music": {
     "title": "I Wish I Knew How It Would Feel to Be Free, Nina Simone",
     "url": "https://www.youtube.com/watch?v=inNBpizpZkE"
+   },
+   "release": {
+    "title": "Keys to the Castle, series",
+    "by": "PBS",
+    "url": "https://www.pbs.org/show/lucy-worsleys-keys-to-the-castle/"
    }
   },
   "2026-12-07": {
@@ -3867,6 +3955,11 @@
    "music": {
     "title": "Pate Pate, Te Vaka",
     "url": "https://www.youtube.com/watch?v=Sn8RQsqfDvY"
+   },
+   "release": {
+    "title": "Stronghold 4, game",
+    "by": "Firefly Studios",
+    "url": "https://store.steampowered.com/app/2153760/Stronghold_4/"
    }
   },
   "2026-12-08": {
@@ -3878,6 +3971,11 @@
    "music": {
     "title": "Water No Get Enemy, Fela Kuti",
     "url": "https://www.youtube.com/watch?v=kisTH3SFegc"
+   },
+   "release": {
+    "title": "Only Murders 6, series",
+    "by": "Hulu",
+    "url": "https://press.hulu.com/shows/only-murders-in-the-building/"
    }
   },
   "2026-12-09": {
@@ -3889,6 +3987,11 @@
    "music": {
     "title": "Neria, Oliver Mtukudzi",
     "url": "https://www.youtube.com/watch?v=WgBRuNfzpTA"
+   },
+   "release": {
+    "title": "Maxton Hall 3, series",
+    "by": "Prime Video",
+    "url": "https://www.youtube.com/watch?v=DT_0VPfvDko"
    }
   },
   "2026-12-10": {
@@ -3900,6 +4003,11 @@
    "music": {
     "title": "Give Peace a Chance, Plastic Ono Band",
     "url": "https://www.youtube.com/watch?v=C3_0GqPvr4U"
+   },
+   "release": {
+    "title": "New Professor Layton, game",
+    "by": "Level-5",
+    "url": "https://en.wikipedia.org/wiki/Professor_Layton_and_the_New_World_of_Steam"
    }
   },
   "2026-12-11": {
@@ -3911,6 +4019,11 @@
    "music": {
     "title": "Changes, David Bowie",
     "url": "https://www.youtube.com/watch?v=4BgF7Y3q-as"
+   },
+   "release": {
+    "title": "Path of Exile 2, game",
+    "by": "Grinding Gear Games",
+    "url": "https://pathofexile2.com/fullrelease"
    }
   },
   "2026-12-12": {
@@ -3922,6 +4035,11 @@
    "music": {
     "title": "Message in a Bottle, The Police",
     "url": "https://www.youtube.com/watch?v=MbXWrmQW-OE"
+   },
+   "release": {
+    "title": "Ariana Grande tour, film",
+    "by": "Peacock",
+    "url": "https://www.youtube.com/watch?v=IUJJ1FEQFE8"
    }
   },
   "2026-12-13": {
@@ -3933,6 +4051,11 @@
    "music": {
     "title": "Gracias a la vida, Mercedes Sosa",
     "url": "https://www.youtube.com/watch?v=C-WgW_4ilv0"
+   },
+   "release": {
+    "title": "Happiness 2, series",
+    "by": "PBS",
+    "url": "https://www.pbs.org/show/happiness/"
    }
   },
   "2026-12-14": {
@@ -3944,6 +4067,11 @@
    "music": {
     "title": "Wavin' Flag, K'naan",
     "url": "https://www.youtube.com/watch?v=VrurenhpPxE"
+   },
+   "release": {
+    "title": "Silver Palace, game",
+    "by": "Epic Games Store",
+    "url": "https://store.epicgames.com/en-US/p/silver-palace-9c18fb"
    }
   },
   "2026-12-15": {
@@ -3955,6 +4083,11 @@
    "music": {
     "title": "Carol of the Bells, Shchedryk Choir",
     "url": "https://www.youtube.com/watch?v=UnazMDyud0M"
+   },
+   "release": {
+    "title": "Letterman's guests 7, series",
+    "by": "Netflix",
+    "url": "https://www.youtube.com/watch?v=xjCzJV580xE"
    }
   },
   "2026-12-16": {
@@ -3966,6 +4099,11 @@
    "music": {
     "title": "Obiymy (Hug Me), Okean Elzy",
     "url": "https://www.youtube.com/watch?v=--Wokwe4-i0"
+   },
+   "release": {
+    "title": "Beast Games 3, show",
+    "by": "Prime Video",
+    "url": "https://www.aboutamazon.com/news/entertainment/mr-beast-prime-video-beast-games-season-three"
    }
   },
   "2026-12-17": {
@@ -3977,6 +4115,11 @@
    "music": {
     "title": "Ode to Joy, Beethoven",
     "url": "https://www.youtube.com/watch?v=AUGU3Son8D8"
+   },
+   "release": {
+    "title": "Ted, animated series",
+    "by": "Peacock",
+    "url": "https://www.youtube.com/watch?v=5cK2fXepkoU"
    }
   },
   "2026-12-18": {
@@ -3988,6 +4131,11 @@
    "music": {
     "title": "Bridge Over Troubled Water, Simon & Garfunkel",
     "url": "https://www.youtube.com/watch?v=4G-YQA_bsOU"
+   },
+   "release": {
+    "title": "Avengers: Doomsday, film",
+    "by": "Marvel",
+    "url": "https://www.marvel.com/movies/avengers-doomsday"
    }
   },
   "2026-12-19": {
@@ -3999,6 +4147,11 @@
    "music": {
     "title": "El Condor Pasa, Simon & Garfunkel",
     "url": "https://www.youtube.com/watch?v=i6d3yVq1Xtw"
+   },
+   "release": {
+    "title": "Barking All the Way, film",
+    "by": "Hallmark Channel",
+    "url": "https://entertainmentnow.com/hallmark/sneak-peek-barking-all-the-way/"
    }
   },
   "2026-12-20": {
@@ -4010,6 +4163,11 @@
    "music": {
     "title": "White Wine in the Sun, Tim Minchin",
     "url": "https://www.youtube.com/watch?v=_CeY0VdhXK8"
+   },
+   "release": {
+    "title": "Save the Date, film",
+    "by": "Hallmark Channel",
+    "url": "https://entertainmentnow.com/hallmark/sneak-peek-jonathan-bennett-italia-ricci-christmas-movie/"
    }
   },
   "2026-12-21": {
@@ -4021,6 +4179,11 @@
    "music": {
     "title": "How to Make Gravy, Paul Kelly",
     "url": "https://www.youtube.com/watch?v=iYqIF2XkqKU"
+   },
+   "release": {
+    "title": "One Giant Upset, documentary",
+    "by": "Netflix",
+    "url": "https://www.youtube.com/watch?v=z2GG7kWp5P8"
    }
   },
   "2026-12-22": {
@@ -4032,6 +4195,11 @@
    "music": {
     "title": "Walk Like an Egyptian, The Bangles",
     "url": "https://www.youtube.com/watch?v=Cv6tuzHUuuk"
+   },
+   "release": {
+    "title": "Magic of the Mind, show",
+    "by": "Netflix",
+    "url": "https://www.youtube.com/watch?v=ck3tVfxhQSE"
    }
   },
   "2026-12-23": {
@@ -4043,6 +4211,11 @@
    "music": {
     "title": "Driving Home for Christmas, Chris Rea",
     "url": "https://www.youtube.com/watch?v=uSjq7x67kzM"
+   },
+   "release": {
+    "title": "The Angry Birds Movie 3, film",
+    "by": "Paramount Pictures",
+    "url": "https://www.youtube.com/watch?v=jdBnS4HGQoA"
    }
   },
   "2026-12-24": {
@@ -4054,6 +4227,11 @@
    "music": {
     "title": "Silent Night, Vienna Boys Choir",
     "url": "https://www.youtube.com/watch?v=vKvKMgR8H7k"
+   },
+   "release": {
+    "title": "Emily in Paris 6, series",
+    "by": "Netflix",
+    "url": "https://www.youtube.com/watch?v=-t8LxYQrj70"
    }
   },
   "2026-12-25": {
@@ -4065,6 +4243,11 @@
    "music": {
     "title": "Happy Xmas (War Is Over), John Lennon",
     "url": "https://www.youtube.com/watch?v=8JhBG5UyYP8"
+   },
+   "release": {
+    "title": "Harry Potter, new series",
+    "by": "HBO Max",
+    "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k"
    }
   }
  },

@@ -5,7 +5,7 @@ The main world news, one short and simple line each. The page shows one day at a
 Website: https://dplmsk-maker.github.io/small-paper/
 
 - `template.html`: the design and the code of the page. Change this one.
-- `news.json`: the news, the video and music of each day, what is expected tomorrow, and the numbers in the running line.
+- `news.json`: the news, the video, music and release of each day, what is expected tomorrow, and the numbers in the running line.
 - `build.py`: makes the home page (`index.html`), one folder with a page for each day, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
 
 Don't edit `index.html` or the day folders by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.
