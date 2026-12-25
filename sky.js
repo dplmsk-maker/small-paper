@@ -31,7 +31,7 @@ const dress=()=>{
   const c=look.sky.map(css);["--a","--b","--c","--glow"].forEach((name,i)=>root.style.setProperty(name,c[i]));
   document.querySelectorAll("meta[name=theme-color]").forEach(m=>m.content=c[0]);
   root.dataset.look=look.id;root.toggleAttribute("data-light",!isDark());root.toggleAttribute("data-warm",WARM.includes(look.id));air.className=look.low?"low":"";
-  canvas.style.opacity=look.art||1;paint()};
+  canvas.style.opacity=look.art||1;canvas.style.filter=look.own?"none":"";paint()};
 globalThis.wearLook=(day,looks)=>{
   const next=lookOf(day,looks||{});clearTimeout(wait);
   if(next===look)return dress();
