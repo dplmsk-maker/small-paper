@@ -86,9 +86,9 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #swap{display:block;padding:0 14px 8px;margin-top:-4px;color:var(--dim);font-size:15px;font-weight:400;text-underline-offset:3px}
 @media(hover:hover){#swap:hover{color:var(--ink)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-#days>button,#cal header button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
+#days>a,#cal header button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
 #pick{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}
-@media(hover:hover){#days button:hover,#cal header button:hover{background:var(--line)}}
+@media(hover:hover){#days button:hover,#days>a:hover,#cal header button:hover{background:var(--line)}}
 #days [aria-disabled=true],#cal header [aria-disabled=true]{opacity:.2;cursor:default;background:none}
 #cal{width:min(352px,100% - 32px);max-width:none;margin:var(--top,20vh) auto auto;padding:12px 16px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
 #cal::backdrop{background:#0004}
@@ -184,9 +184,9 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 <div id="top"><header><p class="logo"><a href="../../../">Small Paper</a></p><div class="links"><a id="about" href="../../../about/">About</a><button id="join" type="button" aria-haspopup="dialog">Subscribe</button></div></header>
 <a id="tick" href="../../../stats/" aria-label="All numbers" hidden><span id="line" aria-hidden="true"></span></a>
 <nav id="days" aria-label="Choose a day">
-<button id="back" type="button" aria-label="Day before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+<a id="back" draggable="false" aria-label="Day before" href="../../../2026/12/13/" data-day="2026-12-13"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></a>
 <p><button id="pick" type="button" aria-haspopup="dialog" title="Open the calendar"><span class="sr">World news, </span><span id="day" aria-live="polite">Monday, 14 December 2026</span></button><a id="swap" href="../../../2026/12/" data-day="2026-12">December so far</a></p>
-<button id="next" type="button" aria-label="Day after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+<a id="next" draggable="false" aria-label="Day after" href="../../../2026/12/15/" data-day="2026-12-15"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
 </nav>
 </div>
 <p id="msg" hidden></p>
@@ -305,8 +305,10 @@ const label=()=>{
   const k=list[at][0],month=kind(k)==="month",to=month?lists.day.slice(newest()).find(([d])=>d.startsWith(k))?.[0]||lists.day[newest()][0]:k.slice(0,7),a=$("swap");
   $("day").textContent=dayName(k);globalThis.wearLook?.(k,looks);
   a.hidden=!find(to);if(!a.hidden){a.textContent=month?"Day by day":review(to);a.href=root+path(to);a.dataset.day=to}
-  $("back").setAttribute("aria-label",(month?"Month":"Day")+" before");$("next").setAttribute("aria-label",(month?"Month":"Day")+" after");
-  $("back").setAttribute("aria-disabled",at>=list.length-1);$("next").setAttribute("aria-disabled",at<=0)};
+  // The arrows are links to the pages beside this one. Without a page there the link has no address.
+  for(const[id,by,word]of[["back",1," before"],["next",-1," after"]]){
+    const b=$(id),to=list[at+by]?.[0];b.setAttribute("aria-label",(month?"Month":"Day")+word);b.setAttribute("aria-disabled",!to);
+    if(to){b.href=root+path(to);b.dataset.day=to}else{b.removeAttribute("href");delete b.dataset.day}}};
 const show=raw=>{
   stories=clean(raw);const byDay=new Map;
   for(const x of stories)byDay.set(x.day,[...(byDay.get(x.day)||[]),x]);
@@ -436,7 +438,6 @@ if(root)addEventListener("popstate",()=>{
   title(k)});
 // iPhones ignore the "no zoom" setting of the page, so pinching is stopped here. Computers keep their zoom.
 if(matchMedia("(pointer:coarse)").matches)document.addEventListener("gesturestart",e=>e.preventDefault());
-$("back").addEventListener("click",()=>go(1));$("next").addEventListener("click",()=>go(-1));
 addEventListener("keydown",e=>{if(document.querySelector("dialog[open]")||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});
 // On a touch screen the day follows the finger, anywhere on the page, and changes when it moved far or fast enough.
 page.addEventListener("touchstart",e=>{

@@ -257,6 +257,9 @@ def main():
             ('<a id="tick" href="stats/"', f'<a id="tick" href="{way}stats/"'),
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
             *((f'<script src="{x}">', f'<script src="{way}{x}?v={crc32((HERE / x).read_bytes()):08x}">') for x in ("looks.js", "sky.js")),
+            *((f'<a id="{name}" draggable="false" aria-label="Day {word}">',
+               f'<a id="{name}" draggable="false" aria-label="{"Month" if is_month(day) else "Day"} {word}" ' + (f'href="{way}{folder(to[0])}/" data-day="{to[0]}">' if to else 'aria-disabled="true">'))
+              for name, word, to in (("back", "before", row[at + 1:at + 2]), ("next", "after", row[at - 1:at]))),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, folder(link[0]), link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),
