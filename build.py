@@ -22,7 +22,8 @@ def story(x, label=""):
     more += f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
     more += "".join(f'<a href="{escape(l["url"])}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
                     for l in x["links"] if l["url"].startswith("https://"))
-    return (f'<details{" class=" + chr(34) + "main" + chr(34) if label else ""} data-id="{escape(x["day"] + x["line"])}">'
+    return (f'<details{" class=" + chr(34) + "main" + chr(34) if label else ""} data-id="{escape(x["day"] + x["line"])}"'
+            f' name="{x["day"]}{"" if label else "rest"}">'
             f'<summary>{head}</summary><div class="more">{more}</div></details>')
 
 
@@ -35,7 +36,7 @@ def section(day, stories, text):
             out += story(x, name)
     rest = [x for x in stories if x not in used]
     if rest:
-        out += (f'<details class="rest" data-id="{day}rest"><summary><span>{"Other news" if used else "News"}</span>'
+        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><span>{"Other news" if used else "News"}</span>'
                 f'<b>{len(rest)} {"story" if len(rest) == 1 else "stories"}</b></summary><div>'
                 + "".join(map(story, rest)) + "</div></details>")
     return f"<section>{out}</section>"

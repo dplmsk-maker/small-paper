@@ -61,6 +61,7 @@ h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-
 .sum{margin:0 0 30px;font-size:18px;line-height:1.55}
 summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:9px 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
+summary{scroll-margin-top:72px}
 summary span{color:var(--dim);font-size:16px}
 summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere}
 #view section>details{border-top:1px solid var(--line)}
@@ -142,7 +143,7 @@ const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(
   links:(Array.isArray(x.links)?x.links:[]).filter(l=>/^https:\/\//.test(l?.url)).map(l=>({name:str(l.name)||"Source",url:l.url}))}))
   .sort((a,b)=>b.day.localeCompare(a.day)||b.at.localeCompare(a.at)||a.n-b.n);
 const story=(x,label)=>{
-  const d=el("details"),s=el("summary"),m=el("div");m.className="more";d.dataset.id=x.day+x.line;
+  const d=el("details"),s=el("summary"),m=el("div");m.className="more";d.dataset.id=x.day+x.line;d.setAttribute("name",x.day+(label?"":"rest")); // of the rows with one name, the browser keeps only one open
   if(label){d.className="main";s.append(el("span",label))}
   if(x.short){const p=el("p",x.line);p.className="line";m.append(p)}
   s.append(el("b",x.short||x.line));if(x.why)m.append(el("p",x.why));
@@ -153,12 +154,16 @@ const section=([k,list])=>{const s=el("section"),used=new Set;
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);s.append(story(x,name))}}
   const rest=list.filter(x=>!used.has(x)).map(x=>story(x));
   if(rest.length){
-    const d=el("details"),h=el("summary"),items=el("div");d.className="rest";d.dataset.id=k+"rest";
+    const d=el("details"),h=el("summary"),items=el("div");d.className="rest";d.dataset.id=k+"rest";d.setAttribute("name",k);
     h.append(el("span",used.size?"Other news":"News"),el("b",rest.length+(rest.length===1?" story":" stories")));items.append(...rest);d.append(h,items);s.append(d)}
   return s};
 let want=first; // the day to stay on; empty: always the newest
 let last="",stories=[],days={},list=[],at=0; // list: [day, its stories], newest first; at: the day on screen
 const head=()=>{$("when").textContent=last?ago(last):""};
+// When a long row above folds, the row just opened must not slide out of sight.
+$("view").addEventListener("click",e=>{
+  const s=e.target.closest("summary");
+  if(s)requestAnimationFrame(()=>{if(s.getBoundingClientRect().top<0)s.scrollIntoView({block:"start"})})});
 const label=()=>{
   $("days").hidden=!list.length;if(!list.length)return;
   $("day").textContent=dayName(list[at][0]);
