@@ -131,13 +131,14 @@ def main():
     newest, ahead, expected = next(iter(days)), "", news.get("tomorrow") or {}
     if expected.get("items") and expected["day"] > newest:
         ahead = expected["day"]
-        texts, heads = {**texts, ahead: expected["text"]}, {**heads, ahead: expected.get("head", "")}
+        texts, heads = {**texts, ahead: expected["text"]}, {**heads, ahead: "What to expect tomorrow"}
         days = {ahead: [{**x, "day": ahead, "at": news["stats"]["at"]} for x in sorted(expected["items"], key=lambda x: x["n"])], **days}
     months = {k: news.get("months", {})[k] for k in sorted(news.get("months", {}), reverse=True)}
     order, picks = list(days), news.get("picks", {})
     changed = {d: news.get("updated", {}).get(d) or max(x["at"] for x in days[d]) for d in order}
     for k, x in months.items():  # a month has the same parts as a day
-        texts[k], heads[k], picks[k], changed[k] = x["text"], x["head"], x.get("picks", {}), news["updated"][k]
+        texts[k], picks[k], changed[k] = x["text"], x.get("picks", {}), news["updated"][k]
+        heads[k] = f"What to expect in {date.fromisoformat(k + '-01'):%B}" if x.get("ahead") else x["head"]
         days[k] = [{**s, "day": k, "at": ""} for s in sorted(x["items"], key=lambda s: s["n"])]
     now = newest[:7]
     soon = {ahead, *(k for k, x in months.items() if x.get("ahead"))}

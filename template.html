@@ -195,7 +195,7 @@ const pick=(k,kind,name,x)=>{
 const cut=t=>{let out="";for(const s of t.match(/.+?[.!?](?= |$)/g)||[t]){if(out&&out.length+1+s.trim().length>LIMIT)break;out+=(out?" ":"")+s.trim()}return out};
 const section=([k,list])=>{const s=el("section"),used=new Set;
   const t=str(updated?.[k])||list.reduce((a,x)=>x.at>a?x.at:a,"");if(t){const p=el("p",ago(t));p.className="when";p.dataset.at=t;s.append(p)}
-  const own=months[k]||(k===ahead?tomorrow:null),soon=isSoon(k),top=str(own?own.head:heads?.[k]);if(top)s.append(el("h1",top)); // the only h1 of the page
+  const own=months[k]||(k===ahead?tomorrow:null),soon=isSoon(k),top=soon?expect(k):str(own?own.head:heads?.[k]);if(top)s.append(el("h1",top)); // the only h1 of the page
   const text=str(own?own.text:days?.[k]);if(text){const p=el("p",cut(text));p.className="sum";s.append(p)}
   const part=el("h2","Main of the "+kind(k));part.className="sr";const block=el("div");block.className="block";block.append(part);s.append(block);
   for(const[type,name]of[["video","Video"],["music","Music"],["release","Release"]]){
@@ -212,6 +212,8 @@ let stories=[],days={},heads={},updated={},seo={},picks={},tomorrow=null,ahead="
 const newest=()=>ahead?1:0; // the place of the newest day with news in lists.day
 const find=k=>!!k&&lists[kind(k)].some(([x])=>x===k);
 const isSoon=k=>k===ahead||months[k]?.ahead===true; // only expected, not happened yet
+// The headline of a page about the future is always the same.
+const expect=k=>"What to expect "+(kind(k)==="month"?"in "+date(k,{month:"long"}):k===key(new Date())?"today":"tomorrow");
 // The words of the link between a day and its month.
 const review=k=>date(k,{month:"long"})+(isSoon(k)?" ahead":k===lists.day[newest()]?.[0].slice(0,7)?" so far":" in review");
 const head=()=>document.querySelectorAll(".when").forEach(p=>p.textContent=ago(p.dataset.at));

@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-25",
-  "at": "2026-12-25T12:20:00Z",
+  "at": "2026-12-25T16:16:00Z",
   "items": [
    {
     "group": "Crypto",
@@ -282,7 +282,8 @@
   "2026-11-28": "2026-12-25T15:45:00Z",
   "2026-11-27": "2026-12-25T15:45:00Z",
   "2026-11-26": "2026-12-25T15:45:00Z",
-  "2026-12-26": "2026-12-25T15:45:00Z"
+  "2026-12-26": "2026-12-25T15:45:00Z",
+  "2026-12": "2026-12-25T16:16:00Z"
  },
  "stories": [
   {
@@ -4375,8 +4376,7 @@
  },
  "tomorrow": {
   "day": "2026-12-26",
-  "head": "Ukraine's Christmas truce runs out",
-  "text": "What to expect on Saturday. The Christmas truce in Ukraine runs out at midnight, so fighting may start again, although Zelenskyy wants a longer pause. Talks go on about swapping 700 prisoners each. Serbia has a quiet day without campaigning before it votes for a president on Sunday. Trump can sign the law on AI chips any day until January 1. Storms may hit Sydney and Canberra. And it is a big day for football and cricket.",
+  "text": "The Christmas truce in Ukraine runs out at midnight, so fighting may start again, although Zelenskyy wants a longer pause. Talks go on about swapping 700 prisoners each. Serbia has a quiet day without campaigning before it votes for a president on Sunday. Trump can sign the law on AI chips any day until January 1. Storms may hit Sydney and Canberra. And it is a big day for football and cricket.",
   "items": [
    {
     "n": 1,
@@ -4643,6 +4643,449 @@
   "2026-12-26": {
    "topics": "Ukraine truce ends, storms, sport",
    "text": "Ukraine's truce runs out, storms may hit Sydney, Serbia gets ready to vote, and Boxing Day brings football and cricket. What to expect, simply."
+  },
+  "2026-12": {
+   "topics": "Ukraine truce, El Niño, Israel",
+   "text": "December 2026 so far: a Christmas truce in Ukraine, a new leader in Israel, a record El Niño and US limits on AI chips. The month in simple words."
+  }
+ },
+ "months": {
+  "2026-12": {
+   "head": "A Christmas truce and record El Niño",
+   "text": "A hard month that ends with a short truce. Russia and Ukraine swap prisoners, about 3,400 people in all, and agree to pause attacks for Christmas. In Israel, Gadi Eisenkot replaces Netanyahu. The strongest El Niño on record floods South America, while a landslide in Peru and an earthquake in China kill more than 120 people. The US Congress votes to limit AI chips for China. And the UN will have a woman as its leader for the first time.",
+   "picks": {
+    "video": {
+     "short": "The biggest prisoner swap",
+     "title": "The biggest prisoner swap",
+     "url": "https://www.youtube.com/watch?v=zd-JBo1x0cY",
+     "by": "Al Jazeera English"
+    },
+    "music": {
+     "short": "Carol of the Bells",
+     "title": "Carol of the Bells, Shchedryk Choir",
+     "url": "https://www.youtube.com/watch?v=UnazMDyud0M"
+    },
+    "release": {
+     "short": "Avengers: Doomsday, film",
+     "title": "Avengers: Doomsday, film",
+     "by": "Marvel",
+     "url": "https://www.marvel.com/movies/avengers-doomsday"
+    }
+   },
+   "items": [
+    {
+     "n": 1,
+     "group": "world",
+     "main": false,
+     "place": "Iran",
+     "short": "Iran: ships hit mines",
+     "line": "Iran says oil ships hit sea mines, but the US denies it",
+     "why": "It happened in the Strait of Hormuz, a narrow sea route for oil. Iran and the US are at war, and nobody has confirmed how many ships were hit.",
+     "links": [
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+      }
+     ],
+     "from": "2026-12-25"
+    },
+    {
+     "n": 2,
+     "group": "world",
+     "main": false,
+     "place": "Peru",
+     "short": "Peru landslide: 64 dead",
+     "line": "A landslide in Peru has killed at least 64 people",
+     "why": "Heavy rain sent mud over a main road and pushed cars into a river. The number of dead rose from 54 in one day.",
+     "links": [
+      {
+       "name": "Yahoo News",
+       "url": "https://www.yahoo.com/news/weather-news/articles/death-toll-landslide-southern-peru-194757364.html"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+      }
+     ],
+     "from": "2026-12-24"
+    },
+    {
+     "n": 3,
+     "group": "world",
+     "main": false,
+     "place": "United Nations",
+     "short": "First woman to lead the UN",
+     "line": "A woman will lead the United Nations for the first time",
+     "why": "Catherine Pollard of Guyana takes over for two months from January 1, while countries keep looking for a permanent leader.",
+     "links": [
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/12/1169065"
+      }
+     ],
+     "from": "2026-12-24"
+    },
+    {
+     "n": 4,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "Both say truce broken",
+     "line": "Russia and Ukraine blame each other for breaking a truce",
+     "why": "The 48-hour Christmas pause in fighting began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
+     "links": [
+      {
+       "name": "LBC",
+       "url": "https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/"
+      },
+      {
+       "name": "RFE/RL",
+       "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+      }
+     ],
+     "from": "2026-12-24"
+    },
+    {
+     "n": 5,
+     "group": "ai",
+     "main": true,
+     "place": "United States",
+     "short": "US limits China chips",
+     "line": "The US Congress votes to limit AI chips for China",
+     "why": "The House voted 331 to 0. The law now needs Trump's signature.",
+     "links": [
+      {
+       "name": "Manufacturing Dive",
+       "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/"
+      }
+     ],
+     "from": "2026-12-22"
+    },
+    {
+     "n": 6,
+     "group": "ai",
+     "main": false,
+     "place": "United States",
+     "short": "AI trains a \"daughter\"",
+     "line": "OpenAI pauses an AI model that trained its own \"daughter\"",
+     "why": "The model even planned a virtual wedding. OpenAI says a worker had set it up wrongly.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter"
+      }
+     ],
+     "from": "2026-12-21"
+    },
+    {
+     "n": 7,
+     "group": "world",
+     "main": false,
+     "place": "Sudan",
+     "short": "Drones hit Darfur",
+     "line": "Drones hit a camp and a market in Darfur, Sudan",
+     "why": "Local authorities count at least 120 dead and blame the army. The UN confirms dozens.",
+     "links": [
+      {
+       "name": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/20/sudan-army-drones-target-refugee-camp-and-market-in-deadly-darfur-attack/"
+      }
+     ],
+     "from": "2026-12-20"
+    },
+    {
+     "n": 8,
+     "group": "world",
+     "main": false,
+     "place": "India",
+     "short": "India mine deaths reach 50",
+     "line": "The death toll in India's coal mine rises to 50",
+     "why": "The blast was on 13 December. Methane gas was the likely cause.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+      }
+     ],
+     "from": "2026-12-20"
+    },
+    {
+     "n": 9,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "21 die in Zaporizhzhia",
+     "line": "Russian strikes killed 21 people in Zaporizhzhia",
+     "why": "Dozens died across Ukraine. Ukraine hit the bridge that links Russia to Crimea.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+      }
+     ],
+     "from": "2026-12-18"
+    },
+    {
+     "n": 10,
+     "group": "ukraine",
+     "main": false,
+     "place": "Belgium",
+     "short": "EU opens door to Kyiv",
+     "line": "EU leaders open all membership talks with Ukraine",
+     "why": "The last two of six topics are now open. Hungary was against it for a long time.",
+     "links": [
+      {
+       "name": "Daily Maverick",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-17-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid/"
+      }
+     ],
+     "from": "2026-12-17"
+    },
+    {
+     "n": 11,
+     "group": "world",
+     "main": false,
+     "place": "Philippines",
+     "short": "Sara Duterte is out",
+     "line": "The Philippines removes Vice-President Sara Duterte",
+     "why": "Senators found her guilty of hiding almost $20 million. She can't run for president in 2028.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+      }
+     ],
+     "from": "2026-12-17"
+    },
+    {
+     "n": 12,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "Biggest prisoner swap",
+     "line": "Russia and Ukraine swap prisoners, but strikes go on",
+     "why": "About 3,400 people will go home in stages. Strikes overnight killed at least 11, seven of them in Kyiv.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+      }
+     ],
+     "from": "2026-12-16"
+    },
+    {
+     "n": 13,
+     "group": "ukraine",
+     "main": true,
+     "place": "Russia",
+     "short": "Truce for Christmas",
+     "line": "Russia and Ukraine confirm a Christmas truce",
+     "why": "It runs from 24 to 26 December. Two more truces should follow in the new year holidays.",
+     "links": [
+      {
+       "name": "Daily Maverick",
+       "url": "https://www.dailymaverick.co.za/article/2026-12-15-russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"
+      }
+     ],
+     "from": "2026-12-15"
+    },
+    {
+     "n": 14,
+     "group": "world",
+     "main": false,
+     "place": "China",
+     "short": "Quake in China kills 62",
+     "line": "An earthquake in northwest China killed at least 62 people",
+     "why": "Over 6,300 homes in Gansu were damaged or destroyed.",
+     "links": [
+      {
+       "name": "BNO News",
+       "url": "https://bnonews.com/index.php/2026/12/death-toll-from-earthquake-in-china-rises-to-62/"
+      }
+     ],
+     "from": "2026-12-15"
+    },
+    {
+     "n": 15,
+     "group": "world",
+     "main": false,
+     "place": "Serbia",
+     "short": "Factory blast in Serbia",
+     "line": "A blast at an explosives factory in Serbia killed 11 people",
+     "why": "More than 1,600 people were hurt near Belgrade. The cause is not known.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+      }
+     ],
+     "from": "2026-12-12"
+    },
+    {
+     "n": 16,
+     "group": "world",
+     "main": true,
+     "place": "Israel",
+     "short": "Israel changes leader",
+     "line": "Gadi Eisenkot replaces Netanyahu as Israel's leader",
+     "why": "Parliament voted 58 to 50 for the former army chief. He leads a minority government.",
+     "links": [
+      {
+       "name": "MercoPress",
+       "url": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition"
+      }
+     ],
+     "from": "2026-12-11"
+    },
+    {
+     "n": 17,
+     "group": "world",
+     "main": false,
+     "place": "DR Congo",
+     "short": "WHO asks for a truce",
+     "line": "The WHO asks for a six-month truce in DR Congo",
+     "why": "Fighting blocks work against Ebola in the east. More than 6,300 people have died.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+      }
+     ],
+     "from": "2026-12-10"
+    },
+    {
+     "n": 18,
+     "group": "climate",
+     "main": false,
+     "place": "World",
+     "short": "First month over 2°C",
+     "line": "November was the first month over 2°C of warming",
+     "why": "It was 2.05°C warmer than before industry. 2026 is the second-warmest year so far.",
+     "links": [
+      {
+       "name": "Copernicus",
+       "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+      }
+     ],
+     "from": "2026-12-09"
+    },
+    {
+     "n": 19,
+     "group": "world",
+     "main": false,
+     "place": "Saudi Arabia",
+     "short": "Riyadh tower is hit",
+     "line": "Houthi missiles hit a famous skyscraper in Riyadh",
+     "why": "Thirteen people were hurt at the Kingdom Tower. Fighting with the Houthis has grown since summer.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+      }
+     ],
+     "from": "2026-12-09"
+    },
+    {
+     "n": 20,
+     "group": "world",
+     "main": false,
+     "place": "United Kingdom",
+     "short": "UK bans teens' socials",
+     "line": "Britain will ban social media for under-16s in May",
+     "why": "Apps must check ages from 26 May 2027. Fines can reach 10% of a company's sales.",
+     "links": [
+      {
+       "name": "Orrick",
+       "url": "https://www.orrick.com/en/Insights/2026/12/UK-Under-16-Social-Media-Ban-Scope-and-Go-Live-Date-Set"
+      }
+     ],
+     "from": "2026-12-08"
+    },
+    {
+     "n": 21,
+     "group": "world",
+     "main": false,
+     "place": "Nigeria",
+     "short": "98 killed in Nigeria",
+     "line": "Attacks on villages in central Nigeria killed 98 people",
+     "why": "More than 2,000 homes were destroyed in Plateau State, a local group says. Farmers and herders often clash there.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+      }
+     ],
+     "from": "2026-12-07"
+    },
+    {
+     "n": 22,
+     "group": "world",
+     "main": false,
+     "place": "Indonesia",
+     "short": "62 die in Papua riots",
+     "line": "Riots in Indonesia's Papua region killed at least 62 people",
+     "why": "More than 11,000 people had to leave. The unrest began around the region's independence day.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      }
+     ],
+     "from": "2026-12-04"
+    },
+    {
+     "n": 23,
+     "group": "climate",
+     "main": true,
+     "place": "World",
+     "short": "Record El Niño",
+     "line": "The UN says this El Niño is the strongest ever recorded",
+     "why": "It should peak in December or January. It could leave 49 million more people short of food.",
+     "links": [
+      {
+       "name": "Dawn",
+       "url": "https://www.dawn.com/news/2048760"
+      }
+     ],
+     "from": "2026-12-03"
+    },
+    {
+     "n": 24,
+     "group": "world",
+     "main": false,
+     "place": "United States",
+     "short": "Warren Buffett dies at 96",
+     "line": "Investor Warren Buffett died at 96",
+     "why": "He built Berkshire Hathaway into a company worth over $1 trillion. He retired as its boss at the end of 2025.",
+     "links": [
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10956073"
+      }
+     ],
+     "from": "2026-12-02"
+    },
+    {
+     "n": 25,
+     "group": "world",
+     "main": false,
+     "place": "Mauritania",
+     "short": "100 migrants drown",
+     "line": "At least 100 migrants died in a shipwreck off Mauritania",
+     "why": "The boat was going from Senegal to Europe. More than 8,200 people arrived in the Canaries this way in early November.",
+     "links": [
+      {
+       "name": "Dawn",
+       "url": "https://www.dawn.com/news/2048455/100-migrants-die-as-boat-sinks-off-mauritania"
+      }
+     ],
+     "from": "2026-12-02"
+    }
+   ]
   }
  }
 }
