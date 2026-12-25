@@ -1,7 +1,7 @@
 {
  "name": "Small Paper",
  "short_name": "Small Paper",
- "description": "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day.",
+ "description": "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated four times a day.",
  "lang": "en",
  "start_url": "./",
  "display": "browser",

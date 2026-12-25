@@ -8,6 +8,7 @@ Website: https://small-paper.com/
 - `news.json`: the news, the video, music and release of each day, what is expected tomorrow, and the numbers in the running line.
 - `build.py`: makes the home page (`index.html`), a folder for each month with the pages of its days inside, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
   It also makes `about/` (the words are at the top of `build.py`) and `404.html`, the page for unknown addresses.
+- `looks.js`: the library of moving backgrounds, each with a mood and when to use it. `sky.js` puts the one of the day behind the text. `looks` in `news.json` says which day has which; a day without one gets a neutral one.
 - `cards.py`: draws the preview image of each day (shown when a link is shared) and the icons, with the font in `fonts/`. Run it before `build.py`. It needs Pillow (`pip install pillow`).
 
 Don't edit `index.html` or the folders of days and months by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.
@@ -20,7 +21,7 @@ To move the site to another address, change `SITE` at the top of `build.py` and 
 
 ## How it works
 
-Twice a day Claude finds the main news, rewrites it in simple words and saves it to `news.json`. Then `build.py` makes the pages. The website is only files, so hosting is free.
+Four times a day Claude finds the main news, rewrites it in simple words and saves it to `news.json`. Then `build.py` makes the pages. The website is only files, so hosting is free.
 
 The day of the war in Ukraine is counted by the page. Every other number links to its source.
 

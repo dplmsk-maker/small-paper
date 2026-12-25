@@ -17,11 +17,11 @@ HERE = Path(__file__).parent
 MAIN = [("world", "World"), ("ukraine", "Ukraine"), ("ai", "AI"), ("climate", "Climate")]
 LIMIT = 450  # the longest paragraph of a day, in characters; the same number is in template.html
 HOME_TITLE = "World news today in simple words | Small Paper"
-HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day."
+HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated four times a day."
 ABOUT_TITLE = "About Small Paper: world news in simple words"
-ABOUT_TEXT = "Small Paper tells the main world news in simple words, twice a day. How the site works, who writes the stories and where the facts come from."
+ABOUT_TEXT = "Small Paper tells the main world news in simple words, four times a day. How the site works, who writes the stories and where the facts come from."
 ABOUT = ["Small Paper tells the main world news in simple words. Each day has one short paragraph and a few stories about the world, Ukraine, AI and climate, with a video, a song and something new to watch or play.",
-         "The news is updated twice a day, in the morning and in the evening, Madrid time.",
+         "The news is updated four times a day, at about 8:00, 12:00, 16:00 and 20:00, Madrid time.",
          "AI collects and writes the stories from published articles. Every story links to its sources, so you can read more and check the facts. AI can make mistakes."]
 START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
 
@@ -220,6 +220,7 @@ def main():
             ('<title>Small Paper</title>\n<meta name="robots" content="noindex">\n', meta),
             ('<a id="about" href="about/">', f'<a id="about" href="{way}about/">'),
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
+            *((f'<script src="{x}">', f'<script src="{way}{x}?v={crc32((HERE / x).read_bytes()):08x}">') for x in ("looks.js", "sky.js")),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, folder(link[0]), link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),

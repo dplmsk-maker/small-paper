@@ -74,7 +74,7 @@ def card(path, small, large):
 
 def main():
     news = json.loads((HERE / "news.json").read_text())
-    drawn = card(HERE / "card.png", "Updated twice a day", "World news in simple\u00a0words")
+    drawn = card(HERE / "card.png", "Updated four times a day", "World news in simple\u00a0words")
     ahead = (news.get("tomorrow") or {}).get("day")
     for day, words in news["seo"].items():
         if len(day) == 7:  # a month
