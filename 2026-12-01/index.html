@@ -73,6 +73,9 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 @media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
 #days{display:flex;align-items:center;justify-content:center;gap:4px;padding:30px 0 4px;background:var(--bg)}
 #days p,#month{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
+#days p{display:flex;flex-direction:column;align-items:center}
+#swap{display:block;padding:0 14px 8px;margin-top:-4px;color:var(--dim);font-size:15px;font-weight:400;text-underline-offset:3px}
+@media(hover:hover){#swap:hover{color:var(--ink)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #days>button,#cal header button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
 #pick{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}
@@ -88,6 +91,11 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #grid s{opacity:.45;text-decoration:none}
 #grid a,#grid button{color:var(--ink);font-weight:500;cursor:pointer}
 @media(hover:hover){#grid a:hover,#grid button:hover{background:var(--line)}}
+#grid.month{grid-template-columns:repeat(3,1fr);align-content:center;gap:12px 0}
+#grid.month>*{width:100%;border-radius:22px}
+#scale{display:flex;gap:4px;margin-top:10px;padding:3px;border-radius:22px;background:var(--line)}
+#scale button{flex:1;min-height:38px;border:0;border-radius:19px;background:none;color:var(--dim);font:500 15px Inter,system-ui,sans-serif;cursor:pointer}
+#scale [aria-pressed=true]{background:var(--bg);color:var(--ink)}
 #grid [aria-current]{background:var(--ink)!important;color:var(--bg)}
 #view{position:relative;margin-top:14px}
 #view.moving{overflow-y:clip}
@@ -125,15 +133,15 @@ summary b{font-weight:400;line-height:1.45;overflow-wrap:anywhere}
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
-@media(max-width:600px){:root{--text:15.5px;--rows:14.5px;--edge:16px}html{scroll-padding:116px 0 70px}main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+@media(max-width:600px){:root{--text:15.5px;--rows:14.5px;--edge:16px}html{scroll-padding:116px 0 82px}main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
 header{padding-bottom:18px}.logo,#title{font-size:22px}#stats{font-size:15px}.when{margin-bottom:6px;font-size:13.5px}h1{margin-bottom:4px;font-size:min(18px,4.65vw)}
 #tick{height:42px;font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 /* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
-#view{flex:1;display:flex;margin-top:24px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}#days p{font-size:17px}
+#view{flex:1;display:flex;margin-top:24px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}#days p{font-size:17px}#pick{min-height:32px}#swap{margin:0;padding:0 14px 7px;font-size:14px}
 .sum{margin-bottom:auto;padding-bottom:16px;line-height:1.5}
 /* A paragraph that is too long runs behind the lines, which stay at the bottom, and comes out when the page is scrolled. With a line unfolded everything stands in its normal place. */
-.block{padding-top:10px;background:var(--bg)}.block:not(:has(details[open])){position:sticky;bottom:calc(52px + env(safe-area-inset-bottom))}.block:not(:has(details[open]))::before{content:"";position:absolute;inset:-24px 0 100%;background:linear-gradient(#0000,var(--bg));pointer-events:none}
+.block{padding-top:10px;background:var(--bg)}.block:not(:has(details[open])){position:sticky;bottom:calc(64px + env(safe-area-inset-bottom))}.block:not(:has(details[open]))::before{content:"";position:absolute;inset:-24px 0 100%;background:linear-gradient(#0000,var(--bg));pointer-events:none}
 summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 .more{padding-left:0}
 #cal{width:100%;margin:auto 0 0;padding:12px 12px calc(16px + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:18px 18px 0 0}#grid{min-height:300px}
@@ -147,7 +155,7 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 <button id="tick" type="button" aria-label="Show all numbers" aria-haspopup="dialog" hidden><span id="line" aria-hidden="true"></span></button>
 <nav id="days" aria-label="Choose a day">
 <button id="back" type="button" aria-label="Day before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-<p><button id="pick" type="button" aria-haspopup="dialog" title="Open the calendar"><span class="sr">World news, </span><span id="day" aria-live="polite">Tuesday, 1 December 2026</span></button></p>
+<p><button id="pick" type="button" aria-haspopup="dialog" title="Open the calendar"><span class="sr">World news, </span><span id="day" aria-live="polite">Tuesday, 1 December 2026</span></button><a id="swap" hidden></a></p>
 <button id="next" type="button" aria-label="Day after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
 </nav>
 </div>
@@ -157,9 +165,10 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 <p id="asof"></p><div id="all"></div></dialog>
 <dialog id="cal" aria-labelledby="month"><header>
 <button id="older" type="button" aria-label="Month before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-<h2 id="month" aria-live="polite">All days</h2>
+<h2 id="month" aria-live="polite">All pages</h2>
 <button id="newer" type="button" aria-label="Month after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-</header><div id="grid"><a href="../2026-12-26/" aria-label="26 December 2026">26</a><a href="../2026-12-25/" aria-label="25 December 2026">25</a><a href="../2026-12-24/" aria-label="24 December 2026">24</a><a href="../2026-12-23/" aria-label="23 December 2026">23</a><a href="../2026-12-22/" aria-label="22 December 2026">22</a><a href="../2026-12-21/" aria-label="21 December 2026">21</a><a href="../2026-12-20/" aria-label="20 December 2026">20</a><a href="../2026-12-19/" aria-label="19 December 2026">19</a><a href="../2026-12-18/" aria-label="18 December 2026">18</a><a href="../2026-12-17/" aria-label="17 December 2026">17</a><a href="../2026-12-16/" aria-label="16 December 2026">16</a><a href="../2026-12-15/" aria-label="15 December 2026">15</a><a href="../2026-12-14/" aria-label="14 December 2026">14</a><a href="../2026-12-13/" aria-label="13 December 2026">13</a><a href="../2026-12-12/" aria-label="12 December 2026">12</a><a href="../2026-12-11/" aria-label="11 December 2026">11</a><a href="../2026-12-10/" aria-label="10 December 2026">10</a><a href="../2026-12-09/" aria-label="9 December 2026">9</a><a href="../2026-12-08/" aria-label="8 December 2026">8</a><a href="../2026-12-07/" aria-label="7 December 2026">7</a><a href="../2026-12-06/" aria-label="6 December 2026">6</a><a href="../2026-12-05/" aria-label="5 December 2026">5</a><a href="../2026-12-04/" aria-label="4 December 2026">4</a><a href="../2026-12-03/" aria-label="3 December 2026">3</a><a href="../2026-12-02/" aria-label="2 December 2026">2</a><a href="../2026-12-01/" aria-label="1 December 2026">1</a><a href="../2026-11-30/" aria-label="30 November 2026">30</a><a href="../2026-11-29/" aria-label="29 November 2026">29</a><a href="../2026-11-28/" aria-label="28 November 2026">28</a><a href="../2026-11-27/" aria-label="27 November 2026">27</a><a href="../2026-11-26/" aria-label="26 November 2026">26</a></div></dialog>
+</header><div id="grid" class="day"><a href="../2026-12-26/" aria-label="26 December 2026">26</a><a href="../2026-12-25/" aria-label="25 December 2026">25</a><a href="../2026-12-24/" aria-label="24 December 2026">24</a><a href="../2026-12-23/" aria-label="23 December 2026">23</a><a href="../2026-12-22/" aria-label="22 December 2026">22</a><a href="../2026-12-21/" aria-label="21 December 2026">21</a><a href="../2026-12-20/" aria-label="20 December 2026">20</a><a href="../2026-12-19/" aria-label="19 December 2026">19</a><a href="../2026-12-18/" aria-label="18 December 2026">18</a><a href="../2026-12-17/" aria-label="17 December 2026">17</a><a href="../2026-12-16/" aria-label="16 December 2026">16</a><a href="../2026-12-15/" aria-label="15 December 2026">15</a><a href="../2026-12-14/" aria-label="14 December 2026">14</a><a href="../2026-12-13/" aria-label="13 December 2026">13</a><a href="../2026-12-12/" aria-label="12 December 2026">12</a><a href="../2026-12-11/" aria-label="11 December 2026">11</a><a href="../2026-12-10/" aria-label="10 December 2026">10</a><a href="../2026-12-09/" aria-label="9 December 2026">9</a><a href="../2026-12-08/" aria-label="8 December 2026">8</a><a href="../2026-12-07/" aria-label="7 December 2026">7</a><a href="../2026-12-06/" aria-label="6 December 2026">6</a><a href="../2026-12-05/" aria-label="5 December 2026">5</a><a href="../2026-12-04/" aria-label="4 December 2026">4</a><a href="../2026-12-03/" aria-label="3 December 2026">3</a><a href="../2026-12-02/" aria-label="2 December 2026">2</a><a href="../2026-12-01/" aria-label="1 December 2026">1</a><a href="../2026-11-30/" aria-label="30 November 2026">30</a><a href="../2026-11-29/" aria-label="29 November 2026">29</a><a href="../2026-11-28/" aria-label="28 November 2026">28</a><a href="../2026-11-27/" aria-label="27 November 2026">27</a><a href="../2026-11-26/" aria-label="26 November 2026">26</a></div>
+<div id="scale" role="group" aria-label="Show"><button id="by-day" type="button" aria-pressed="true">Days</button><button id="by-month" type="button" aria-pressed="false">Months</button></div></dialog>
 </main><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
@@ -167,26 +176,27 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 // Updated: {"2026-12-25":"<ISO time>"}, when the page of that day last changed. It stands above the paragraph.
 // Picks: {"2026-12-25":{video:{short,title,by,url}, music:{short,title,url}, release:{short,title,by,url}}}, the first three lines.
 // Seo: {"2026-12-25":{topics:"<a few words>", text:"<one or two sentences>"}}, the title and the description for search engines. Only in news.json.
+// Months: {"2026-12":{head,text,ahead:true|false,items:[stories with "from", the day they come from, or none],picks:{video,music,release}}}. ahead: the month has not begun.
 // Tomorrow: {day:"2026-12-26", text:"<paragraph>", items:[stories without day and at]}, what is expected. It is the page after today until that day has news of its own.
 // short: the story in a few words. The page shows it until the reader opens the story.
 // Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url, move:"up"|"down", was}]}. move: compared with the previous value, was; left out when there is none or it is the same. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","World"],["ukraine","Ukraine"],["ai","AI"],["climate","Climate"]]; // the main lines of each day, then all other news
 const LIMIT=450; // the longest paragraph of a day, in characters: about 11 lines on a phone. The rest is cut after a whole sentence. The same number is in build.py.
-const MAX=1000; // stories loaded
 // On the public site build.py makes one page per day from this file. It sets data-root (the way to the home page) and data-day.
-// Without data-root (on claude.ai) the days have no addresses of their own.
+// Without data-root (this file opened directly) the days have no addresses of their own.
 const {root:way,day:first="",home=document.title}=document.documentElement.dataset,root=way?new URL(way,location.href).href:"";
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
 const key=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
-const dayName=k=>{const n=new Date(),near=i=>key(new Date(n.getFullYear(),n.getMonth(),n.getDate()+i)),[a,b,c]=k.split("-").map(Number),d=new Date(a,b-1,c);
+const kind=k=>k.length===7?"month":"day"; // "2026-12" is a month, "2026-12-25" is a day
+const dayName=k=>{if(kind(k)==="month")return date(k,{month:"long",year:"numeric"});const n=new Date(),near=i=>key(new Date(n.getFullYear(),n.getMonth(),n.getDate()+i)),[a,b,c]=k.split("-").map(Number),d=new Date(a,b-1,c);
   const name=k===key(n)?"Today":k===near(-1)?"Yesterday":k===near(1)?"Tomorrow":d.toLocaleDateString("en-GB",{weekday:"long"});
   return name+", "+c+" "+d.toLocaleDateString("en-GB",{month:"short"})+(a===n.getFullYear()?"":" "+a)};
-const date=(k,o)=>new Date(k+"T12:00").toLocaleDateString("en-GB",o);
+const date=(k,o)=>new Date((kind(k)==="month"?k+"-01":k)+"T12:00").toLocaleDateString("en-GB",o);
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));
   return m<2?"Updated just now":m<60?`Updated ${m} minutes ago`:m<120?"Updated 1 hour ago":m<2880?`Updated ${Math.floor(m/60)} hours ago`:"Updated "+new Date(t).toLocaleDateString("en-GB",{day:"numeric",month:"long"})};
 // Stories are shown as text only, never as HTML, and only https links are kept.
-const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:MAIN.some(([g])=>g===x.group)?x.group:"world",main:x.main===true,place:str(x.place),line:str(x.line),short:str(x.short),why:str(x.why),
+const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d(-\d\d)?$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:MAIN.some(([g])=>g===x.group)?x.group:"world",main:x.main===true,place:str(x.place),from:str(x.from),line:str(x.line),short:str(x.short),why:str(x.why),
   links:(Array.isArray(x.links)?x.links:[]).filter(l=>/^https:\/\//.test(l?.url)).map(l=>({name:str(l.name)||"Source",url:l.url}))}))
   .sort((a,b)=>b.day.localeCompare(a.day)||b.at.localeCompare(a.at)||a.n-b.n);
 const story=(x,label)=>{
@@ -194,6 +204,7 @@ const story=(x,label)=>{
   const h=el(label?"h3":"h4");if(label){d.className="main";h.append(el("span",label)," ")}
   if(x.short){const p=el("p",x.line);p.className="line";m.append(p)}
   h.append(el("b",x.short||x.line));s.append(h);if(x.why)m.append(el("p",x.why));
+  if(root&&find(x.from)){const a=el("a",date(x.from,{day:"numeric",month:"long"}));a.href=root+x.from+"/";a.dataset.day=x.from;m.append(a)} // in a month: the day it comes from
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
 // The video, the music or the release of a day. The link to it is inside the unfolded row.
@@ -208,20 +219,25 @@ const pick=(k,kind,name,x)=>{
 const cut=t=>{let out="";for(const s of t.match(/.+?[.!?](?= |$)/g)||[t]){if(out&&out.length+1+s.trim().length>LIMIT)break;out+=(out?" ":"")+s.trim()}return out};
 const section=([k,list])=>{const s=el("section"),used=new Set;
   const t=str(updated?.[k])||list.reduce((a,x)=>x.at>a?x.at:a,"");if(t){const p=el("p",ago(t));p.className="when";p.dataset.at=t;s.append(p)}
-  const top=str(k===ahead?tomorrow.head:heads?.[k]);if(top)s.append(el("h1",top)); // the only h1 of the page
-  const text=str(k===ahead?tomorrow.text:days?.[k]);if(text){const p=el("p",cut(text));p.className="sum";s.append(p)}
-  const part=el("h2","Main of the day");part.className="sr";const block=el("div");block.className="block";block.append(part);s.append(block);
-  for(const[kind,name]of[["video","Video"],["music","Music"],["release","Release"]]){
-    const x=picks?.[k]?.[kind];if(str(x?.title)&&/^https:\/\//.test(x.url))block.append(pick(k,kind,name,x))}
+  const own=months[k]||(k===ahead?tomorrow:null),soon=isSoon(k),top=str(own?own.head:heads?.[k]);if(top)s.append(el("h1",top)); // the only h1 of the page
+  const text=str(own?own.text:days?.[k]);if(text){const p=el("p",cut(text));p.className="sum";s.append(p)}
+  const part=el("h2","Main of the "+kind(k));part.className="sr";const block=el("div");block.className="block";block.append(part);s.append(block);
+  for(const[type,name]of[["video","Video"],["music","Music"],["release","Release"]]){
+    const x=(own?own.picks:picks?.[k])?.[type];if(str(x?.title)&&/^https:\/\//.test(x.url))block.append(pick(k,type,name,x))}
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);block.append(story(x,name))}}
   const rest=list.filter(x=>!used.has(x)).map(x=>story(x));
   if(rest.length){
     const d=el("details"),top=el("summary"),h=el("h3"),items=el("div");d.className="rest";d.dataset.id=k+"rest";d.setAttribute("name",k);
-    h.append(el("span",k===ahead?"Also":used.size?"Other news":"News")," ",el("b",rest.length+(k===ahead?" more":rest.length===1?" story":" stories")));top.append(h);items.append(...rest);d.append(top,items);block.append(d)}
+    h.append(el("span",soon?"Also":used.size?"Other news":"News")," ",el("b",rest.length+(soon?" more":rest.length===1?" story":" stories")));top.append(h);items.append(...rest);d.append(top,items);block.append(d)}
   return s};
-let want=first; // the day to stay on; empty: always the newest day with news
+let want=first; // the day or month to stay on; empty: always the newest day with news
+let months={},lists={day:[],month:[]};
 let stories=[],days={},heads={},updated={},seo={},picks={},tomorrow=null,ahead="",list=[],at=0; // list: [day, its stories], newest first; at: the day on screen; ahead: the day that is only expected, always first in the list
-const newest=()=>ahead?1:0; // the place of the newest day with news
+const newest=()=>ahead?1:0; // the place of the newest day with news in lists.day
+const find=k=>!!k&&lists[kind(k)].some(([x])=>x===k);
+const isSoon=k=>k===ahead||months[k]?.ahead===true; // only expected, not happened yet
+// The words of the link between a day and its month.
+const review=k=>date(k,{month:"long"})+(isSoon(k)?" ahead":k===lists.day[newest()]?.[0].slice(0,7)?" so far":" in review");
 const head=()=>document.querySelectorAll(".when").forEach(p=>p.textContent=ago(p.dataset.at));
 // When a row above folds or the lines leave the bottom of the screen, the row just opened stays where the finger is.
 $("view").addEventListener("click",e=>{
@@ -230,7 +246,10 @@ $("view").addEventListener("click",e=>{
   if(s)requestAnimationFrame(()=>{scrollBy(0,s.getBoundingClientRect().top-y);if(s.getBoundingClientRect().top<$("top").getBoundingClientRect().bottom)s.scrollIntoView({block:"start"})})});
 const label=()=>{
   $("days").hidden=!list.length;if(!list.length)return;
-  $("day").textContent=dayName(list[at][0]);
+  const k=list[at][0],month=kind(k)==="month",to=month?lists.day.slice(newest()).find(([d])=>d.startsWith(k))?.[0]||lists.day[newest()][0]:k.slice(0,7),a=$("swap");
+  $("day").textContent=dayName(k);
+  a.hidden=!find(to);if(!a.hidden){a.textContent=month?"Day by day":review(to);a.href=root+to+"/";a.dataset.day=to}
+  $("back").setAttribute("aria-label",(month?"Month":"Day")+" before");$("next").setAttribute("aria-label",(month?"Month":"Day")+" after");
   $("back").setAttribute("aria-disabled",at>=list.length-1);$("next").setAttribute("aria-disabled",at<=0)};
 const show=raw=>{
   stories=clean(raw);const byDay=new Map;
@@ -238,6 +257,8 @@ const show=raw=>{
   list=[...byDay];ahead="";
   const next=list.length&&tomorrow?.day>list[0][0]?clean((tomorrow.items||[]).map(x=>({...x,day:tomorrow.day}))):[];
   if(next.length){ahead=tomorrow.day;list.unshift([ahead,next])}
+  lists={day:list,month:Object.keys(months).sort().reverse().map(k=>[k,clean((months[k].items||[]).map(x=>({...x,day:k})))])};
+  if(want&&find(want))list=lists[kind(want)];
   at=list.findIndex(([k])=>k===want);if(at<0)at=list.length?newest():0;
   const open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
   peek=drag=null;$("view").className="";$("view").replaceChildren(...list.slice(at,at+1).map(section));
@@ -256,19 +277,24 @@ const canon=document.querySelector("link[rel=canonical]"),site=canon?.href.repla
 const address=()=>{const k=list[at][0];history.pushState(null,"",root+k+"/");title(k)};
 // Without a day it is the home page. build.py writes the same titles into the pages.
 const title=k=>{
-  const d=k&&date(k,{day:"numeric",month:"long",year:"numeric"}),words=str(seo?.[k]?.topics);
-  document.title=k?(k===ahead?"What to expect on ":"World news ")+d+(words?": "+words:""):home;if(canon)canon.href=site+(k?k+"/":"")};
+  const d=k&&(kind(k)==="month"?dayName(k):date(k,{day:"numeric",month:"long",year:"numeric"})),words=str(seo?.[k]?.topics);
+  document.title=k?(isSoon(k)?"What to expect "+(kind(k)==="month"?"in ":"on "):"World news ")+d+(words?": "+words:""):home;if(canon)canon.href=site+(k?k+"/":"")};
 // Slides to another day: the day before (1), the day after (-1) or any other, from dx pixels if a swipe already moved it.
 const go=(by,dx=0,push=true)=>{
   if(!by||!list[at+by])return;
   const step=Math.sign(by),v=$("view"),was=current(),now=peek?.step===by?peek.node:section(list[at+by]);
-  at+=by;want=at===newest()?"":list[at][0];peek=null;label();if(root&&push)address();
+  at+=by;want=list===lists.day&&at===newest()?"":list[at][0];peek=null;label();if(root&&push)address();
   if(v.getBoundingClientRect().top<$("top").getBoundingClientRect().bottom)scrollTo(0,0);
   now.className="";now.inert=false;now.style.transform="";
   if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.className="";return v.replaceChildren(now)}
   was.className="out";was.inert=true;v.replaceChildren(was,now);v.className="moving";
   was.animate({transform:[`translateX(${dx}px)`,`translateX(${step*width()}px)`]},{...MOVE,fill:"forwards"});
   now.animate({transform:[`translateX(${dx-step*width()}px)`,"none"]},MOVE).onfinish=()=>{if(was.isConnected){was.remove();if(!peek)v.className=""}}};
+// Opens any day or month. Between days or between months the page slides, from one scale to the other it fades.
+const jump=(k,push=true)=>{
+  const to=lists[kind(k)];if(to===list)return go(list.findIndex(([x])=>x===k)-at,0,push);
+  list=to;at=list.findIndex(([x])=>x===k);want=list===lists.day&&at===newest()?"":k;peek=drag=null;label();if(root&&push)address();
+  scrollTo(0,0);const now=section(list[at]);$("view").className="";$("view").replaceChildren(now);now.animate({opacity:[0,1]},200)};
 const follow=dx=>{
   const v=$("view"),step=dx>0?1:-1;
   if(peek?.step!==step){
@@ -300,34 +326,45 @@ const showStats=x=>{
 for(const b of[$("stats"),$("tick")])b.addEventListener("click",()=>{$("asof").textContent=stats?.at?ago(stats.at):"";$("board").showModal()});
 $("shut").addEventListener("click",()=>$("board").close());
 for(const d of[$("board"),$("cal")])d.addEventListener("click",e=>{if(e.target===d){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
-// The calendar shows one month. Days without news can't be chosen.
-let month="";
-const drawMonth=()=>{
-  const [y,m]=month.split("-").map(Number),have=new Set(list.map(([k])=>k)),cells=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>el("i",d));
-  for(let n=(new Date(y,m-1,1).getDay()+6)%7;n;n--)cells.push(el("span"));
-  for(let d=1;d<=new Date(y,m,0).getDate();d++){
-    const k=month+"-"+String(d).padStart(2,"0");
-    if(!have.has(k)){cells.push(el("s",String(d)));continue}
-    const c=el(root?"a":"button",String(d));if(root)c.href=root+k+"/";else c.type="button";
-    c.dataset.day=k;c.setAttribute("aria-label",date(k,{weekday:"long",day:"numeric",month:"long"}));if(k===list[at][0])c.setAttribute("aria-current","date");cells.push(c)}
-  $("month").textContent=date(month+"-01",{month:"long",year:"numeric"});$("grid").replaceChildren(...cells);
-  $("older").setAttribute("aria-disabled",month<=list.at(-1)[0].slice(0,7));$("newer").setAttribute("aria-disabled",month>=list[0][0].slice(0,7))};
+// The calendar shows the days of one month or the months of one year. What has no page can't be chosen.
+let scale="day",month=""; // month: the month on show, or the year ("2026") when scale is "month"
+const cell=(k,text,name)=>{
+  if(!lists[k.length===7?"month":"day"].some(([x])=>x===k))return el("s",text);
+  const c=el("a",text);c.href=root+k+"/";c.dataset.day=k;c.setAttribute("aria-label",name);if(k===list[at][0])c.setAttribute("aria-current","date");return c};
+const drawCalendar=()=>{
+  const all=lists[scale].map(([k])=>k),size=scale==="day"?7:4,pad=n=>String(n).padStart(2,"0"),cells=[];
+  const [y,m]=month.split("-").map(Number);
+  if(scale==="day"){
+    for(const d of["Mon","Tue","Wed","Thu","Fri","Sat","Sun"])cells.push(el("i",d));
+    for(let n=(new Date(y,m-1,1).getDay()+6)%7;n;n--)cells.push(el("span"));
+    for(let d=1;d<=new Date(y,m,0).getDate();d++){const k=month+"-"+pad(d);cells.push(cell(k,String(d),date(k,{weekday:"long",day:"numeric",month:"long"})))}
+  }else for(let n=1;n<13;n++){const k=month+"-"+pad(n);cells.push(cell(k,date(k,{month:"long"}),dayName(k)))}
+  $("month").textContent=scale==="day"?dayName(month):month;$("grid").className=scale;$("grid").replaceChildren(...cells);
+  for(const b of["day","month"])$("by-"+b).setAttribute("aria-pressed",b===scale);
+  const unit=scale==="day"?"Month":"Year";$("older").setAttribute("aria-label",unit+" before");$("newer").setAttribute("aria-label",unit+" after");
+  $("older").setAttribute("aria-disabled",month<=all.at(-1).slice(0,size));$("newer").setAttribute("aria-disabled",month>=all[0].slice(0,size))};
 const turn=n=>e=>{
   if(e.currentTarget.getAttribute("aria-disabled")==="true")return;
-  const [y,m]=month.split("-").map(Number);month=key(new Date(y,m-1+n,1)).slice(0,7);drawMonth()};
+  const [y,m=1]=month.split("-").map(Number);month=scale==="day"?key(new Date(y,m-1+n,1)).slice(0,7):String(y+n);drawCalendar()};
 $("older").addEventListener("click",turn(-1));$("newer").addEventListener("click",turn(1));
+// Changing the scale keeps the place: the year of the month on show, or the newest month with days in that year.
+const rescale=to=>{
+  if(to===scale)return;
+  const year=month.slice(0,4),near=lists.day.find(([k])=>k.startsWith(list[at][0].slice(0,7)))||lists.day.find(([k])=>k.startsWith(year))||lists.day[newest()];
+  month=to==="month"?year:near[0].slice(0,7);scale=to;drawCalendar()};
+for(const b of["day","month"])$("by-"+b).addEventListener("click",()=>rescale(b));
 $("pick").addEventListener("click",()=>{
-  if(list.length){month=list[at][0].slice(0,7);drawMonth()}
-  $("cal").style.setProperty("--top",Math.max(8,Math.min($("days").getBoundingClientRect().bottom+4,innerHeight-400))+"px");
+  if(list.length){scale=kind(list[at][0]);month=list[at][0].slice(0,scale==="day"?7:4);drawCalendar()}
+  $("cal").style.setProperty("--top",Math.max(8,Math.min($("days").getBoundingClientRect().bottom+4,innerHeight-450))+"px");
   $("cal").showModal();$("grid").querySelector("[aria-current]")?.focus()});
-$("grid").addEventListener("click",e=>{
-  const c=e.target.closest("[data-day]");if(!c||e.ctrlKey||e.metaKey||e.shiftKey)return;
-  const to=list.findIndex(([k])=>k===c.dataset.day);if(to<0)return; // not loaded: the link opens the page of that day
-  e.preventDefault();$("cal").close();go(to-at)});
+// Links to other days and months change the page without loading it again.
+for(const place of["grid","view","days"])$(place).addEventListener("click",e=>{
+  const c=e.target.closest("a[data-day]");if(!c||e.ctrlKey||e.metaKey||e.shiftKey||!find(c.dataset.day))return; // not loaded: the link opens the page itself
+  e.preventDefault();$("cal").close();jump(c.dataset.day)});
 if(root)addEventListener("popstate",()=>{
-  const k=location.href.slice(root.length).match(/^\d{4}-\d\d-\d\d/)?.[0]||"",to=k?list.findIndex(([d])=>d===k):newest();
-  if(to<0||!list.length)return location.reload();
-  document.querySelectorAll("dialog[open]").forEach(d=>d.close());go(to-at,0,false);
+  const k=location.href.slice(root.length).match(/^\d{4}-\d\d(-\d\d)?/)?.[0]||"",to=k||lists.day[newest()]?.[0];
+  if(!to||!find(to))return location.reload();
+  document.querySelectorAll("dialog[open]").forEach(d=>d.close());jump(to,false);
   title(k)});
 // iPhones ignore the "no zoom" setting of the page, so pinching is stopped here. Computers keep their zoom.
 if(matchMedia("(pointer:coarse)").matches)document.addEventListener("gesturestart",e=>e.preventDefault());
@@ -351,20 +388,9 @@ page.addEventListener("touchend",drop(true));page.addEventListener("touchcancel"
 const fail=()=>{if(!stories.length&&!$("view").children.length){$("msg").hidden=false;$("msg").textContent="Could not load the news. Please try again later."}};
 head();if($("view").dataset.day)$("day").textContent=dayName($("view").dataset.day);let shownDay=key(new Date());
 setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;showStats();if(stories.length)show(stories)}},6e4);
-// On claude.ai the stories come from the page's database. On any other host they come from news.json beside this file.
 (async()=>{
-  if(window.claude?.use){
-    const t=setTimeout(fail,1e4),db=await claude.use("db");
-    if(!db){clearTimeout(t);return fail()}
-    db.collection("stories").orderBy("day","desc").limit(MAX).onSnapshot(
-      q=>{if(q.metadata?.fromCache&&!q.docs.length)return;clearTimeout(t);show(q.docs.map(d=>d.data()))},()=>{clearTimeout(t);fail()});
-    db.doc("stats/days").onSnapshot(d=>{if(d.exists){({days,heads,updated}=d.data());if(stories.length)show(stories)}},()=>{});
-    db.doc("stats/picks").onSnapshot(d=>{if(d.exists){picks=d.data().picks;if(stories.length)show(stories)}},()=>{});
-    db.doc("stats/tomorrow").onSnapshot(d=>{if(d.exists){tomorrow=d.data();if(stories.length)show(stories)}},()=>{});
-    db.doc("stats/latest").onSnapshot(d=>{if(d.exists)showStats(d.data())},()=>{});
-  }else{
-    const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();days=j.days;heads=j.heads;updated=j.updated;seo=j.seo;picks=j.picks||{};tomorrow=j.tomorrow;show(j.stories);showStats(j.stats);
-  }
+  const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();
+  days=j.days;heads=j.heads;updated=j.updated;seo=j.seo;picks=j.picks||{};tomorrow=j.tomorrow;months=j.months||{};show(j.stories);showStats(j.stats);
 })().catch(fail);
 }
 </script></body></html>

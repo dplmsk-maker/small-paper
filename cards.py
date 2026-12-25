@@ -1,4 +1,4 @@
-"""Draws the preview image of each day (<day>/card.png, shown when a link is shared), the one of the home page and the icons.
+"""Draws the preview image of each day and month (<day>/card.png, shown when a link is shared), the one of the home page and the icons.
 
 Run it before build.py: python3 cards.py
 It needs Pillow (pip install pillow). It draws only what is new or has changed. The words come from `seo` in news.json.
@@ -77,6 +77,10 @@ def main():
     drawn = card(HERE / "card.png", "Updated twice a day", "World news in simple\u00a0words")
     ahead = (news.get("tomorrow") or {}).get("day")
     for day, words in news["seo"].items():
+        if len(day) == 7:  # a month
+            soon = news["months"][day].get("ahead")
+            drawn += card(HERE / day / "card.png", ("What to expect in " if soon else "") + f"{date.fromisoformat(day + '-01'):%B %Y}", words["topics"])
+            continue
         d = date.fromisoformat(day)
         # The day that is still expected gets its normal image when its own news arrives.
         expected = day == ahead and not any(x["day"] == day for x in news["stories"])
@@ -87,7 +91,7 @@ def main():
     if not (HERE / "favicon.ico").exists():
         icon(256, True).save(HERE / "favicon.ico", sizes=[(16, 16), (32, 32), (48, 48)])
         icon(96, True).save(HERE / "favicon-96.png")
-    print(f"{drawn} preview images drawn, {len(news['seo'])} days have one")
+    print(f"{drawn} preview images drawn, {len(news['seo'])} days and months have one")
 
 
 if __name__ == "__main__":

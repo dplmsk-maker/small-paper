@@ -1,4 +1,4 @@
-"""Makes the pages of the site from template.html and news.json: the home page, one page per day and the sitemap.
+"""Makes the pages of the site from template.html and news.json: the home page, one page per day, one per month and the sitemap.
 
 Run it after every change: python3 build.py (and cards.py before it, for the preview images)
 Every page has its news in the HTML, so search engines can read it without running the script.
@@ -21,11 +21,15 @@ HOME_TEXT = "The main world news today in one short paragraph: the world, Ukrain
 START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
 
 
-def story(x, label=""):
+def story(x, label="", way=""):
+    """way: the way to the home page, only in a month, where a story links to the day it comes from."""
     tag = "h3" if label else "h4"
     head = f"<{tag}>" + (f"<span>{label}</span> " if label else "") + f"<b>{escape(x.get('short') or x['line'])}</b></{tag}>"
     more = f'<p class="line">{escape(x["line"])}</p>' if x.get("short") else ""
     more += f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
+    if way and x.get("from"):
+        d = date.fromisoformat(x["from"])
+        more += f'<a href="{way}{x["from"]}/" data-day="{x["from"]}">{d.day} {d:%B}</a>'
     more += "".join(f'<a href="{escape(l["url"])}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
                     for l in x["links"] if l["url"].startswith("https://"))
     return (f'<details{" class=" + chr(34) + "main" + chr(34) if label else ""} data-id="{escape(x["day"] + x["line"])}"'
@@ -43,13 +47,13 @@ def pick(day, kind, name, x):
             + f'<a href="{escape(x["url"])}" target="_blank" rel="noopener">{label}</a></div></details>')
 
 
-def section(day, stories, head, text, picks, ahead, at):
-    """One day. at: when it last changed. head: the headline, the only h1 of the page. picks: its video, music and release. ahead: the day has no news yet, only what is expected."""
+def section(day, stories, head, text, picks, soon, at, way):
+    """One day or month. at: when it last changed. head: the headline, the only h1 of the page. picks: its video, music and release. soon: nothing has happened yet, only what is expected. way: the way to the home page."""
     when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
     out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
     out += f"<h1>{escape(head)}</h1>" if head else ""
     out += f'<p class="sum">{escape(cut(text, LIMIT))}</p>' if text else ""
-    out += '<div class="block"><h2 class="sr">Main of the day</h2>'
+    out += '<div class="block"><h2 class="sr">Main of the ' + ("month" if is_month(day) else "day") + "</h2>"
     for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]:
         if (x := picks.get(kind)) and x["url"].startswith("https://"):
             out += pick(day, kind, name, x)
@@ -57,16 +61,23 @@ def section(day, stories, head, text, picks, ahead, at):
         x = next((x for x in stories if x["main"] and x["group"] == group), None)
         if x:
             used.append(x)
-            out += story(x, name)
+            out += story(x, name, way if is_month(day) else "")
     rest = [x for x in stories if x not in used]
     if rest:
-        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h3><span>{"Also" if ahead else "Other news" if used else "News"}</span> '
-                f'<b>{len(rest)}{" more" if ahead else " story" if len(rest) == 1 else " stories"}</b></h3></summary><div>'
-                + "".join(map(story, rest)) + "</div></details>")
+        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h3><span>{"Also" if soon else "Other news" if used else "News"}</span> '
+                f'<b>{len(rest)}{" more" if soon else " story" if len(rest) == 1 else " stories"}</b></h3></summary><div>'
+                + "".join(story(x, "", way if is_month(day) else "") for x in rest) + "</div></details>")
     return f"<section>{out}</div></section>"
 
 
+def is_month(day):
+    return len(day) == 7
+
+
 def long_date(day, weekday=False):
+    """25 December 2026, or December 2026 for a month."""
+    if is_month(day):
+        return f"{date.fromisoformat(day + '-01'):%B %Y}"
     d = date.fromisoformat(day)
     return f"{d:%A}, " * weekday + f"{d.day} {d:%B %Y}"
 
@@ -87,8 +98,8 @@ def image(day=""):
     return f"{SITE}{path}?v={crc32((HERE / path).read_bytes()):08x}"
 
 
-def schema(day, title, head, about, url, published, modified, ahead):
-    """What the page is, for search engines (schema.org)."""
+def schema(day, title, head, about, url, published, modified, soon, month):
+    """What the page is, for search engines (schema.org). month: the month of this day has a page."""
     maker = {"@type": "Organization", "@id": SITE + "#organization", "name": "Small Paper", "url": SITE,
              "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png", "width": 512, "height": 512}}
     website = {"@type": "WebSite", "@id": SITE + "#website", "name": "Small Paper", "url": SITE, "description": HOME_TEXT,
@@ -98,12 +109,13 @@ def schema(day, title, head, about, url, published, modified, ahead):
                                   "dateModified": modified, "isPartOf": {"@id": website["@id"]}, "primaryImageOfPage": image()}]
     else:
         graph = [
-            {"@type": "Article" if ahead else "NewsArticle", "@id": url + "#article", "headline": head or title, "description": about, "image": [image(day)],
+            {"@type": "Article" if soon or is_month(day) else "NewsArticle", "@id": url + "#article", "headline": head or title, "description": about, "image": [image(day)],
              "datePublished": published, "dateModified": modified, "inLanguage": "en", "isAccessibleForFree": True, "mainEntityOfPage": url,
              "author": {"@type": "Organization", "name": "Small Paper", "url": SITE}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Small Paper", "item": SITE},
-                {"@type": "ListItem", "position": 2, "name": long_date(day), "item": url}]},
+                *([] if is_month(day) or not month else [{"@type": "ListItem", "position": 2, "name": long_date(day[:7]), "item": f"{SITE}{day[:7]}/"}]),
+                {"@type": "ListItem", "position": 2 if is_month(day) or not month else 3, "name": long_date(day), "item": url}]},
             website, maker]
     text = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{text}</script>\n'
@@ -116,27 +128,41 @@ def main():
     for x in sorted(sorted(news["stories"], key=lambda x: x["n"]), key=lambda x: (x["day"], x["at"]), reverse=True):
         days.setdefault(x["day"], []).append(x)
     # A reversed stable sort keeps equal items in their old order, so n still counts up inside one update.
-    newest, ahead, soon = next(iter(days)), "", news.get("tomorrow") or {}
-    if soon.get("items") and soon["day"] > newest:
-        ahead = soon["day"]
-        texts, heads = {**texts, ahead: soon["text"]}, {**heads, ahead: soon.get("head", "")}
-        days = {ahead: [{**x, "day": ahead, "at": news["stats"]["at"]} for x in sorted(soon["items"], key=lambda x: x["n"])], **days}
-    order = list(days)
+    newest, ahead, expected = next(iter(days)), "", news.get("tomorrow") or {}
+    if expected.get("items") and expected["day"] > newest:
+        ahead = expected["day"]
+        texts, heads = {**texts, ahead: expected["text"]}, {**heads, ahead: expected.get("head", "")}
+        days = {ahead: [{**x, "day": ahead, "at": news["stats"]["at"]} for x in sorted(expected["items"], key=lambda x: x["n"])], **days}
+    months = {k: news.get("months", {})[k] for k in sorted(news.get("months", {}), reverse=True)}
+    order, picks = list(days), news.get("picks", {})
     changed = {d: news.get("updated", {}).get(d) or max(x["at"] for x in days[d]) for d in order}
+    for k, x in months.items():  # a month has the same parts as a day
+        texts[k], heads[k], picks[k], changed[k] = x["text"], x["head"], x.get("picks", {}), news["updated"][k]
+        days[k] = [{**s, "day": k, "at": ""} for s in sorted(x["items"], key=lambda s: s["n"])]
+    now = newest[:7]
+    soon = {ahead, *(k for k, x in months.items() if x.get("ahead"))}
+
+    def other(day):
+        """The link between a day and its month: address, words."""
+        if is_month(day):
+            return next((d for d in order if d != ahead and d.startswith(day)), newest), "Day by day"
+        k = day[:7]
+        return (k, f"{date.fromisoformat(k + '-01'):%B} " + ("ahead" if k in soon else "so far" if k == now else "in review")) if k in months else None
 
     def page(day, home):
         way = "./" if home else "../"
         words = news.get("seo", {}).get(day, {})
-        title = ("What to expect on " if day == ahead else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
+        title = (f"What to expect {'in' if is_month(day) else 'on'} " if day in soon else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
         about = words.get("text") or cut(texts.get(day) or days[day][0]["line"], 155)
         url = f"{SITE}{day}/"
         if home:
             title, about, url = HOME_TITLE, HOME_TEXT, SITE
-        published = news["stats"]["at"] if day == ahead else max(START, min(x["at"] for x in days[day]))
+        published = min(changed[day], news["stats"]["at"]) if day == ahead or is_month(day) else max(START, min(x["at"] for x in days[day]))
         modified = max(published, changed[day])
-        at = order.index(day)
-        links = [("prev", order[at + 1])] if at + 1 < len(order) else []
-        links += [("next", order[at - 1])] if at else []
+        row = list(months) if is_month(day) else order  # the pages before and after this one
+        at = row.index(day)
+        links = [("prev", row[at + 1])] if at + 1 < len(row) else []
+        links += [("next", row[at - 1])] if at else []
         meta = f'<title>{escape(title)}</title>\n<meta name="description" content="{escape(about)}">\n<link rel="canonical" href="{url}">\n'
         meta += '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">\n'
         picture = "Small Paper: " + ("World news in simple words" if home else title)
@@ -150,9 +176,9 @@ def main():
         meta += (f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="icon" type="image/png" href="{way}favicon-96.png" sizes="96x96">\n'
                  f'<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n<link rel="manifest" href="{way}site.webmanifest">\n')
         meta += "".join(f'<link rel="{rel}" href="{way}{d}/">\n' for rel, d in links)
-        meta += schema("" if home else day, title, heads.get(day), about, url, published, modified, day == ahead)
-        # All days as links, for search engines and in case news.json can't be loaded. The script draws the calendar here.
-        every = "".join(f'<a href="{way}{d}/" aria-label="{long_date(d)}">{int(d[8:])}</a>' for d in order)
+        meta += schema("" if home else day, title, heads.get(day), about, url, published, modified, day in soon, day[:7] in months)
+        # All days and months as links, for search engines and in case news.json can't be loaded. The script draws the calendar here.
+        every = "".join(f'<a href="{way}{d}/" aria-label="{long_date(d)}">{int(d[8:]) if d[8:] else long_date(d)}</a>' for d in [*order, *months])
         html = template
         for old, new in [
             ('<html lang="en">', f'<html lang="en" data-root="{way}"' + ("" if home else f' data-day="{day}" data-home="{escape(HOME_TITLE)}"') + ">"),
@@ -160,9 +186,10 @@ def main():
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
+            ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, link[0], link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
-            ('<div id="grid"></div>', f'<div id="grid">{every}</div>'),
-            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], heads.get(day, ""), texts.get(day, ""), news.get("picks", {}).get(day, {}), day == ahead, changed[day])}</div>'),
+            ('<div id="grid" class="day"></div>', f'<div id="grid" class="day">{every}</div>'),
+            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], heads.get(day, ""), texts.get(day, ""), picks.get(day, {}), day in soon, changed[day], way)}</div>'),
         ]:
             assert html.count(old) == 1, f"template.html must have this exactly once: {old}"
             html = html.replace(old, new)
@@ -170,10 +197,10 @@ def main():
         return html.replace('<meta name="description" content="The main world news, one short and simple line each.">\n', "")
 
     (HERE / "index.html").write_text(page(newest, True))
-    for day in order:
+    for day in [*order, *months]:
         (HERE / day).mkdir(exist_ok=True)
         (HERE / day / "index.html").write_text(page(day, False))
-    urls = [(SITE, changed[newest])] + [(f"{SITE}{d}/", changed[d]) for d in order]
+    urls = [(SITE, changed[newest])] + [(f"{SITE}{d}/", changed[d]) for d in [*order, *months]]
     (HERE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{at}</lastmod></url>\n" for u, at in urls) + "</urlset>\n")
@@ -182,8 +209,8 @@ def main():
         "name": "Small Paper", "short_name": "Small Paper", "description": HOME_TEXT, "lang": "en", "start_url": "./", "display": "browser",
         "background_color": "#ffffff", "theme_color": "#ffffff",
         "icons": [{"src": f"icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}, indent=1) + "\n")
-    print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {len(news.get('picks', {}))} days with video, music and release, "
-          + (f"expected: {ahead}" if ahead else "nothing expected"))
+    print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {sum(d in picks for d in order)} days with video, music and release, "
+          + (f"expected: {ahead}" if ahead else "nothing expected") + f", months: {' '.join(months) or 'none'}")
 
 
 if __name__ == "__main__":
