@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>html{background:#fff}@media(prefers-color-scheme:dark){html{background:#121212}}html[data-theme=dark]{background:#121212}html[data-theme=light]{background:#fff}</style>
 <title>Small Paper</title>
 <meta name="robots" content="noindex">
 <meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A running line of numbers on top, like on TV, opens a view with all numbers by topic: crypto, economy, AI, climate, the war in Ukraine and people. Each day opens with a one-paragraph overview and four very short lines that unfold: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
@@ -7,7 +9,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><!-- media: the page does not wait for the font, otherwise a phone shows an empty white screen until it is there -->
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#121212,#ededed);--dim:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e8e8e8,#2c2c2c);--text:17px;--rows:16px;--edge:clamp(20px,3vw,34px);--g:1;--f:1} /* --text: the size of the description; --rows: of the lines under it; --edge: the space above the logo; --g and --f: how much of the spaces and of the letters is left, set by fit() so that a day fits on the screen */
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}

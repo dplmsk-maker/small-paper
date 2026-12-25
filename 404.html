@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" data-theme="dark" data-wear="night"><head><meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>html{background:#fff}@media(prefers-color-scheme:dark){html{background:#121212}}html[data-theme=dark]{background:#121212}html[data-theme=light]{background:#fff}</style>
 <title>Page not found | Small Paper</title>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><!-- media: the page does not wait for the font, otherwise a phone shows an empty white screen until it is there -->
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#121212,#ededed);--dim:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e8e8e8,#2c2c2c);--text:17px;--rows:16px;--edge:clamp(20px,3vw,34px);--g:1;--f:1} /* --text: the size of the description; --rows: of the lines under it; --edge: the space above the logo; --g and --f: how much of the spaces and of the letters is left, set by fit() so that a day fits on the screen */
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -159,7 +161,8 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 @media print{[data-look] :is(#sky,#lid){display:none}}
 </style><link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
 </head><body><main>
 <div id="top"><header><p class="logo"><a href="/">Small Paper</a></p><div class="links"><a id="about" href="/about/">About</a></div></header></div>
 <div id="view"><section class="plain"><h1>This page does not exist</h1><p>The address may be wrong, or the day has no news here.</p><a href="/" style="color:inherit;text-underline-offset:3px">Read today's news</a></section></div>
-</main></body></html>
+</main><script src="/looks.js?v=a3aab840"></script><script src="/sky.js?v=72d31444"></script></body></html>

@@ -31,6 +31,18 @@ START = "2026-12-25T11:14:00Z"  # the site went online; the days before were add
 OLD = ("2026-11-26", "2026-12-26")  # days in this range had pages at /2026-12-25/, and December at /2026-12/: these addresses lead to the new ones
 
 
+def look(day, looks):
+    """The background of a day, month or year: the same choice as lookOf() in looks.js."""
+    found = re.findall(r'\{id:"(\w+)",mood:"(\w+)"', (HERE / "looks.js").read_text())
+    if looks.get(day) in [x for x, _ in found]:
+        return looks[day]
+    neutral = [x for x, mood in found if mood == "neutral"]
+    first = date.fromisoformat((day + "-01-01")[:10])
+    i = (first - date(1970, 1, 1)).days * 7919 % len(neutral)
+    before = date.fromordinal(first.toordinal() - 1).isoformat()
+    return neutral[(i + 1) % len(neutral)] if looks.get(before) == neutral[i] else neutral[i]
+
+
 def folder(day):
     """2026/12/25 for a day, 2026/12 for a month, 2026 for a year: the folder of its page and its address."""
     return day.replace("-", "/")
@@ -122,7 +134,7 @@ def cut(text, size):
 
 def image(day=""):
     """The address of the preview image that cards.py drew. The number at the end changes with the image, so that no old copy is shown."""
-    path = f"{folder(day)}/card.png" if day and (HERE / folder(day) / "card.png").exists() else "card.png"
+    path = f"{folder(day)}/card.jpg" if day and (HERE / folder(day) / "card.jpg").exists() else "card.jpg"
     return f"{SITE}{path}?v={crc32((HERE / path).read_bytes()):08x}"
 
 
@@ -169,14 +181,22 @@ def numbers(stats):
     return '<div class="nums">' + "".join(f"<section><h2>{escape(g)}</h2>{''.join(rows)}</section>" for g, rows in groups.items()) + "</div>"
 
 
+def script(name, way):
+    """A script of the background. The number at the end changes with the file, so that no old copy is used."""
+    return f'<script src="{way}{name}?v={crc32((HERE / name).read_bytes()):08x}">'
+
+
 def plain(template, title, meta, head, rows, way, back=""):
-    """A page without news: the look comes from template.html, the script stays out."""
+    """A page without news: the look comes from template.html, the script stays out. These pages are always dark, with a background of their own ("night" in looks.js)."""
     top = template[:template.index("</head>")]
     top = re.sub(r'<meta name="(claude:search|robots|description)".*?>\n', "", top).replace("<title>Small Paper</title>\n", f"<title>{escape(title)}</title>\n{meta}")
     icons = f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n'
+    top = top.replace('<html lang="en">', '<html lang="en" data-theme="dark" data-wear="night">')
+    night = script("looks.js", way) + "</script>" + script("sky.js", way) + "</script>"
+    icons += '<meta name="theme-color" content="#121212">\n'
     return (f'{top}{icons}</head><body><main>\n<div id="top"><header><p class="logo"><a href="{way}">Small Paper</a></p>'
             f'<div class="links"><a id="about" href="{way}about/">About</a></div></header></div>\n'
-            f'<div id="view"><section class="plain">{back}<h1>{escape(head)}</h1>{"".join(x if x.startswith("<") else f"<p>{x}</p>" for x in rows)}</section></div>\n</main></body></html>\n')
+            f'<div id="view"><section class="plain">{back}<h1>{escape(head)}</h1>{"".join(x if x.startswith("<") else f"<p>{x}</p>" for x in rows)}</section></div>\n</main>{night}</body></html>\n')
 
 
 def extra(template, name, kind, title, text, head, rows, modified="", back=""):
@@ -272,12 +292,12 @@ def main():
         every = "".join(f'<a href="{way}{folder(d)}/" aria-label="{long_date(d)}">{int(d[8:]) if d[8:] else long_date(d)}</a>' for d in [*order, *months])
         html = template
         for old, new in [
-            ('<html lang="en">', f'<html lang="en" data-root="{way}"' + ("" if home else f' data-day="{day}" data-home="{escape(HOME_TITLE)}"') + ">"),
+            ('<html lang="en">', f'<html lang="en" data-root="{way}" data-wear="{look(day, news.get("looks", {}))}"' + ("" if home else f' data-day="{day}" data-home="{escape(HOME_TITLE)}"') + ">"),
             ('<title>Small Paper</title>\n<meta name="robots" content="noindex">\n', meta),
             ('<a id="about" href="about/">', f'<a id="about" href="{way}about/">'),
             ('<a id="tick" href="stats/"', f'<a id="tick" href="{way}stats/"'),
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
-            *((f'<script src="{x}">', f'<script src="{way}{x}?v={crc32((HERE / x).read_bytes()):08x}">') for x in ("looks.js", "sky.js")),
+            *((f'<script src="{x}">', script(x, way)) for x in ("looks.js", "sky.js")),
             *((f'<a id="{name}" draggable="false" aria-label="Day {word}">',
                f'<a id="{name}" draggable="false" aria-label="{scale(day).capitalize()} {word}" ' + (f'href="{way}{folder(to[0])}/" data-day="{to[0]}">' if to else 'aria-disabled="true">'))
               for name, word, to in (("back", "before", row[at + 1:at + 2]), ("next", "after", row[at - 1:at]))),

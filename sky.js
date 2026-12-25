@@ -1,7 +1,7 @@
 // The moving background of the page. It takes the look of a day from looks.js, colours the page and draws on a canvas behind the text.
 // template.html calls wearLook(day, looks) for every day it shows. Without this file the page simply stays white or black.
 {
-const MELT=3200; // how long one background takes to melt into the next, in milliseconds
+const MELT=1600; // how long one background takes to melt into the next, in milliseconds
 const STRENGTH=.6; // how much of a look's own colour is in the page: 0 is plain black or white, 1 is the full colour
 const WARM=["fire","sunrise","sunset","field","lanterns","heat","sand","amber","peach","joy","spring"]; // looks where grey text needs to be a little lighter
 const root=document.documentElement,part=(tag,id)=>Object.assign(document.createElement(tag),{id});
@@ -22,7 +22,7 @@ const now=()=>still.matches?41.1:performance.now()/1000+40; // a still picture f
 const paint=()=>{
   const wide=W>1100,ease=x=>{const u=Math.max(0,Math.min(1,(Math.abs(x-W/2)-400)/170));return .16+.84*u*u*(3-2*u)},calm=x=>wide?(Math.abs(x-W/2)<470?.6:1):.5,side=x=>wide?ease(x):.2;
   layers=layers.filter(l=>l.look===look||performance.now()<l.end||l.canvas.remove());
-  for(const{look:l,g}of layers){g.clearRect(0,0,W,H);l.draw(g,W,W>600?H:H-bar.offsetHeight,now(),{still:still.matches,light:!!l.own&&!isDark(),calm,side})}};
+  for(const{look:l,g}of layers){g.clearRect(0,0,W,H);l.draw(g,W,W>600?H:H-(bar?.offsetHeight||0),now(),{still:still.matches,light:!!l.own&&!isDark(),calm,side})}};
 const fit=({canvas,g})=>{const r=Math.min(devicePixelRatio||1,1.75);canvas.width=W*r;canvas.height=H*r;g.setTransform(r,0,0,r,0,0)};
 const size=()=>{
   if(innerWidth===W&&Math.abs(innerHeight-H)<130)return; // the bars of a phone's browser come and go while scrolling: the picture only stretches a little
@@ -37,15 +37,15 @@ const dress=()=>{
   paint()};
 globalThis.wearLook=(day,looks)=>{
   const next=lookOf(day,looks||{});if(next===look)return dress();
-  if(!look){root.style.transition="none";paper(Array(4).fill(isDark()?"#121212":"#ffffff"));root.dataset.look=next.id} // the first look grows out of the plain page
+  const first=!look;if(first)root.style.transition="none"; // the first look is there at once, only later ones melt in
   for(const l of layers)if(l.look===look)l.end=performance.now()+MELT;
   look=next;
   if(!layers.some(l=>l.look===next)){ // else the reader came back while it was still melting away: it returns from there
     const canvas=document.createElement("canvas"),l={look:next,canvas,g:canvas.getContext("2d"),end:0};
-    canvas.className="art";canvas.style.opacity=0;sky.append(canvas);fit(l);layers.push(l);
+    canvas.className="art";canvas.style.opacity=0;if(first)canvas.style.transition="none";sky.append(canvas);fit(l);layers.push(l);
     if(layers.length>4)layers.shift().canvas.remove()}
-  sky.offsetWidth;getComputedStyle(root).getPropertyValue("--a");root.style.transition=""; // the browser must see the start before the end
-  dress()};
+  if(first){dress();sky.offsetWidth;getComputedStyle(root).getPropertyValue("--a");root.style.transition=layers[0].canvas.style.transition=""}
+  else{sky.offsetWidth;dress()}}; // the browser must see the start before the end
 // The page has no solid colour any more, so text that slides under the logo or behind the lines of the day is faded out here.
 const tuck=()=>{
   lid.style.height=Math.max(0,top.getBoundingClientRect().bottom+14)+"px";lid.className=scrollY>3?"on":"";
@@ -56,5 +56,9 @@ const loop=ms=>{if(still.matches)return;if(ms-last>31){last=ms;paint()}requestAn
 addEventListener("scroll",tuck,{passive:true});addEventListener("resize",()=>{size();tuck()});view.addEventListener("toggle",tuck,true);
 new MutationObserver(tuck).observe(view,{childList:true});document.fonts?.ready.then(tuck);
 dark.addEventListener("change",dress);still.addEventListener("change",()=>{paint();requestAnimationFrame(loop)});
-size();tuck();requestAnimationFrame(loop);
+// A phone may empty the canvases while the reader is in another app: they are made anew at the moment of coming back.
+const back=()=>{if(!document.hidden){layers.forEach(fit);paint()}};
+document.addEventListener("visibilitychange",back);addEventListener("pageshow",back);
+size();if(root.dataset.wear)wearLook("first",{first:root.dataset.wear}); // build.py writes the look of the page into it, so there is nothing to wait for
+tuck();requestAnimationFrame(loop);
 }

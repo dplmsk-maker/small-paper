@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en" data-theme="dark" data-wear="night"><head><meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
+<style>html{background:#fff}@media(prefers-color-scheme:dark){html{background:#121212}}html[data-theme=dark]{background:#121212}html[data-theme=light]{background:#fff}</style>
 <title>About Small Paper: world news in simple words</title>
 <meta name="description" content="Small Paper tells the main world news in simple words, four times a day. How the site works, who writes the stories and where the facts come from.">
 <link rel="canonical" href="https://small-paper.com/about/">
@@ -9,13 +11,13 @@
 <meta property="og:title" content="About Small Paper: world news in simple words">
 <meta property="og:description" content="Small Paper tells the main world news in simple words, four times a day. How the site works, who writes the stories and where the facts come from.">
 <meta property="og:url" content="https://small-paper.com/about/">
-<meta property="og:image" content="https://small-paper.com/card.png?v=91c20fea">
+<meta property="og:image" content="https://small-paper.com/card.jpg?v=820580e0">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "AboutPage", "@id": "https://small-paper.com/about/", "url": "https://small-paper.com/about/", "name": "About Small Paper: world news in simple words", "description": "Small Paper tells the main world news in simple words, four times a day. How the site works, who writes the stories and where the facts come from.", "inLanguage": "en", "isPartOf": {"@id": "https://small-paper.com/#website"}}, {"@type": "WebSite", "@id": "https://small-paper.com/#website", "name": "Small Paper", "url": "https://small-paper.com/", "publisher": {"@id": "https://small-paper.com/#organization"}}, {"@type": "Organization", "@id": "https://small-paper.com/#organization", "name": "Small Paper", "url": "https://small-paper.com/", "logo": "https://small-paper.com/icon-512.png"}]}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><!-- media: the page does not wait for the font, otherwise a phone shows an empty white screen until it is there -->
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#121212,#ededed);--dim:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e8e8e8,#2c2c2c);--text:17px;--rows:16px;--edge:clamp(20px,3vw,34px);--g:1;--f:1} /* --text: the size of the description; --rows: of the lines under it; --edge: the space above the logo; --g and --f: how much of the spaces and of the letters is left, set by fit() so that a day fits on the screen */
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -169,7 +171,8 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 @media print{[data-look] :is(#sky,#lid){display:none}}
 </style><link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
 </head><body><main>
 <div id="top"><header><p class="logo"><a href="../">Small Paper</a></p><div class="links"><a id="about" href="../about/">About</a></div></header></div>
 <div id="view"><section class="plain"><h1>About Small Paper</h1><p>Small Paper tells the main world news in simple words. Each day has one short paragraph and a few stories about the world, Ukraine, AI and climate, with a video, a song and something new to watch or play.</p><p>The news is updated four times a day, at about 8:00, 12:00, 16:00 and 20:00, Madrid time.</p><p>AI collects and writes the stories from published articles. Every story links to its sources, so you can read more and check the facts. AI can make mistakes.</p></section></div>
-</main></body></html>
+</main><script src="../looks.js?v=a3aab840"></script><script src="../sky.js?v=72d31444"></script></body></html>

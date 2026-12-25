@@ -45,6 +45,8 @@ const LOOKS=[
  {id:"lagoon",mood:"positive",name:"Lagoon",when:"Relief, holidays, travel, sport",sky:["#0f3a58","#0f4a56","#14503f","#1b7a8c"],own:1,draw:blend(["50,140,225","40,190,205","70,210,150"],0.19,"205,255,240",12000,-7,0.5)},
  {id:"joy",mood:"positive",name:"Joy",when:"Wins, music, festivals, records",sky:["#3a1a55","#5a1f4a","#5c2f1c","#7a2f6a"],own:1,draw:blend(["150,70,230","235,65,140","255,145,60"],0.23,"255,225,190",9000,-10,0.6)},
  {id:"breakthrough",mood:"positive",name:"Breakthrough",when:"Medicine, discoveries, inventions",sky:["#141a5a","#2a1c5e","#0f3f58","#3a3aa8"],own:1,draw:blend(["70,90,250","150,80,240","40,190,230"],0.24,"210,230,255",9000,-9,0.6)},
+ // Not for days: About, the numbers, unknown addresses and the share image of the home page. Always dark.
+ {id:"night",mood:"page",name:"Night",when:"The pages About and Stats",sky:["#121a30","#16142a","#0b0b10","#26305a"],own:1,draw:blend(["60,85,170","95,65,150","35,80,105"],.17,"205,215,255",9000,-3,.6)},
 ];
 // The daily update names a look for a day. A day without one gets a random neutral look: always the same one for that date, and never the one from the day before.
 const NEUTRAL=LOOKS.filter(l=>l.mood==="neutral");
