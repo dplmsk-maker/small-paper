@@ -63,6 +63,7 @@ html:has(dialog[open]){overflow:hidden}
 #mail header{align-items:center;padding:0}
 #mail h2{margin:0;font-size:19px;font-weight:600}
 #mail p{margin:6px 0 0;color:var(--dim);font-size:16px}
+#mail a{color:var(--ink);text-underline-offset:3px}
 #form form{display:flex;gap:8px;margin:16px 0 8px}
 #form input,#form button{min-height:44px;border:1px solid var(--line);border-radius:22px;font:400 16px Inter,system-ui,sans-serif}
 #form input{flex:1;padding:0 16px;background:none;color:inherit}#form button{padding:0 18px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
@@ -192,6 +193,8 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 <dialog id="mail" aria-labelledby="mail-title"><header><h2 id="mail-title">Subscribe</h2><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
 <p>One short email a day: what happened yesterday, and what to expect today and tomorrow.</p>
 <div id="form"><p>It starts soon. The form to sign up will be here.</p></div>
+<!-- After the first post on Instagram: take "hidden" away here and delete the line under it. -->
+<p hidden>Follow on <a href="https://www.instagram.com/small_paper_digest/" target="_blank" rel="noopener">Instagram</a></p>
 <p>Instagram and Threads are coming too.</p></dialog>
 <dialog id="cal" aria-labelledby="month"><header>
 <button id="older" type="button" aria-label="Month before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
