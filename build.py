@@ -1,4 +1,4 @@
-"""Makes the pages of the site from template.html and news.json: the home page, one page per month (2026/12/), one per day inside its month (2026/12/25/) and the sitemap.
+"""Makes the pages of the site from template.html and news.json: the home page, one page per year (2026/), one per month (2026/12/), one per day inside its month (2026/12/25/) and the sitemap.
 
 Run it after every change: python3 build.py (and cards.py before it, for the preview images)
 Every page has its news in the HTML, so search engines can read it without running the script.
@@ -32,18 +32,18 @@ OLD = ("2026-11-26", "2026-12-26")  # days in this range had pages at /2026-12-2
 
 
 def folder(day):
-    """2026/12/25 for a day, 2026/12 for a month: the folder of its page and its address."""
+    """2026/12/25 for a day, 2026/12 for a month, 2026 for a year: the folder of its page and its address."""
     return day.replace("-", "/")
 
 
 def story(x, label="", way=""):
-    """way: the way to the home page, only in a month, where a story links to the day it comes from."""
+    """way: the way to the home page, only in a month or a year, where a story links to the day or month it comes from."""
     tag = "h3" if label else "h4"
     head = f"<{tag}>" + (f"<span>{label}</span> " if label else "") + f"<b>{escape(x.get('short') or x['line'])}</b></{tag}>"
     more = f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
     if way and x.get("from"):
-        d = date.fromisoformat(x["from"])
-        more += f'<a href="{way}{folder(x["from"])}/" data-day="{x["from"]}">{d.day} {d:%B}</a>'
+        d = date.fromisoformat((x["from"] + "-01")[:10])
+        more += f'<a href="{way}{folder(x["from"])}/" data-day="{x["from"]}">{f"{d.day} " if is_day(x["from"]) else ""}{d:%B}</a>'
     more += "".join(f'<a href="{escape(l["url"])}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
                     for l in x["links"] if l["url"].startswith("https://"))
     return (f'<details{" class=" + chr(34) + "main" + chr(34) if label else ""} data-id="{escape(x["day"] + x["line"])}"'
@@ -68,12 +68,12 @@ def pick(day, kind, name, x):
 
 
 def section(day, stories, head, text, question, picks, soon, at, way):
-    """One day or month. at: when it last changed. head: the headline, the only h1 of the page. question: the first line. picks: its video, music and release. soon: nothing has happened yet, only what is expected. way: the way to the home page."""
+    """One day, month or year. at: when it last changed. head: the headline, the only h1 of the page. question: the first line. picks: its video, music and release. soon: nothing has happened yet, only what is expected. way: the way to the home page."""
     when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
     out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
     out += f"<h1>{escape(head)}</h1>" if head else ""
     out += f'<p class="sum">{escape(cut(text, LIMIT))}</p>' if text else ""
-    out += '<div class="block"><h2 class="sr">Main of the ' + ("month" if is_month(day) else "day") + "</h2>"
+    out += '<div class="block"><h2 class="sr">Main of the ' + scale(day) + "</h2>"
     out += ask(day, question) if question else ""
     for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]:
         if (x := picks.get(kind)) and x["url"].startswith("https://"):
@@ -82,22 +82,29 @@ def section(day, stories, head, text, question, picks, soon, at, way):
         x = next((x for x in stories if x["main"] and x["group"] == group), None)
         if x:
             used.append(x)
-            out += story(x, name, way if is_month(day) else "")
+            out += story(x, name, "" if is_day(day) else way)
     rest = [x for x in stories if x not in used]
     if rest:
         out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h3><span>{"Also" if soon else "Other news" if used else "News"}</span> '
                 f'<b>{len(rest)}{" more" if soon else " story" if len(rest) == 1 else " stories"}</b></h3></summary><div>'
-                + "".join(story(x, "", way if is_month(day) else "") for x in rest) + "</div></details>")
+                + "".join(story(x, "", "" if is_day(day) else way) for x in rest) + "</div></details>")
     return f"<section>{out}</div></section>"
 
 
-def is_month(day):
-    return len(day) == 7
+def scale(day):
+    """What a key of news.json stands for: "2026", "2026-12" or "2026-12-25"."""
+    return {4: "year", 7: "month", 10: "day"}[len(day)]
+
+
+def is_day(day):
+    return scale(day) == "day"
 
 
 def long_date(day, weekday=False):
-    """25 December 2026, or December 2026 for a month."""
-    if is_month(day):
+    """25 December 2026, December 2026 for a month, 2026 for a year."""
+    if scale(day) == "year":
+        return day
+    if scale(day) == "month":
         return f"{date.fromisoformat(day + '-01'):%B %Y}"
     d = date.fromisoformat(day)
     return f"{d:%A}, " * weekday + f"{d.day} {d:%B %Y}"
@@ -119,8 +126,8 @@ def image(day=""):
     return f"{SITE}{path}?v={crc32((HERE / path).read_bytes()):08x}"
 
 
-def schema(day, title, head, about, url, published, modified, soon, month, question):
-    """What the page is, for search engines (schema.org). month: the month of this day has a page. question: the question on the page, marked up as an FAQ."""
+def schema(day, title, head, about, url, published, modified, soon, above, question):
+    """What the page is, for search engines (schema.org). above: the year and the month of this page that have pages too. question: the question on the page, marked up as an FAQ."""
     maker = {"@type": "Organization", "@id": SITE + "#organization", "name": "Small Paper", "url": SITE,
              "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png", "width": 512, "height": 512}}
     website = {"@type": "WebSite", "@id": SITE + "#website", "name": "Small Paper", "url": SITE, "description": HOME_TEXT,
@@ -130,13 +137,13 @@ def schema(day, title, head, about, url, published, modified, soon, month, quest
                                   "dateModified": modified, "isPartOf": {"@id": website["@id"]}, "primaryImageOfPage": image()}]
     else:
         graph = [
-            {"@type": "Article" if soon or is_month(day) else "NewsArticle", "@id": url + "#article", "headline": head or title, "description": about, "image": [image(day)],
+            {"@type": "Article" if soon or not is_day(day) else "NewsArticle", "@id": url + "#article", "headline": head or title, "description": about, "image": [image(day)],
              "datePublished": published, "dateModified": modified, "inLanguage": "en", "isAccessibleForFree": True, "mainEntityOfPage": url,
              "author": {"@type": "Organization", "name": "Small Paper", "url": SITE + "about/"}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Small Paper", "item": SITE},
-                *([] if is_month(day) or not month else [{"@type": "ListItem", "position": 2, "name": long_date(day[:7]), "item": f"{SITE}{folder(day[:7])}/"}]),
-                {"@type": "ListItem", "position": 2 if is_month(day) or not month else 3, "name": long_date(day), "item": url}]},
+                *({"@type": "ListItem", "position": n, "name": long_date(k), "item": f"{SITE}{folder(k)}/"} for n, k in enumerate(above, 2)),
+                {"@type": "ListItem", "position": 2 + len(above), "name": long_date(day), "item": url}]},
             website, maker]
     if question:
         graph.append({"@type": "FAQPage", "@id": url + "#question", "url": url, "inLanguage": "en", "isPartOf": {"@id": website["@id"]}, "mainEntity": [
@@ -214,31 +221,36 @@ def main():
     months = {k: news.get("months", {})[k] for k in sorted(news.get("months", {}), reverse=True)}
     order, picks, questions = list(days), news.get("picks", {}), news.get("questions", {})
     changed = {d: news.get("updated", {}).get(d) or max(x["at"] for x in days[d]) for d in order}
-    for k, x in months.items():  # a month has the same parts as a day
+    for k, x in months.items():  # a month or a year has the same parts as a day
         texts[k], picks[k], changed[k] = x["text"], x.get("picks", {}), news["updated"][k]
-        heads[k] = f"What to expect in {date.fromisoformat(k + '-01'):%B}" if x.get("ahead") else x["head"]
+        heads[k] = "What to expect in " + (k if scale(k) == "year" else f"{date.fromisoformat(k + '-01'):%B}") if x.get("ahead") else x["head"]
         days[k] = [{**s, "day": k, "at": ""} for s in sorted(x["items"], key=lambda s: s["n"])]
-    now = newest[:7]
     soon = {ahead, *(k for k, x in months.items() if x.get("ahead"))}
 
     def other(day):
-        """The link between a day and its month: address, words."""
-        if is_month(day):
-            return next((d for d in order if d != ahead and d.startswith(day)), newest), "Day by day"
-        k = day[:7]
-        return (k, f"{date.fromisoformat(k + '-01'):%B} " + ("ahead" if k in soon else "so far" if k == now else "in review")) if k in months else None
+        """The links to the same time in the other scales: words, address. The script has the same rules."""
+        for name, size in (("day", 10), ("month", 7), ("year", 4)):
+            if name == scale(day):
+                continue
+            if len(day) > size:
+                to = day[:size]
+            else:
+                near = [k for k in [*order, *months] if scale(k) == name and k.startswith(day)]
+                to = next((k for k in near if k not in soon), near[-1] if near else newest[:size])
+            if to in days:
+                yield name, to
 
     def page(day, home):
-        way = "./" if home else "../../" if is_month(day) else "../../../"
+        way = "./" if home else "../" * (day.count("-") + 1)
         words = news.get("seo", {}).get(day, {})
-        title = (f"What to expect {'in' if is_month(day) else 'on'} " if day in soon else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
+        title = (f"What to expect {'on' if is_day(day) else 'in'} " if day in soon else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
         about = words.get("text") or cut(texts.get(day) or days[day][0]["line"], 155)
         url = f"{SITE}{folder(day)}/"
         if home:
             title, about, url = HOME_TITLE, HOME_TEXT, SITE
-        published = min(changed[day], news["stats"]["at"]) if day == ahead or is_month(day) else max(START, min(x["at"] for x in days[day]))
+        published = min(changed[day], news["stats"]["at"]) if day == ahead or not is_day(day) else max(START, min(x["at"] for x in days[day]))
         modified = max(published, changed[day])
-        row = list(months) if is_month(day) else order  # the pages before and after this one
+        row = order if is_day(day) else [k for k in months if scale(k) == scale(day)]  # the pages before and after this one
         at = row.index(day)
         links = [("prev", row[at + 1])] if at + 1 < len(row) else []
         links += [("next", row[at - 1])] if at else []
@@ -255,7 +267,7 @@ def main():
         meta += (f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="icon" type="image/png" href="{way}favicon-96.png" sizes="96x96">\n'
                  f'<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n<link rel="manifest" href="{way}site.webmanifest">\n')
         meta += "".join(f'<link rel="{rel}" href="{way}{folder(d)}/">\n' for rel, d in links)
-        meta += schema("" if home else day, title, heads.get(day), about, url, published, modified, day in soon, day[:7] in months, questions.get(day))
+        meta += schema("" if home else day, title, heads.get(day), about, url, published, modified, day in soon, [k for k in (day[:4], day[:7]) if k in months and k != day], questions.get(day))
         # All days and months as links, for search engines and in case news.json can't be loaded. The script draws the calendar here.
         every = "".join(f'<a href="{way}{folder(d)}/" aria-label="{long_date(d)}">{int(d[8:]) if d[8:] else long_date(d)}</a>' for d in [*order, *months])
         html = template
@@ -267,11 +279,11 @@ def main():
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
             *((f'<script src="{x}">', f'<script src="{way}{x}?v={crc32((HERE / x).read_bytes()):08x}">') for x in ("looks.js", "sky.js")),
             *((f'<a id="{name}" draggable="false" aria-label="Day {word}">',
-               f'<a id="{name}" draggable="false" aria-label="{"Month" if is_month(day) else "Day"} {word}" ' + (f'href="{way}{folder(to[0])}/" data-day="{to[0]}">' if to else 'aria-disabled="true">'))
+               f'<a id="{name}" draggable="false" aria-label="{scale(day).capitalize()} {word}" ' + (f'href="{way}{folder(to[0])}/" data-day="{to[0]}">' if to else 'aria-disabled="true">'))
               for name, word, to in (("back", "before", row[at + 1:at + 2]), ("next", "after", row[at - 1:at]))),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
-            ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, folder(link[0]), link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),
+            ('<span id="swap"></span>', '<span id="swap">' + "".join(f'<a href="{way}{folder(to)}/" data-day="{to}" aria-label="By {name}: {long_date(to)}">By {name}</a>' for name, to in other(day)) + "</span>"),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
             ('<div id="grid" class="day"></div>', f'<div id="grid" class="day">{every}</div>'),
             ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], heads.get(day, ""), texts.get(day, ""), questions.get(day), picks.get(day, {}), day in soon, changed[day], way)}</div>'),
@@ -287,9 +299,6 @@ def main():
         (HERE / folder(day) / "index.html").write_text(page(day, False))
         if OLD[0] <= day <= OLD[1] or day == OLD[1][:7]:
             moved(day, f"{SITE}{folder(day)}/")
-    for year in {d[:4] for d in order}:  # /2026/ opens the newest month of that year
-        k = next((k for k in months if k <= now and k.startswith(year)), next(d for d in order if d.startswith(year)))
-        moved(year, f"{SITE}{folder(k)}/")
     extra(template, "about", "AboutPage", ABOUT_TITLE, ABOUT_TEXT, "About Small Paper", [escape(x) for x in ABOUT])
     stats = news["stats"]
     when = datetime.fromisoformat(stats["at"].replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
@@ -308,7 +317,7 @@ def main():
         "background_color": "#ffffff", "theme_color": "#ffffff",
         "icons": [{"src": f"icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}, indent=1) + "\n")
     print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {sum(d in picks for d in order)} days with video, music and release, "
-          + (f"expected: {ahead}" if ahead else "nothing expected") + f", months: {' '.join(months) or 'none'}")
+          + (f"expected: {ahead}" if ahead else "nothing expected") + f", months and years: {' '.join(months) or 'none'}")
 
 
 if __name__ == "__main__":

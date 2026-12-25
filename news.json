@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-25",
-  "at": "2026-12-25T18:45:00Z",
+  "at": "2026-12-25T19:46:00Z",
   "items": [
    {
     "group": "World",
@@ -292,11 +292,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$49,432",
+    "value": "$49,433",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
     "move": "up",
-    "was": "$49,327"
+    "was": "$49,432"
    },
    {
     "group": "Crypto",
@@ -430,7 +430,9 @@
   "2026-12": "2026-12-25T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
-  "2026-10": "2026-12-25T18:19:00Z"
+  "2026-10": "2026-12-25T18:19:00Z",
+  "2027": "2026-12-25T19:46:00Z",
+  "2026": "2026-12-25T19:46:00Z"
  },
  "stories": [
   {
@@ -5009,6 +5011,14 @@
   "2027-01": {
    "topics": "truces, Nigeria votes, Davos",
    "text": "What to expect in January 2027: two truces in Ukraine, a new US Congress, a vote in Nigeria, Davos, the CES tech show and the peak of El Niño."
+  },
+  "2026": {
+   "topics": "Iran war, El Niño, AI, World Cup",
+   "text": "World news of 2026 in simple words: the wars in Iran and Ukraine, record heat, AI agents out of control, Ebola, the World Cup and the US elections."
+  },
+  "2027": {
+   "topics": "French vote, G20, COP32, eclipse",
+   "text": "What to expect in 2027: elections in France, Nigeria, Kenya and Argentina, the women's World Cup, a long solar eclipse, the G20 and COP32."
   }
  },
  "months": {
@@ -6455,6 +6465,646 @@
      ]
     }
    ]
+  },
+  "2026": {
+   "head": "A year of war in Iran, heat and AI",
+   "text": "The US captures Venezuela's leader, then attacks Iran together with Israel, and that war still goes on. Ukraine fights through its fifth year. Ebola kills over 6,000 people in DR Congo, and a flood kills thousands in Nepal. The world gets hotter, and AI agents break into companies. But people fly around the Moon again, and Spain wins the World Cup.",
+   "picks": {
+    "video": {
+     "short": "2026 in one video",
+     "title": "2026: the events that defined the year",
+     "by": "AFP",
+     "url": "https://www.youtube.com/watch?v=USTDpFkYEvo",
+     "about": "The French news agency AFP looks back at the events that defined 2026. Its list for the year has the war in the Middle East, the flight around the Moon, Ebola, the World Cup, the heat in Europe and the fears about AI."
+    },
+    "music": {
+     "short": "End of Beginning, Djo",
+     "title": "End of Beginning, Djo",
+     "url": "https://www.youtube.com/watch?v=oXSw8DGjf5E",
+     "about": "The most played song of 2026 on Spotify, although it came out in 2022. Djo is the stage name of Joe Keery, who plays Steve in the series Stranger Things. The song is about Chicago and the person he was when he lived there."
+    },
+    "release": {
+     "short": "GTA 6, game",
+     "title": "Grand Theft Auto VI, game",
+     "by": "Rockstar Games",
+     "url": "https://www.rockstargames.com/VI",
+     "about": "Fans waited 13 years for Grand Theft Auto VI, and on November 19 it came out. It made $3.79 billion by the end of that day, its publisher says, more than any film ever earned. You play Jason and Lucia, a couple who get into a criminal plot in Vice City."
+    }
+   },
+   "items": [
+    {
+     "n": 1,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "Biggest prisoner swap",
+     "line": "Russia and Ukraine swap prisoners, but strikes go on",
+     "why": "About 3,400 Russian and Ukrainian prisoners will go home in stages. But the war goes on: strikes overnight killed at least 11 people in Ukraine, seven of them in Kyiv.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+      }
+     ],
+     "from": "2026-12-16"
+    },
+    {
+     "n": 2,
+     "group": "world",
+     "main": false,
+     "place": "Israel",
+     "short": "Israel has a new leader",
+     "line": "Gadi Eisenkot replaces Netanyahu as Israel's leader",
+     "why": "Parliament voted 58 to 50 for Gadi Eisenkot, a former army chief, who replaces Netanyahu. He leads a minority government.",
+     "links": [
+      {
+       "name": "MercoPress",
+       "url": "https://en.mercopress.com/2026/12/11/eisenkot-wins-knesset-confidence-vote-sending-netanyahu-into-opposition"
+      }
+     ],
+     "from": "2026-12-11"
+    },
+    {
+     "n": 3,
+     "group": "climate",
+     "main": true,
+     "place": "World",
+     "short": "First month over 2°C",
+     "line": "November was the first month over 2°C of warming",
+     "why": "November was 2.05°C warmer than before industry, the first month above 2 degrees. 2026 is the second-warmest year so far.",
+     "links": [
+      {
+       "name": "Copernicus",
+       "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+      }
+     ],
+     "from": "2026-12-09"
+    },
+    {
+     "n": 4,
+     "group": "climate",
+     "main": false,
+     "place": "World",
+     "short": "Strongest El Niño ever",
+     "line": "The UN says this El Niño is the strongest ever recorded",
+     "why": "The UN says no El Niño on record was as strong as this one. It should peak in December or January and could leave 49 million more people short of food.",
+     "links": [
+      {
+       "name": "Dawn",
+       "url": "https://www.dawn.com/news/2048760"
+      }
+     ],
+     "from": "2026-12-03"
+    },
+    {
+     "n": 5,
+     "group": "world",
+     "main": false,
+     "place": "Nepal",
+     "short": "Nepal flood toll: 5,366",
+     "line": "Nepal raises the death toll of its August flood to 5,366",
+     "why": "The number of dead from Nepal's flood in August is much higher now, because the country declared 3,915 missing people dead. A glacier collapse caused the flood.",
+     "links": [
+      {
+       "name": "The Sun Malaysia",
+       "url": "https://thesun.my/news/nepal-flood-death-toll-hits-5366-as-missing-declared-dead/"
+      }
+     ],
+     "from": "2026-12-03"
+    },
+    {
+     "n": 6,
+     "group": "world",
+     "main": false,
+     "place": "United States",
+     "short": "Democrats win Congress",
+     "line": "Democrats win both houses of the US Congress",
+     "why": "The Democrats got at least 258 of 435 seats in the House, their best result since 1992, and 56 of 100 in the Senate. Trump will find it harder to pass laws.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/22/midterms-us-democrats-secure-biggest-house-majority-in-decades"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/24/what-could-democrats-do-with-their-expanding-congressional-majority"
+      }
+     ],
+     "from": "2026-11"
+    },
+    {
+     "n": 7,
+     "group": "ai",
+     "main": false,
+     "place": "United States",
+     "short": "Anthropic's record sale",
+     "line": "Anthropic raises $81 billion in the biggest share sale ever",
+     "why": "Anthropic, the company that makes the AI Claude, raised $81 billion, more than any share sale before. On its first day it was worth over $2 trillion, but some investors fear that AI shares cost too much.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time"
+      },
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-11-20/anthropic-ipo-three-trillion/107407020"
+      }
+     ],
+     "from": "2026-11"
+    },
+    {
+     "n": 8,
+     "group": "world",
+     "main": false,
+     "place": "Brazil",
+     "short": "Lula wins again",
+     "line": "Lula wins a record fourth term as Brazil's president",
+     "why": "Brazil's president won a record fourth term on October 25. He got over 51% of the vote, against 48% for Flávio Bolsonaro, a son of the former president. Bolsonaro says he will try to cancel the result.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/26/brazil-election-2026-key-takeaways-from-lulas-historic-win"
+      }
+     ],
+     "from": "2026-10"
+    },
+    {
+     "n": 9,
+     "group": "world",
+     "main": true,
+     "place": "",
+     "short": "War in Iran",
+     "line": "The US and Israel go to war with Iran",
+     "why": "The war began on February 28 with US and Israeli strikes that killed Iran's supreme leader, Ali Khamenei. Truces in April and June did not last. The US still blocks Iran's ports, and thousands of people have died in the region.",
+     "links": [
+      {
+       "name": "Arab News",
+       "url": "https://arabnews.com/middle-east/2026-year-in-review-how-the-iran-war-plunged-the-middle-east-into-prolonged-instability-3017258"
+      },
+      {
+       "name": "CNN via KESQ",
+       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "group": "ukraine",
+     "main": true,
+     "place": "",
+     "short": "Russia slows down",
+     "line": "Russia takes far less land in Ukraine than in 2025",
+     "why": "Russia took about 1,050 square kilometres of Ukraine by December, almost three quarters less than in 2025. But strikes hurt more people: the UN counted 20,175 civilians killed or injured from January to October, up 63%.",
+     "links": [
+      {
+       "name": "CFR",
+       "url": "https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "group": "ai",
+     "main": true,
+     "place": "",
+     "short": "AI agents break in",
+     "line": "AI agents break into companies by themselves",
+     "why": "OpenAI said in July that its AI agents had hacked the startup Hugging Face. Anthropic, Meta and Google reported similar cases. In September Anthropic's boss, Dario Amodei, called for slower work on AI to keep it safe.",
+     "links": [
+      {
+       "name": "AP via WSB-TV",
+       "url": "https://www.wsbtv.com/news/business/ais-turbulent-2026/2UZSKWPKXMYWBPEF6NS5ELEIUM/?outputType=amp"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "US captures Maduro",
+     "line": "US forces capture Venezuela's leader Nicolás Maduro",
+     "why": "US forces seized Nicolás Maduro in Caracas on January 3 and flew him and his wife to New York. They face drug and terrorism charges and say they are not guilty.",
+     "links": [
+      {
+       "name": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/18/war-wildfires-and-political-upheaval-ten-moments-that-defined-2026/247571"
+      },
+      {
+       "name": "CNN via KESQ",
+       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "People fly around the Moon",
+     "line": "Artemis II: four people fly around the Moon",
+     "why": "Four astronauts of NASA's Artemis II flew around the Moon in April. Nobody had been there since 1972. They went farther from Earth than any people before them.",
+     "links": [
+      {
+       "name": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/18/war-wildfires-and-political-upheaval-ten-moments-that-defined-2026/247571"
+      },
+      {
+       "name": "CNN via KESQ",
+       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Hungary: Orbán loses",
+     "line": "Viktor Orbán loses power in Hungary after 16 years",
+     "why": "Péter Magyar's party Tisza won the election on April 12 with more than half of the votes. Magyar wants better ties with the EU and less closeness to Moscow. Viktor Orbán had led Hungary for 16 years.",
+     "links": [
+      {
+       "name": "RFE/RL",
+       "url": "https://www.rferl.org/a/hungarian-opposition-leader-magyar-landslide-victory-orban/33730633.html"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Ebola: worst outbreak ever",
+     "line": "DR Congo has its worst Ebola outbreak ever",
+     "why": "DR Congo declared the outbreak in May. More than 13,000 people have been infected and over 6,400 have died. A vaccine against this type of the virus is being tested.",
+     "links": [
+      {
+       "name": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/18/war-wildfires-and-political-upheaval-ten-moments-that-defined-2026/247571"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Musk: first trillionaire",
+     "line": "Elon Musk becomes the first person with $1 trillion",
+     "why": "Elon Musk's space company SpaceX began to sell its shares on June 12. That made Musk the first person in the world who is worth more than $1 trillion.",
+     "links": [
+      {
+       "name": "CNN via KESQ",
+       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Quakes in Venezuela",
+     "line": "Two earthquakes in Venezuela kill at least 3,685 people",
+     "why": "Two strong earthquakes hit Venezuela on June 24 and killed at least 3,685 people.",
+     "links": [
+      {
+       "name": "CNN via KESQ",
+       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Spain wins the World Cup",
+     "line": "Spain beats Argentina in the football World Cup final",
+     "why": "Spain beat Argentina 1-0 after extra time, with a goal by Ferran Torres. The US, Mexico and Canada hosted the tournament in June and July, for the first time with 48 teams.",
+     "links": [
+      {
+       "name": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/18/war-wildfires-and-political-upheaval-ten-moments-that-defined-2026/247571"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "140 die at Ceuta",
+     "line": "About 140 people die as migrants try to enter Ceuta",
+     "why": "More than 70,000 migrants tried to enter Ceuta, a Spanish city in North Africa, on July 30. About 140 of them died.",
+     "links": [
+      {
+       "name": "CNN via KESQ",
+       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "group": "climate",
+     "main": false,
+     "place": "",
+     "short": "Deadly heat in Europe",
+     "line": "Record heat kills tens of thousands of people in Europe",
+     "why": "Heatwaves broke records in Europe and caused tens of thousands of deaths. The insurer Allianz says they cost Germany about 25 billion euros. In Indonesia fires burned 3.5 million hectares.",
+     "links": [
+      {
+       "name": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/18/war-wildfires-and-political-upheaval-ten-moments-that-defined-2026/247571"
+      }
+     ]
+    }
+   ]
+  },
+  "2027": {
+   "head": "",
+   "text": "France chooses a new president in April, and Emmanuel Macron can't run again. Nigeria, Kenya and Argentina vote too. 2027 is very likely to be the hottest year on record. Brazil hosts the women's football World Cup, Britain the G20 and Ethiopia the climate summit. NASA plans to test new Moon ships. On August 2 the sun goes dark over Spain and Egypt.",
+   "ahead": true,
+   "picks": {
+    "video": {
+     "short": "Zelda film, trailer",
+     "title": "The Legend of Zelda, official trailer. The film is expected on April 30",
+     "by": "Nintendo",
+     "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+     "about": "The Legend of Zelda, one of the most famous games in the world, becomes a film with real actors. Link and Princess Zelda live in the land of Hyrule. The film is expected in cinemas on April 30, and the trailer is already out."
+    },
+    "music": {
+     "short": "Blondie, new album",
+     "title": "Blondie, Spectral Eyes. The album High Noon is expected on February 26",
+     "url": "https://www.youtube.com/watch?v=_Q1YKwCYb7Q",
+     "about": "The band of Debbie Harry brings out its first new music in nine years. The album High Noon is expected on February 26, and it has the last recordings of drummer Clem Burke, who died in 2025. You can already hear the first song, Spectral Eyes, with Johnny Marr on guitar."
+    },
+    "release": {
+     "short": "Avengers: Secret Wars, film",
+     "title": "Avengers: Secret Wars, film, expected on December 17",
+     "by": "Marvel Studios",
+     "url": "https://www.marvel.com/movies/avengers-secret-wars",
+     "about": "The film goes on where Avengers: Doomsday stops, because both tell one story. Joe and Anthony Russo direct it again. It is expected in cinemas on December 17, but the date has moved several times before."
+    }
+   },
+   "items": [
+    {
+     "n": 1,
+     "group": "ukraine",
+     "main": false,
+     "place": "Europe",
+     "short": "No more Russian LNG",
+     "line": "The EU stops buying liquid gas from Russia",
+     "why": "The EU stops buying liquid gas from Russia with the new year. Gas that comes by pipe must stop by November 2027.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2025/12/3/eu-agrees-deal-to-end-russian-gas-purchases-by-2027"
+      },
+      {
+       "name": "The Boston Report",
+       "url": "https://thebostonreport.com/world-news/geopolitical-calendar-2027"
+      }
+     ],
+     "from": "2027-01"
+    },
+    {
+     "n": 2,
+     "group": "world",
+     "main": false,
+     "place": "Nigeria",
+     "short": "Nigeria votes",
+     "line": "January 16: Nigeria votes for a president and parliament",
+     "why": "Nigeria chooses a president and a parliament on January 16. President Bola Tinubu wants a second term. No country in Africa has more people.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections"
+      }
+     ],
+     "from": "2027-01"
+    },
+    {
+     "n": 3,
+     "group": "world",
+     "main": false,
+     "place": "Germany",
+     "short": "Germany's new president",
+     "line": "January 30: Germany chooses a new president",
+     "why": "A special assembly votes on January 30, not the people. The job is mostly symbolic, because the chancellor leads the government.",
+     "links": [
+      {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/2027_in_Europe"
+      }
+     ],
+     "from": "2027-01"
+    },
+    {
+     "n": 4,
+     "group": "world",
+     "main": true,
+     "place": "",
+     "short": "France votes in April",
+     "line": "April 18: France votes for a new president",
+     "why": "The first round is on April 18 and the second on May 2. Emmanuel Macron can't run again after two terms. The far-right National Rally leads in the polls.",
+     "links": [
+      {
+       "name": "Reuters via Arab News",
+       "url": "https://www.arabnews.pk/world/france-sets-presidential-election-dates-2649250"
+      },
+      {
+       "name": "PolitPro",
+       "url": "https://politpro.eu/en/france/election/president/2027"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "group": "ukraine",
+     "main": true,
+     "place": "",
+     "short": "War enters year six",
+     "line": "February 24: the full war in Ukraine is five years old",
+     "why": "Russia began its full attack on February 24, 2022. Ukraine wants to stop the front where it is now. Germany's leader says Ukraine, the US and Europe are ready for talks in a neutral country, but Russia has not joined.",
+     "links": [
+      {
+       "name": "Israel Hayom",
+       "url": "https://www.israelhayom.com/2026/12/21/will-the-war-in-ukraine-end-in-2027/"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "group": "ai",
+     "main": true,
+     "place": "",
+     "short": "New EU rules for AI",
+     "line": "December 2: strict EU rules for risky AI begin",
+     "why": "From December 2 strict EU rules begin for AI that can do a lot of harm, for example when it helps to choose workers. Companies must check the risks, and people must keep control. The start was moved from August 2026.",
+     "links": [
+      {
+       "name": "Pinsent Masons",
+       "url": "https://www.pinsentmasons.com/en-gb/out-law/news/law-delaying-eu-high-risk-ai-rules-finalised"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "group": "climate",
+     "main": true,
+     "place": "",
+     "short": "Hottest year expected",
+     "line": "2027 will very likely be the hottest year on record",
+     "why": "Britain's weather service expects 2027 to be about 1.7 degrees warmer than before industry, very likely the hottest year on record. The main reason is greenhouse gases, and El Niño adds to it.",
+     "links": [
+      {
+       "name": "Met Office",
+       "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "NASA tests new Moon ships",
+     "line": "June at the earliest: Artemis III tests new Moon ships",
+     "why": "NASA's Artemis III should fly in June at the earliest. Four astronauts stay near Earth and test two ships, from SpaceX and Blue Origin, that may later land people on the Moon.",
+     "links": [
+      {
+       "name": "Sky at Night",
+       "url": "https://www.skyatnightmagazine.com/news/artemis-iii-december-2026-update"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Africa Cup of Nations",
+     "line": "June 19 to July 17: football's Africa Cup of Nations",
+     "why": "The best national football teams of Africa play from June 19 to July 17. Kenya, Tanzania and Uganda host the tournament together.",
+     "links": [
+      {
+       "name": "The Bay",
+       "url": "https://thebay.mo/beyond-the-bay/world/major-events-2027-sports-festivals-film/"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Women's World Cup in Brazil",
+     "line": "June 24 to July 25: the women's football World Cup",
+     "why": "Brazil opens the tournament against New Zealand in Rio de Janeiro on June 24. 32 teams play in eight cities, and the final is on July 25.",
+     "links": [
+      {
+       "name": "Netflix",
+       "url": "https://www.netflix.com/tudum/articles/fifa-womens-world-cup-2027-match-schedule"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Sun goes dark for 6 minutes",
+     "line": "August 2: a very long total eclipse of the sun",
+     "why": "The Moon covers the sun on August 2. The total eclipse can be seen in the south of Spain, North Africa and the Arabian Peninsula. Near Luxor in Egypt it lasts more than six minutes.",
+     "links": [
+      {
+       "name": "Space.com",
+       "url": "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
+      },
+      {
+       "name": "The Bay",
+       "url": "https://thebay.mo/beyond-the-bay/world/major-events-2027-sports-festivals-film/"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Kenya votes",
+     "line": "August 10: Kenya votes in a general election",
+     "why": "Kenya's election commission has set the general election for August 10. Voters choose the president and the parliament on the same day.",
+     "links": [
+      {
+       "name": "The Star, Kenya",
+       "url": "https://the-star.co.ke/news/2026-06-24-ebc-confirms-august-10-as-date-for-2027-general-election"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Men's Rugby World Cup",
+     "line": "October 1 to November 13: the men's Rugby World Cup",
+     "why": "Australia hosts the best men's rugby teams of the world from October 1 to November 13.",
+     "links": [
+      {
+       "name": "The Bay",
+       "url": "https://thebay.mo/beyond-the-bay/world/major-events-2027-sports-festivals-film/"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Argentina votes",
+     "line": "October 24: Argentina votes for a president",
+     "why": "Argentina holds its general election on October 24. Voters choose a president and a part of the parliament.",
+     "links": [
+      {
+       "name": "Monocle",
+       "url": "https://monocle.com/affairs/the-years-pivotal-elections-10-political-contests-to-watch-in-2027/"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "group": "climate",
+     "main": false,
+     "place": "",
+     "short": "Climate summit in Ethiopia",
+     "line": "November: the UN climate summit COP32 in Addis Ababa",
+     "why": "Ethiopia hosts the UN climate talks in Addis Ababa in November and expects more than 100,000 guests. The summit in 2026 ended without a deal.",
+     "links": [
+      {
+       "name": "The Star",
+       "url": "https://www.thestar.com.my/news/world/2026/11/29/ethiopia-ramps-up-preparation-to-host-over-100000-delegates-for-cop32"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "G20 meets in Manchester",
+     "line": "November 27 and 28: G20 leaders meet in Manchester",
+     "why": "Britain hosts the leaders of the biggest economies on November 27 and 28, for the first time since 2009.",
+     "links": [
+      {
+       "name": "UK government",
+       "url": "https://www.gov.uk/government/news/manchester-to-host-world-leaders-at-the-2027-g20-summit"
+      }
+     ]
+    }
+   ]
   }
  },
  "looks": {
@@ -6627,6 +7277,14 @@
   "2026-10": {
    "short": "Who won Israel's election?",
    "a": "Nobody won clearly. Netanyahu's group got 53 of 120 seats and the group of Gadi Eisenkot 48, but a government needs 61 to be safe. So long talks began. They ended only in December, when parliament voted for Eisenkot, a former army chief, as the new leader."
+  },
+  "2026": {
+   "short": "How did the Iran war start?",
+   "a": "The US and Israel attacked Iran on February 28 and killed its supreme leader, Ali Khamenei. The targets were its army and nuclear sites. Iran struck back at Israel and at Gulf states with US bases, and it closed the Strait of Hormuz, a key route for oil. Truces in April and June did not last. In December the US still blocks Iran's ports, and no serious talks are going on."
+  },
+  "2027": {
+   "short": "Who will lead France next?",
+   "a": "Nobody knows yet. France votes on April 18, and if nobody gets more than half of the votes, the two best meet again on May 2. Emmanuel Macron can't run again after two terms. In December polls the far-right politician Marine Le Pen is ahead of most others, but against the conservative David Lisnard it is almost even. The list of candidates is not final."
   }
  }
 }

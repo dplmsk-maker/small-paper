@@ -1,4 +1,4 @@
-"""Draws the preview image of each day and month (2026/12/25/card.png, shown when a link is shared), the one of the home page and the icons.
+"""Draws the preview image of each day, month and year (2026/12/25/card.png, shown when a link is shared), the one of the home page and the icons.
 
 Run it before build.py: python3 cards.py
 It needs Pillow (pip install pillow). It draws only what is new or has changed. The words come from `seo` in news.json.
@@ -77,9 +77,9 @@ def main():
     drawn = card(HERE / "card.png", "Updated four times a day", "World news in simple\u00a0words")
     ahead = (news.get("tomorrow") or {}).get("day")
     for day, words in news["seo"].items():
-        if len(day) == 7:  # a month
+        if len(day) < 10:  # a month or a year
             soon = news["months"][day].get("ahead")
-            drawn += card(HERE / day.replace("-", "/") / "card.png", ("What to expect in " if soon else "") + f"{date.fromisoformat(day + '-01'):%B %Y}", words["topics"])
+            drawn += card(HERE / day.replace("-", "/") / "card.png", ("What to expect in " if soon else "") + (day if len(day) == 4 else f"{date.fromisoformat(day + '-01'):%B %Y}"), words["topics"])
             continue
         d = date.fromisoformat(day)
         # The day that is still expected gets its normal image when its own news arrives.

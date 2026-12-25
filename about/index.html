@@ -69,8 +69,9 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #days{display:flex;align-items:center;justify-content:center;gap:4px;padding:calc(30px*var(--g)) 0 calc(4px*var(--g));background:var(--bg)}
 #days p,#month{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days p{display:flex;flex-direction:column;align-items:center}
-#swap{display:block;padding:0 14px 8px;margin-top:-4px;color:var(--dim);font-size:15px;font-weight:400;text-underline-offset:3px}
-@media(hover:hover){#swap:hover{color:var(--ink)}}
+#swap{display:flex;margin-top:-4px;font-size:15px;font-weight:400}
+#swap a{padding:0 9px 8px;color:var(--dim);text-underline-offset:3px}
+@media(hover:hover){#swap a:hover{color:var(--ink)}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #days>a,#cal header button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
 #pick{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}
@@ -86,8 +87,9 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #grid s{opacity:.45;text-decoration:none}
 #grid a,#grid button{color:var(--ink);font-weight:500;cursor:pointer}
 @media(hover:hover){#grid a:hover,#grid button:hover{background:var(--line)}}
-#grid.month{grid-template-columns:repeat(3,1fr);align-content:center;gap:12px 0}
-#grid.month>*{width:100%;border-radius:22px}
+#grid.month,#grid.year{grid-template-columns:repeat(3,1fr);align-content:center;gap:12px 0}
+#grid.year{grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}
+#grid.month>*,#grid.year>*{width:100%;border-radius:22px}
 #scale{display:flex;gap:4px;margin-top:10px;padding:3px;border-radius:22px;background:var(--line)}
 #scale button{flex:1;min-height:38px;border:0;border-radius:19px;background:none;color:var(--dim);font:500 15px Inter,system-ui,sans-serif;cursor:pointer}
 #scale [aria-pressed=true]{background:var(--bg);color:var(--ink)}
@@ -133,7 +135,7 @@ header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#join,#abo
 #tick{height:calc(32px + 10px*var(--g));font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 /* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
-#view{flex:1;display:flex;margin-top:calc(24px*(.3 + .7*var(--g)))}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}#days p{font-size:17px}#pick{min-height:32px}#swap{margin:0;padding:0 14px 7px;font-size:14px}
+#view{flex:1;display:flex;margin-top:calc(24px*(.3 + .7*var(--g)))}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}#days p{font-size:17px}#pick{min-height:32px}#swap{margin:0;font-size:14px}#swap a{padding:0 9px 7px}
 .sum{margin-bottom:auto;padding-bottom:calc(16px*(.3 + .7*var(--g)));line-height:calc(1.38 + .12*var(--g))}
 /* If even the smallest size is too large for a screen, the paragraph runs behind the lines and comes out when the page is scrolled. */
 .block{padding-top:calc(10px*var(--g));background:var(--bg)}.block:not(:has(details[open])){position:sticky;bottom:calc(64px + env(safe-area-inset-bottom))}.block:not(:has(details[open]))::before{content:"";position:absolute;inset:-24px 0 100%;background:linear-gradient(#0000,var(--bg));pointer-events:none}
