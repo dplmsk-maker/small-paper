@@ -40,8 +40,7 @@ def story(x, label="", way=""):
     """way: the way to the home page, only in a month, where a story links to the day it comes from."""
     tag = "h3" if label else "h4"
     head = f"<{tag}>" + (f"<span>{label}</span> " if label else "") + f"<b>{escape(x.get('short') or x['line'])}</b></{tag}>"
-    more = f'<p class="line">{escape(x["line"])}</p>' if x.get("short") else ""
-    more += f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
+    more = f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
     if way and x.get("from"):
         d = date.fromisoformat(x["from"])
         more += f'<a href="{way}{folder(x["from"])}/" data-day="{x["from"]}">{d.day} {d:%B}</a>'
@@ -55,16 +54,16 @@ def story(x, label="", way=""):
 def ask(day, x):
     """The most important question of the day or month, with the answer inside the unfolded row."""
     return (f'<details class="main ask" data-id="{day}question" name="{day}"><summary><h3><span>Question</span> <b>{escape(x["short"])}</b></h3></summary>'
-            f'<div class="more"><h4 class="line">{escape(x["q"])}</h4><p>{escape(x["a"])}</p></div></details>')
+            f'<div class="more"><p>{escape(x["a"])}</p></div></details>')
 
 
 def pick(day, kind, name, x):
     """The video, the music or the release of a day. The link to it is inside the unfolded row."""
     host = re.sub(r"^www\.", "", urlsplit(x["url"]).hostname)
     label = ("Listen" if kind == "music" else "Watch") + " on YouTube" if host == "youtube.com" else f"Open {host}"
-    title, short = escape(x["title"]), escape(x.get("short") or x["title"])
+    short = escape(x.get("short") or x["title"])
     return (f'<details class="main pick" data-id="{day}{kind}" name="{day}"><summary><h3><span>{name}</span> <b>{short}</b></h3></summary>'
-            '<div class="more">' + (f'<p class="line">{title}</p>' if short != title else "") + (f'<p>{escape(x["about"])}</p>' if x.get("about") else "") + (f'<p>From {escape(x["by"])}</p>' if x.get("by") else "")
+            '<div class="more">' + (f'<p>{escape(x["about"])}</p>' if x.get("about") else "") + (f'<p>From {escape(x["by"])}</p>' if x.get("by") else "")
             + f'<a href="{escape(x["url"])}" target="_blank" rel="noopener">{label}</a></div></details>')
 
 
@@ -141,7 +140,7 @@ def schema(day, title, head, about, url, published, modified, soon, month, quest
             website, maker]
     if question:
         graph.append({"@type": "FAQPage", "@id": url + "#question", "url": url, "inLanguage": "en", "isPartOf": {"@id": website["@id"]}, "mainEntity": [
-            {"@type": "Question", "name": question["q"], "acceptedAnswer": {"@type": "Answer", "text": question["a"]}}]})
+            {"@type": "Question", "name": question["short"], "acceptedAnswer": {"@type": "Answer", "text": question["a"]}}]})
     text = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{text}</script>\n'
 

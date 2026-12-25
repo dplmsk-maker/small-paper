@@ -4,43 +4,267 @@
   "at": "2026-12-25T18:45:00Z",
   "items": [
    {
-    "group": "Crypto",
-    "value": "$49,432",
-    "label": "bitcoin",
-    "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$49,327"
-   },
-   {
-    "group": "Crypto",
-    "value": "$1,576",
-    "label": "ether",
-    "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,568"
-   },
-   {
-    "group": "Crypto",
-    "value": "$61",
-    "label": "solana",
-    "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "down",
-    "was": "$62"
-   },
-   {
-    "group": "Crypto",
-    "value": "$1.8 trillion",
-    "label": "all crypto together",
-    "url": "https://coincodex.com/article/97518/daily-market-update-for-december-25-2026",
+    "group": "World",
+    "value": "8.33 billion",
+    "label": "people in the world",
+    "url": "https://atlasfigures.com/population/world/",
     "move": "up"
    },
    {
-    "group": "Crypto",
-    "value": "15 of 100",
-    "label": "fear and greed index",
-    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
+    "group": "World",
+    "value": "118 million",
+    "label": "people forced to leave home",
+    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
     "move": "up",
-    "was": "13 of 100"
+    "was": "117.9 million"
+   },
+   {
+    "group": "World",
+    "value": "645 million",
+    "label": "people in hunger, 2025",
+    "url": "https://www.wfp.org/news/un-report-global-hunger-levels-ease-third-consecutive-year-regional-disparities-persist",
+    "move": "down",
+    "was": "659 million in 2024"
+   },
+   {
+    "group": "World",
+    "value": "140",
+    "label": "armed conflicts, 2025",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/wars-between-states-reach-80-year-high-as-200000-die-in-conflict/"
+   },
+   {
+    "group": "World",
+    "value": "204,000",
+    "label": "killed in conflicts, 2025",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/15/wars-between-states-reach-80-year-high-as-200000-die-in-conflict/",
+    "move": "down"
+   },
+   {
+    "group": "World",
+    "value": "74,906",
+    "label": "killed in Gaza, ministry says",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf",
+    "move": "up"
+   },
+   {
+    "group": "War in Ukraine",
+    "auto": "war-day",
+    "label": "days of full war in Ukraine",
+    "move": "up"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "About 19%",
+    "label": "Ukraine held by Russia",
+    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026",
+    "move": "down"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "Almost 18,000",
+    "label": "civilians killed in Ukraine",
+    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "5.7 million",
+    "label": "Ukrainians living abroad",
+    "url": "https://en.interfax.com.ua/news/general/1254811.html"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "3.7 million",
+    "label": "moved inside Ukraine by war",
+    "url": "https://en.interfax.com.ua/news/general/1254811.html"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "1.7 million",
+    "label": "Russian losses, Ukraine says",
+    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
+    "move": "up"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "₴44.82",
+    "label": "one US dollar in Ukraine",
+    "url": "https://bank.gov.ua/en/markets/exchangerates",
+    "move": "down",
+    "was": "₴44.95"
+   },
+   {
+    "group": "AI",
+    "value": "1.2 billion",
+    "label": "people use ChatGPT weekly",
+    "url": "https://news.aibase.com/news/32683",
+    "move": "up",
+    "was": "1 billion"
+   },
+   {
+    "group": "AI",
+    "value": "Over 1 billion",
+    "label": "people use Gemini monthly",
+    "url": "https://ppc.land/gemini-app-gains-350m-users-in-a-year-to-pass-1bn-alphabet-says/",
+    "move": "up",
+    "was": "650 million a year ago"
+   },
+   {
+    "group": "AI",
+    "value": "$730 billion",
+    "label": "Big Tech spending, with AI",
+    "url": "https://www.yieldtheory.app/research/hyperscaler-ai-capex-tracker-2026"
+   },
+   {
+    "group": "AI",
+    "value": "$3.4 trillion",
+    "label": "value of Nvidia, AI chips",
+    "url": "https://companiesmarketcap.com/nvidia/marketcap/",
+    "move": "up",
+    "was": "$3.38 trillion"
+   },
+   {
+    "group": "AI",
+    "value": "$2.07 trillion",
+    "label": "value of Anthropic",
+    "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
+    "move": "up",
+    "was": "$1.84 trillion"
+   },
+   {
+    "group": "AI",
+    "value": "1.5%",
+    "label": "data centers, share of power",
+    "url": "https://ourworldindata.org/how-much-energy-do-data-centers-and-artificial-intelligence-use"
+   },
+   {
+    "group": "Climate",
+    "value": "+2.05°C",
+    "label": "November heat vs 1850–1900",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "move": "up",
+    "was": "+1.75°C in October"
+   },
+   {
+    "group": "Climate",
+    "value": "429 ppm",
+    "label": "CO₂ in the air",
+    "url": "https://gml.noaa.gov/ccgg/trends/",
+    "move": "up",
+    "was": "426 ppm a year ago"
+   },
+   {
+    "group": "Climate",
+    "value": "+2.73°C",
+    "label": "El Niño, warmer than normal",
+    "url": "https://buttondown.com/elninolive/archive/oni-273-u00b0-c-the-highest-on-record/",
+    "move": "up",
+    "was": "+2.51°C"
+   },
+   {
+    "group": "Climate",
+    "value": "20.9°C",
+    "label": "sea surface, November record",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "move": "down",
+    "was": "20.95°C in October"
+   },
+   {
+    "group": "Climate",
+    "value": "−10%",
+    "label": "Arctic sea ice vs normal",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "move": "down",
+    "was": "−9% in October"
+   },
+   {
+    "group": "Climate",
+    "value": "33.8%",
+    "label": "renewable electricity, 2025",
+    "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/"
+   },
+   {
+    "group": "European Union",
+    "value": "452 million",
+    "label": "people in the EU",
+    "url": "https://www.brusselstimes.com/2223770/eus-population-grew-by-more-than-700000-people-in-2025",
+    "move": "up",
+    "was": "451.3 million"
+   },
+   {
+    "group": "European Union",
+    "value": "1.4%",
+    "label": "EU economic growth, 2026",
+    "url": "https://commission.europa.eu/news-and-media/news/autumn-2026-economic-forecast-continued-growth-amid-higher-inflation-2026-11-17_en"
+   },
+   {
+    "group": "European Union",
+    "value": "3.7%",
+    "label": "price rise in the euro area",
+    "url": "https://stockanalysis.com/news/eurozone-inflation-eases-november-2026/",
+    "move": "down",
+    "was": "4.0% in October"
+   },
+   {
+    "group": "European Union",
+    "value": "6.2%",
+    "label": "people without work in the EU",
+    "url": "https://www.destatis.de/Europa/EN/Topic/Population-Labour-Social-Issues/Labour-market/EULabourMarketCrisis.html"
+   },
+   {
+    "group": "European Union",
+    "value": "2.75%",
+    "label": "interest rate in the euro area",
+    "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+    "move": "up",
+    "was": "2.50%"
+   },
+   {
+    "group": "European Union",
+    "value": "$1.07",
+    "label": "one euro",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+   },
+   {
+    "group": "European Union",
+    "value": "56%",
+    "label": "gas stores in the EU, full",
+    "url": "https://www.uniindia.com/international/gas-reserves-eu/285421",
+    "move": "down",
+    "was": "64% early in December"
+   },
+   {
+    "group": "European Union",
+    "value": "135,700",
+    "label": "irregular arrivals, Jan to Nov",
+    "url": "https://www.lovguiden.dk/en/det-offentlige/frontex/2026-12-11-frontex-irregular-eu-crossings-down-19-as-canary-islands-hit-record-month",
+    "move": "down"
+   },
+   {
+    "group": "European Union",
+    "value": "$300 billion",
+    "label": "EU help for Ukraine so far",
+    "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/Ukraine%20Factsheet%20December%2015%2C%202026.pdf"
+   },
+   {
+    "group": "Economy",
+    "value": "3.2%",
+    "label": "world economic growth, 2026",
+    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are",
+    "move": "up"
+   },
+   {
+    "group": "Economy",
+    "value": "3.7%",
+    "label": "price rise in the US in a year",
+    "url": "https://tradingeconomics.com/united-states/inflation-cpi"
+   },
+   {
+    "group": "Economy",
+    "value": "4 to 4.25%",
+    "label": "interest rate in the US",
+    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "move": "up",
+    "was": "3.75 to 4%"
    },
    {
     "group": "Economy",
@@ -67,126 +291,43 @@
     "was": "$3,581"
    },
    {
-    "group": "Economy",
-    "value": "$1.07",
-    "label": "one euro",
-    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    "group": "Crypto",
+    "value": "$49,432",
+    "label": "bitcoin",
+    "url": "https://www.coingecko.com/en/coins/bitcoin",
+    "move": "up",
+    "was": "$49,327"
    },
    {
-    "group": "Economy",
-    "value": "₴44.82",
-    "label": "one US dollar in Ukraine",
-    "url": "https://bank.gov.ua/en/markets/exchangerates",
+    "group": "Crypto",
+    "value": "$1,576",
+    "label": "ether",
+    "url": "https://www.coingecko.com/en/coins/ethereum",
+    "move": "up",
+    "was": "$1,568"
+   },
+   {
+    "group": "Crypto",
+    "value": "$1.8 trillion",
+    "label": "all crypto together",
+    "url": "https://coincodex.com/article/97518/daily-market-update-for-december-25-2026",
+    "move": "up"
+   },
+   {
+    "group": "Crypto",
+    "value": "$61",
+    "label": "solana",
+    "url": "https://www.coingecko.com/en/coins/solana",
     "move": "down",
-    "was": "₴44.95"
+    "was": "$62"
    },
    {
-    "group": "Economy",
-    "value": "3.7%",
-    "label": "price rise in the US in a year",
-    "url": "https://tradingeconomics.com/united-states/inflation-cpi"
-   },
-   {
-    "group": "Economy",
-    "value": "3.2%",
-    "label": "world economic growth, 2026",
-    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are",
-    "move": "up"
-   },
-   {
-    "group": "AI",
-    "value": "1.2 billion",
-    "label": "people use ChatGPT weekly",
-    "url": "https://news.aibase.com/news/32683",
+    "group": "Crypto",
+    "value": "15 of 100",
+    "label": "fear and greed index",
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
     "move": "up",
-    "was": "1 billion"
-   },
-   {
-    "group": "AI",
-    "value": "$730 billion",
-    "label": "Big Tech spending, with AI",
-    "url": "https://www.yieldtheory.app/research/hyperscaler-ai-capex-tracker-2026"
-   },
-   {
-    "group": "AI",
-    "value": "$3.4 trillion",
-    "label": "value of Nvidia, AI chips",
-    "url": "https://companiesmarketcap.com/nvidia/marketcap/",
-    "move": "up",
-    "was": "$3.38 trillion"
-   },
-   {
-    "group": "Climate",
-    "value": "+2.05°C",
-    "label": "November heat vs 1850–1900",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
-    "move": "up",
-    "was": "+1.75°C in October"
-   },
-   {
-    "group": "Climate",
-    "value": "429 ppm",
-    "label": "CO₂ in the air",
-    "url": "https://gml.noaa.gov/ccgg/trends/",
-    "move": "up",
-    "was": "426 ppm a year ago"
-   },
-   {
-    "group": "Climate",
-    "value": "20.9°C",
-    "label": "sea surface, November record",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
-    "move": "down",
-    "was": "20.95°C in October"
-   },
-   {
-    "group": "Climate",
-    "value": "−10%",
-    "label": "Arctic sea ice vs normal",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
-    "move": "down",
-    "was": "−9% in October"
-   },
-   {
-    "group": "War in Ukraine",
-    "auto": "war-day",
-    "label": "days of full war in Ukraine",
-    "move": "up"
-   },
-   {
-    "group": "War in Ukraine",
-    "value": "About 19%",
-    "label": "Ukraine held by Russia",
-    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026",
-    "move": "down"
-   },
-   {
-    "group": "War in Ukraine",
-    "value": "Almost 18,000",
-    "label": "civilians killed in Ukraine",
-    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
-   },
-   {
-    "group": "War in Ukraine",
-    "value": "1.7 million",
-    "label": "Russian losses, Ukraine says",
-    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
-    "move": "up"
-   },
-   {
-    "group": "People",
-    "value": "8.33 billion",
-    "label": "people in the world",
-    "url": "https://atlasfigures.com/population/world/",
-    "move": "up"
-   },
-   {
-    "group": "People",
-    "value": "118 million",
-    "label": "people forced to leave home",
-    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
-    "move": "up",
-    "was": "117.9 million"
+    "was": "13 of 100"
    }
   ]
  },
@@ -301,7 +442,7 @@
    "place": "",
    "short": "19 die in Nigeria crush",
    "line": "A crush at a charity event in Nigeria killed 19 people",
-   "why": "People in Calabar had heard that rice would be given out for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
+   "why": "People in Calabar had heard that a charity would give out rice for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -318,7 +459,7 @@
    "place": "",
    "short": "Finland: it was a missile",
    "line": "Finland says it probably shot down a Russian missile",
-   "why": "It flew over Finland for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at his country, but Russia's ambassador has to explain.",
+   "why": "Finland says it probably shot down a Russian missile, which flew over the country for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at Finland, but Russia's ambassador has to explain.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -335,7 +476,7 @@
    "place": "",
    "short": "Japan's record army budget",
    "line": "Japan plans its biggest defence budget ever",
-   "why": "It is worth about 77 billion euros, almost 50% more than this year. Japan worries about China's ships in the Pacific.",
+   "why": "Japan plans to spend about 77 billion euros on defence, almost 50% more than this year. It worries about China's ships in the Pacific.",
    "links": [
     {
      "name": "Euronews",
@@ -352,7 +493,7 @@
    "place": "",
    "short": "Air strike on a Yemen port",
    "line": "An air strike hit a fuel port in Yemen and killed two",
-   "why": "The Houthis, who control the port, say this and blame Saudi Arabia, which has not answered. Near the city of Taiz more than 4,000 families fled in one day.",
+   "why": "Two people died in the strike on a fuel port. The Houthis, who control it, blame Saudi Arabia, which has not answered. Near the city of Taiz more than 4,000 families fled in one day.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -369,7 +510,7 @@
    "place": "",
    "short": "Hackers hit Korea's customs",
    "line": "Hackers may have data of 860,000 travellers to South Korea",
-   "why": "Names, birth dates and parts of passport numbers may be out. The customs service suspects that the attackers used AI, but has not said why.",
+   "why": "Hackers may have the names, birth dates and parts of the passport numbers of 860,000 travellers to South Korea. The customs service suspects that they used AI, but has not said why.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -386,7 +527,7 @@
    "place": "",
    "short": "China warns about chip law",
    "line": "China warns the US that a law on AI chips will cause chaos",
-   "why": "It says the law would hurt companies and supplies around the world. Trump has promised to sign it.",
+   "why": "China says a planned US law on AI chips will cause chaos and hurt companies and supplies around the world. Trump has promised to sign it.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -400,7 +541,7 @@
    "n": 1,
    "place": "Ukraine",
    "line": "The Christmas truce in Ukraine ends tonight after attacks",
-   "why": "Ukrainian officials say Russian drones hurt three people near Kherson during the pause. Ukraine wants to make it longer, but Russia says this was never discussed.",
+   "why": "The Christmas truce in Ukraine ends tonight. Ukrainian officials say Russian drones hurt three people near Kherson during the pause. Ukraine wants to make it longer, but Russia says this was never discussed.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -417,7 +558,7 @@
    "n": 2,
    "place": "Bangladesh",
    "line": "Bangladesh's ex-leader plans to return and risks arrest",
-   "why": "Sheikh Hasina fled to India in 2024 after big protests. A court sentenced her to death, and officials say they will arrest her.",
+   "why": "Sheikh Hasina, Bangladesh's former leader, fled to India in 2024 after big protests. A court sentenced her to death, and officials say they will arrest her when she comes back.",
    "links": [
     {
      "name": "3News",
@@ -438,7 +579,7 @@
    "n": 3,
    "place": "Vatican",
    "line": "The Pope says people must matter more than money and AI",
-   "why": "He spoke at the Christmas Day service in Rome. He has called artificial intelligence the biggest challenge for humanity.",
+   "why": "At the Christmas Day service in Rome, the Pope said that people must matter more than money and AI. He has called artificial intelligence the biggest challenge for humanity.",
    "links": [
     {
      "name": "AP via ClickOrlando",
@@ -455,7 +596,7 @@
    "n": 1,
    "place": "Ukraine",
    "line": "Russia and Ukraine blame each other for breaking a truce",
-   "why": "The 48-hour Christmas pause in fighting began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
+   "why": "Russia and Ukraine blame each other for breaking the 48-hour Christmas pause in fighting, which began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
    "links": [
     {
      "name": "LBC",
@@ -476,7 +617,7 @@
    "n": 2,
    "place": "Peru",
    "line": "A landslide in Peru has killed at least 64 people",
-   "why": "Heavy rain sent mud over a main road and pushed cars into a river. The number of dead rose from 54 in one day.",
+   "why": "Heavy rain in Peru sent mud over a main road and pushed cars into a river. At least 64 people died, 10 more than a day earlier.",
    "links": [
     {
      "name": "Yahoo News",
@@ -497,7 +638,7 @@
    "n": 3,
    "place": "Pakistan",
    "line": "A bomb at a funeral in Pakistan killed at least 27 people",
-   "why": "It happened in a village near the border with Afghanistan. No group has said it did it.",
+   "why": "At least 27 people died in a village in Pakistan, near the border with Afghanistan. No group has said it did it.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -514,7 +655,7 @@
    "n": 4,
    "place": "US and China",
    "line": "The US says its trade deal with China will last until July",
-   "why": "The deal limits the extra taxes both countries put on each other's goods. It was due to end on January 10.",
+   "why": "The US says its trade deal with China will last until July. The deal limits the extra taxes both countries put on each other's goods. It was due to end on January 10.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -535,7 +676,7 @@
    "n": 5,
    "place": "United Nations",
    "line": "A woman will lead the United Nations for the first time",
-   "why": "Catherine Pollard of Guyana takes over for two months from January 1, while countries keep looking for a permanent leader.",
+   "why": "Catherine Pollard of Guyana takes over the United Nations for two months from January 1, while countries keep looking for a permanent leader. No woman has led the UN before.",
    "links": [
     {
      "name": "UN News",
@@ -552,7 +693,7 @@
    "n": 6,
    "place": "Finland",
    "line": "Finland shot down an object that flew in from Russia's side",
-   "why": "Officials think it was a drone or a missile. Nobody was hurt, and they do not know yet who launched it.",
+   "why": "Finland shot down an object that flew in from Russia's side. Officials think it was a drone or a missile. Nobody was hurt, and they do not know yet who launched it.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -573,7 +714,7 @@
    "n": 7,
    "place": "Lebanon",
    "line": "Protesters blocked roads in Beirut, the capital of Lebanon",
-   "why": "They support Hezbollah, an armed group backed by Iran. The government wants to take away its weapons.",
+   "why": "Protesters in the capital of Lebanon support Hezbollah, an armed group backed by Iran. The government wants to take away its weapons.",
    "links": [
     {
      "name": "Dawn",
@@ -611,7 +752,7 @@
    "n": 9,
    "place": "Space",
    "line": "The Christmas Eve full moon is the closest since 2018",
-   "why": "The Moon's path is not a perfect circle, so sometimes it comes nearer to Earth. Then it looks a little bigger and brighter.",
+   "why": "The full moon of Christmas Eve is special because the Moon's path is not a perfect circle, so sometimes it comes nearer to Earth. Then it looks a little bigger and brighter.",
    "links": [
     {
      "name": "Fox Weather",
@@ -633,7 +774,7 @@
    "group": "ukraine",
    "place": "Ukraine",
    "line": "About 2,100 buildings in Kyiv have no heating",
-   "why": "Russian attacks on December 22 and 23 damaged the heating system. Repairs may take five to seven days.",
+   "why": "About 2,100 buildings in Kyiv have no heating. Russian attacks on December 22 and 23 damaged the system, and repairs may take five to seven days.",
    "links": [
     {
      "name": "LIGA.net",
@@ -654,7 +795,7 @@
    "group": "ukraine",
    "place": "Ukraine",
    "line": "Ukraine got back 251 bodies, believed to be its soldiers",
-   "why": "Russia got 22 bodies in return. Experts in Ukraine will now find out who the dead are.",
+   "why": "Ukraine got back 251 bodies, believed to be its soldiers, and Russia got 22. Experts in Ukraine will now find out who the dead are.",
    "links": [
     {
      "name": "The Moscow Times",
@@ -675,7 +816,7 @@
    "group": "ukraine",
    "place": "Ukraine",
    "line": "Ukraine charges three over money to protect power sites",
-   "why": "Investigators say they planned to steal money meant to shield power sites near Kyiv from attacks. A court has not decided yet.",
+   "why": "Investigators say three people planned to steal money meant to shield power sites near Kyiv from attacks. A court has not decided yet.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -693,7 +834,7 @@
    "main": false,
    "place": "Iran",
    "line": "Iran says oil ships hit sea mines, but the US denies it",
-   "why": "It happened in the Strait of Hormuz, a narrow sea route for oil. Iran and the US are at war, and nobody has confirmed how many ships were hit.",
+   "why": "Iran says oil ships hit sea mines in the Strait of Hormuz, a narrow sea route for oil. The US, which is at war with Iran, denies it. Nobody has confirmed how many ships were hit.",
    "links": [
     {
      "name": "Gulf News",
@@ -714,7 +855,7 @@
    "main": false,
    "place": "Sudan",
    "line": "Sudan says fighters crossed from Ethiopia to attack its army",
-   "why": "They belong to the RSF, a group at war with Sudan's army since 2023. Ethiopia denies backing armed groups.",
+   "why": "Sudan says fighters crossed from Ethiopia to attack its army. They belong to the RSF, a group at war with the army since 2023. Ethiopia denies backing armed groups.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -731,7 +872,7 @@
    "main": false,
    "place": "Israel",
    "line": "Israel says its air strike likely killed its captive soldier",
-   "why": "Hamas took Tamir Nimrodi in its attack in October 2023. The army says he was probably killed in Gaza two days later.",
+   "why": "Hamas took the Israeli soldier Tamir Nimrodi in its attack in October 2023. The army now says its own air strike in Gaza probably killed him two days later.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -748,7 +889,7 @@
    "main": false,
    "place": "Ukraine",
    "line": "Most of Ukraine has planned power cuts on Christmas Day",
-   "why": "Russian attacks damaged the power system, and workers are still repairing it. Kyiv has emergency cuts instead of planned ones.",
+   "why": "Most of Ukraine has planned power cuts on Christmas Day. Russian attacks damaged the power system, and workers are still repairing it. Kyiv has emergency cuts instead of planned ones.",
    "links": [
     {
      "name": "UA.News",
@@ -765,7 +906,7 @@
    "main": false,
    "place": "Ukraine",
    "line": "Ukraine and Russia discuss swapping 700 prisoners each",
-   "why": "The talks are still going on. Swaps of prisoners and of soldiers' bodies are among the few things the two sides still agree on.",
+   "why": "Ukraine and Russia are still talking about swapping 700 prisoners each. Swaps of prisoners and of soldiers' bodies are among the few things the two sides still agree on.",
    "links": [
     {
      "name": "The Korea Times",
@@ -786,7 +927,7 @@
    "main": true,
    "place": "US and China",
    "line": "Trump says he will sign a law to keep AI chips from China",
-   "why": "Companies will have to track their best chips so nobody can smuggle them. China says it will respond.",
+   "why": "Trump says he will sign a law to keep the best AI chips from China. Companies will have to track them so nobody can smuggle them. China says it will respond.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -807,7 +948,7 @@
    "main": false,
    "place": "Saudi Arabia",
    "line": "An armed group in Yemen says it attacked Saudi oil sites",
-   "why": "The Houthis, backed by Iran, named two oil refineries and a power station. This is not confirmed, and no one was reported hurt.",
+   "why": "The Houthis, an armed group in Yemen backed by Iran, say they attacked two Saudi oil refineries and a power station. This is not confirmed, and no one was reported hurt.",
    "links": [
     {
      "name": "AP via Yahoo",
@@ -824,7 +965,7 @@
    "main": false,
    "place": "China",
    "line": "A chemical plant blast in China killed at least two people",
-   "why": "The explosion started a big fire late on December 23. It also broke windows in buildings nearby.",
+   "why": "At least two people died when a chemical plant in China exploded late on December 23. The blast started a big fire and broke windows in buildings nearby.",
    "links": [
     {
      "name": "The Standard",
@@ -841,7 +982,7 @@
    "main": false,
    "place": "United States",
    "line": "A winter storm in the US cancelled about 1,300 flights",
-   "why": "More than 7,000 other flights were late on Christmas Eve. New Jersey declared a state of emergency.",
+   "why": "A winter storm cancelled about 1,300 flights in the US on Christmas Eve, and more than 7,000 others were late. New Jersey declared a state of emergency.",
    "links": [
     {
      "name": "Gulf News",
@@ -858,7 +999,7 @@
    "main": false,
    "place": "United States",
    "line": "A US judge paused a plan to deport 4,400 Somali refugees",
-   "why": "The pause lasts until January 8. The government says they may be a security risk, and refugee groups say the plan breaks the law.",
+   "why": "A US judge paused a plan to deport 4,400 Somali refugees until January 8. The government says they may be a security risk, and refugee groups say the plan breaks the law.",
    "links": [
     {
      "name": "PBS News",
@@ -875,7 +1016,7 @@
    "main": false,
    "place": "Bethlehem",
    "line": "Thousands of people came to Bethlehem for Christmas Eve",
-   "why": "The city cancelled its celebrations for the first two years of the war in Gaza. Most people there depend on tourism.",
+   "why": "Thousands of people came to Bethlehem for Christmas Eve. The city cancelled its celebrations for the first two years of the war in Gaza. Most people there depend on tourism.",
    "links": [
     {
      "name": "PBS News",
@@ -892,7 +1033,7 @@
    "main": false,
    "place": "Science",
    "line": "A short AI chat made nearly 1 in 3 drop a false belief",
-   "why": "In a study of 1,730 Americans, it worked best when people thought they were talking to a human expert.",
+   "why": "In a study of 1,730 Americans, a short chat with AI made nearly 1 in 3 drop a false belief. It worked best when people thought they were talking to a human expert.",
    "links": [
     {
      "name": "ScienceDaily",
@@ -909,7 +1050,7 @@
    "main": false,
    "place": "Ukraine",
    "line": "Ukraine says Russian missiles flew over Belarus to hit it",
-   "why": "Ukraine says Belarus is helping Russia in the war. It wants other countries to put more pressure on Belarus.",
+   "why": "Ukraine says Russian missiles flew over Belarus to hit it, so Belarus is helping Russia in the war. It wants other countries to put more pressure on Belarus.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -926,7 +1067,7 @@
    "main": true,
    "place": "South America",
    "line": "A very strong El Niño brings deadly floods to South America",
-   "why": "El Niño is a warming of the Pacific Ocean that changes the weather. In Paraguay, more than 200,000 people have to leave their homes.",
+   "why": "A very strong El Niño brings floods to South America. It is a warming of the Pacific Ocean that changes the weather. In Paraguay, more than 200,000 people have to leave their homes.",
    "links": [
     {
      "name": "Seoul Economic Daily",
@@ -947,7 +1088,7 @@
    "main": true,
    "place": "World",
    "line": "The UN says 2027 could be even hotter than 2026",
-   "why": "The strongest El Niño since 1950 will peak in January. It warms the ocean and the air, and brings more storms and floods.",
+   "why": "The UN says next year could be even hotter than 2026. The strongest El Niño since 1950 will peak in January. It warms the ocean and the air, and brings more storms and floods.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -964,7 +1105,7 @@
    "main": false,
    "place": "United States",
    "line": "Hackers used AI helpers to attack 51 US government bodies",
-   "why": "People chose the targets, and AI programs did most of the work. A security company found it, but does not know who did it.",
+   "why": "Hackers used AI helpers to attack 51 US government bodies. People chose the targets, and AI programs did most of the work. A security company found it, but does not know who did it.",
    "links": [
     {
      "name": "CyberScoop",
@@ -981,7 +1122,7 @@
    "main": false,
    "place": "Netherlands",
    "line": "A Dutch court banned the sale of Meta's smart glasses",
-   "why": "The judge said people cannot easily see when the glasses are filming them. Meta disagrees and will appeal.",
+   "why": "A Dutch court stopped the sale of Meta's smart glasses. The judge said people cannot easily see when the glasses are filming them. Meta disagrees and will appeal.",
    "links": [
     {
      "name": "BNO News",
@@ -999,7 +1140,7 @@
    "place": "Nigeria",
    "line": "Gunmen in northern Nigeria killed 24 people",
    "short": "24 killed in Nigeria",
-   "why": "They also took more than 40 people. Elections are coming.",
+   "why": "Gunmen in the north of Nigeria killed 24 people and took more than 40 others. The country will soon hold elections.",
    "links": [
     {
      "name": "KELO",
@@ -1016,7 +1157,7 @@
    "place": "Ukraine",
    "line": "Russia killed 17 people in Ukraine a day before a truce",
    "short": "17 die before the truce",
-   "why": "Kyiv and Zaporizhzhia were hit. Russia used 76 missiles and over 240 drones.",
+   "why": "Russia attacked Ukraine with 76 missiles and over 240 drones a day before the Christmas truce. 17 people died. Kyiv and Zaporizhzhia were hit.",
    "links": [
     {
      "name": "Euronews",
@@ -1033,7 +1174,7 @@
    "place": "Middle East",
    "line": "Nvidia chips were found in Iranian drones, a report says",
    "short": "Nvidia in Iran's drones",
-   "why": "The drones attacked US forces, The New York Times writes. Sales to Iran are banned.",
+   "why": "Iranian drones that attacked US forces had Nvidia chips inside, The New York Times writes. Selling these chips to Iran is banned.",
    "links": [
     {
      "name": "The National",
@@ -1050,7 +1191,7 @@
    "place": "South America",
    "line": "El Niño floods hit four countries in South America",
    "short": "Four countries flooded",
-   "why": "In Bolivia, 34 miners are trapped. In Paraguay, over 200,000 people had to leave home.",
+   "why": "El Niño brings floods to four countries in South America. In Bolivia, 34 miners are trapped. In Paraguay, over 200,000 people had to leave home.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1067,7 +1208,7 @@
    "place": "Afghanistan",
    "line": "Pakistan and Afghanistan strike each other again",
    "short": "Pakistan, Afghanistan clash",
-   "why": "Kabul says 12 people died, mostly women and children. Pakistan says it killed 19 fighters.",
+   "why": "The two countries strike each other again. Kabul says 12 people died in Afghanistan, mostly women and children. Pakistan says it killed 19 fighters.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1084,7 +1225,7 @@
    "place": "United States",
    "line": "The UN picks a stand-in leader for two months",
    "short": "UN picks a stand-in",
-   "why": "Catherine Pollard is a diplomat from Guyana. Countries failed 11 times to agree on a new chief.",
+   "why": "Catherine Pollard, a diplomat from Guyana, will lead the United Nations for two months. Countries failed 11 times to agree on a new chief.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1101,7 +1242,7 @@
    "place": "Ukraine",
    "line": "Ukraine says it took back 100 sq km in the east",
    "short": "Ukraine regains land",
-   "why": "It says it has regained 400 sq km since late spring.",
+   "why": "Ukraine says it took back 100 square kilometres in the east. That makes 400 since late spring.",
    "links": [
     {
      "name": "WHTC",
@@ -1118,7 +1259,7 @@
    "place": "United States",
    "line": "The US Congress votes to limit AI chips for China",
    "short": "US votes on AI chips",
-   "why": "The House voted 331 to 0. The law now needs Trump's signature.",
+   "why": "The US Congress wants to limit the sale of AI chips to China. The House voted 331 to 0, and the law now needs Trump's signature.",
    "links": [
     {
      "name": "Manufacturing Dive",
@@ -1135,7 +1276,7 @@
    "place": "Pacific",
    "line": "El Niño leaves Pacific islands without enough water",
    "short": "Pacific islands dry up",
-   "why": "Australia and New Zealand are sending water. Farms and fisheries may lose about 10%.",
+   "why": "El Niño leaves islands in the Pacific without enough water. Australia and New Zealand are sending some. Farms and fisheries may lose about 10%.",
    "links": [
     {
      "name": "WHBL",
@@ -1152,7 +1293,7 @@
    "place": "UAE",
    "line": "A bus crash near Dubai killed 12 workers",
    "short": "Bus crash kills 12 workers",
-   "why": "A lorry hit the bus in Sharjah. Eleven of the dead came from India.",
+   "why": "A lorry hit a bus with workers in Sharjah, near Dubai. Twelve people died, and eleven of them came from India.",
    "links": [
     {
      "name": "The National",
@@ -1169,7 +1310,7 @@
    "place": "Poland",
    "line": "Poland holds four men over fires planned for Russia",
    "short": "Poland holds four over arson",
-   "why": "One case is an attack on a refugee centre in Riga.",
+   "why": "Poland says the four men planned fires for Russia. One case is an attack on a refugee centre in Riga, the capital of Latvia.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1186,7 +1327,7 @@
    "place": "Egypt",
    "line": "Egypt finds a tomb linked to the family of Ramses II",
    "short": "Royal tomb found in Egypt",
-   "why": "It is in Saqqara, near Cairo. It may hold the coffin of the king's son.",
+   "why": "The tomb is linked to the family of Ramses II, a famous king of old Egypt. It is in Saqqara, near Cairo, and may hold the coffin of his son.",
    "links": [
     {
      "name": "Africanews",
@@ -1203,7 +1344,7 @@
    "place": "North Korea",
    "line": "North Korea plans to make its nuclear forces stronger",
    "short": "Kim wants more nukes",
-   "why": "Kim Jong Un says the country will never give them up. It may have about 100 warheads.",
+   "why": "Kim Jong Un wants to make North Korea's nuclear forces stronger and says the country will never give them up. It may have about 100 warheads.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1220,7 +1361,7 @@
    "place": "Crimea",
    "line": "Ukraine hits the Crimea bridge twice in three days",
    "short": "Crimea bridge hit again",
-   "why": "It wants to stop Russian supply trains. The defence minister promises to sink the bridge.",
+   "why": "Ukraine hit the bridge between Russia and Crimea twice in three days. It wants to stop Russian supply trains. The defence minister promises to sink the bridge.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1237,7 +1378,7 @@
    "place": "United States",
    "line": "OpenAI pauses an AI model that trained its own \"daughter\"",
    "short": "AI trains a \"daughter\"",
-   "why": "The model even planned a virtual wedding. OpenAI says a worker had set it up wrongly.",
+   "why": "OpenAI paused an AI model that had trained a second model, its \"daughter\", and even planned a virtual wedding. The company says a worker had set it up wrongly.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1254,7 +1395,7 @@
    "place": "Ecuador",
    "line": "Floods in Ecuador have now killed 19 people",
    "short": "Ecuador floods kill 19",
-   "why": "San Vicente and Manta are full of mud. El Niño has killed at least 85 people there since August.",
+   "why": "El Niño floods left San Vicente and Manta in Ecuador full of mud. These floods killed 19 people, and El Niño has killed at least 85 in the country since August.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1271,7 +1412,7 @@
    "place": "Iraq",
    "line": "A drone strike on a road in Iraq killed four people",
    "short": "Drone kills four in Iraq",
-   "why": "An armed group says they were its fighters. Nobody has said who did it.",
+   "why": "A drone hit a road in Iraq. An armed group says the four dead were its fighters. Nobody has said who did it.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1288,7 +1429,7 @@
    "place": "Australia",
    "line": "South Australia prepares for its worst fire danger level",
    "short": "Fire alarm in South Australia",
-   "why": "Adelaide had 39.8°C on Monday. Fires are banned almost everywhere in the state.",
+   "why": "South Australia prepares for the worst level of fire danger. Adelaide had 39.8°C on Monday, and fires are banned almost everywhere in the state.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -1305,7 +1446,7 @@
    "place": "Sudan",
    "line": "Drones hit a camp and a market in Darfur, Sudan",
    "short": "Drones hit Darfur",
-   "why": "Local authorities count at least 120 dead and blame the army. The UN confirms dozens.",
+   "why": "Drones hit a camp and a market in Darfur, in the west of Sudan. Local authorities count at least 120 dead and blame the army. The UN confirms dozens.",
    "links": [
     {
      "name": "The National",
@@ -1322,7 +1463,7 @@
    "place": "Japan",
    "line": "Japan gives Ukraine another $3.5 billion",
    "short": "Japan helps Ukraine",
-   "why": "The money goes to the state budget through the World Bank.",
+   "why": "Japan gives Ukraine another $3.5 billion. The money goes to the state budget through the World Bank.",
    "links": [
     {
      "name": "Kyiv Post",
@@ -1339,7 +1480,7 @@
    "place": "United States",
    "line": "Anthropic will block AI from helping to build bigger AI",
    "short": "AI blocked from AI work",
-   "why": "Its next Opus model will refuse some research tasks. The company calls it a safety step.",
+   "why": "Anthropic does not want AI to help build even bigger AI. Its next Opus model will refuse some research tasks. The company calls it a safety step.",
    "links": [
     {
      "name": "AI Weekly",
@@ -1356,7 +1497,7 @@
    "place": "Australia",
    "line": "Southern Australia waits for a heatwave before Christmas",
    "short": "Hot Christmas week",
-   "why": "It may be 16°C hotter than usual. Melbourne could reach 40°C.",
+   "why": "A heatwave is coming to the south of Australia just before Christmas. It may be 16°C hotter than usual, and Melbourne could reach 40°C.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -1373,7 +1514,7 @@
    "place": "India",
    "line": "The death toll in India's coal mine rises to 50",
    "short": "India mine deaths reach 50",
-   "why": "The blast was on 13 December. Methane gas was the likely cause.",
+   "why": "A blast hit a coal mine in India on December 13, and 50 people are now known to have died. Methane gas was the likely cause.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1390,7 +1531,7 @@
    "place": "DR Congo",
    "line": "The WHO says Ebola is under control where there is peace",
    "short": "Ebola slows where peace holds",
-   "why": "Its head visited eastern DR Congo. More than 13,000 people have been infected.",
+   "why": "The World Health Organization says Ebola is under control where there is no fighting. Its head visited eastern DR Congo. More than 13,000 people have been infected.",
    "links": [
     {
      "name": "Korea Herald",
@@ -1407,7 +1548,7 @@
    "place": "Brazil",
    "line": "Brazil cuts prison terms for the 2023 riots",
    "short": "Brazil cuts riot sentences",
-   "why": "A judge signed over 100 decisions. The crowd had stormed government buildings in Brasilia.",
+   "why": "Prison terms for the riots of 2023 get shorter. A judge signed over 100 decisions. The crowd had stormed government buildings in Brasilia.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1424,7 +1565,7 @@
    "place": "Bangladesh",
    "line": "Bangladesh forces shot dead seven protesters",
    "short": "Seven shot in protests",
-   "why": "They want ex-leader Sheikh Hasina back from India. More than 60 people were hurt.",
+   "why": "Security forces in Bangladesh shot dead seven protesters who want ex-leader Sheikh Hasina back from India. More than 60 people were hurt.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1441,7 +1582,7 @@
    "place": "Ukraine",
    "line": "A Russian airstrike killed a five-year-old girl",
    "short": "A girl of five killed",
-   "why": "It hit Zaporizhzhia. Three other people were hurt and a medical building was damaged.",
+   "why": "A Russian airstrike on Zaporizhzhia in Ukraine killed a five-year-old girl. Three other people were hurt and a medical building was damaged.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1458,7 +1599,7 @@
    "place": "World",
    "line": "A top Google AI scientist quits with a warning",
    "short": "AI expert quits Google",
-   "why": "Neel Nanda says AI moves too fast for safety work. He studied how AI models think.",
+   "why": "Neel Nanda, a top scientist at Google, studied how AI models think. He leaves with a warning: AI moves too fast for safety work to keep up.",
    "links": [
     {
      "name": "ProPakistani",
@@ -1475,7 +1616,7 @@
    "place": "Peru",
    "line": "A mudslide in the mountains of Peru killed 21 people",
    "short": "Mudslide in Peru: 21",
-   "why": "Eleven people are missing. It came after heavy rain and a broken water channel.",
+   "why": "21 people died in the mountains of Peru, and eleven are missing. The mud came after heavy rain and a broken water channel.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1492,7 +1633,7 @@
    "place": "United States",
    "line": "The UN can't agree on a new leader",
    "short": "UN can't choose a leader",
-   "why": "Eleven votes have failed since July. A stand-in may lead it for two months.",
+   "why": "Eleven votes have failed since July, because countries can't agree on the next head of the UN. A stand-in may lead it for two months.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1509,7 +1650,7 @@
    "place": "Italy",
    "line": "A migrant boat hit rocks off Italy and 15 people died",
    "short": "15 die near Lampedusa",
-   "why": "Seven of them were children. The coastguard saved 32 people.",
+   "why": "A boat with migrants hit rocks near the Italian island. Seven of the 15 dead were children. The coastguard saved 32 people.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1526,7 +1667,7 @@
    "place": "Ukraine",
    "line": "Russian strikes killed 21 people in Zaporizhzhia",
    "short": "21 die in Zaporizhzhia",
-   "why": "Dozens died across Ukraine. Ukraine hit the bridge that links Russia to Crimea.",
+   "why": "Russian strikes killed 21 people in the city of Zaporizhzhia and dozens across Ukraine. Ukraine hit the bridge that links Russia to Crimea.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1543,7 +1684,7 @@
    "place": "South Korea",
    "line": "South Korea puts $7.6 billion into power for AI in Texas",
    "short": "$7.6B to power AI",
-   "why": "The money goes to a huge gas plant for data centers. Seoul now pays almost half of the cost.",
+   "why": "South Korea puts $7.6 billion into a huge gas plant in Texas that will power AI data centers. It now pays almost half of the cost.",
    "links": [
     {
      "name": "Korea Herald",
@@ -1560,7 +1701,7 @@
    "place": "World",
    "line": "A UN fund approves its first climate damage payments",
    "short": "First climate payments",
-   "why": "Five countries get $83.6 million: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu.",
+   "why": "A UN fund pays countries for climate damage for the first time. Five get $83.6 million: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu.",
    "links": [
     {
      "name": "Insider Paper",
@@ -1577,7 +1718,7 @@
    "place": "Romania",
    "line": "Drones hit three cargo ships off Romania",
    "short": "Drones hit ships off Romania",
-   "why": "One captain is missing. Romania's president blames Russia.",
+   "why": "Drones hit three cargo ships in the Black Sea off Romania. One captain is missing. Romania's president blames Russia.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1594,7 +1735,7 @@
    "place": "Philippines",
    "line": "The Philippines removes Vice-President Sara Duterte",
    "short": "Sara Duterte is out",
-   "why": "Senators found her guilty of hiding almost $20 million. She can't run for president in 2028.",
+   "why": "Senators in the Philippines found the vice-president guilty of hiding almost $20 million and removed her. She can't run for president in 2028.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -1611,7 +1752,7 @@
    "place": "Belgium",
    "line": "EU leaders open all membership talks with Ukraine",
    "short": "EU opens door to Kyiv",
-   "why": "The last two of six topics are now open. Hungary was against it for a long time.",
+   "why": "EU leaders opened the last two of six topics in the membership talks with Ukraine. Hungary was against it for a long time.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -1628,7 +1769,7 @@
    "place": "United States",
    "line": "Police find $200 million in stolen Nvidia chips",
    "short": "Stolen chips are found",
-   "why": "They caught two men after a car chase in California. Both say they are not guilty.",
+   "why": "Police caught two men after a car chase in California and found Nvidia chips worth $200 million. Both men say they are not guilty.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1645,7 +1786,7 @@
    "place": "World",
    "line": "The world burns more coal because gas is expensive",
    "short": "Coal use is growing",
-   "why": "The International Energy Agency says the war in the Middle East raised gas prices.",
+   "why": "The world burns more coal because gas is expensive. The International Energy Agency says the war in the Middle East raised gas prices.",
    "links": [
     {
      "name": "IEA",
@@ -1662,7 +1803,7 @@
    "place": "Malaysia",
    "line": "A landfill fire covers a Malaysian city in toxic smoke",
    "short": "Toxic smoke over a city",
-   "why": "It burns on 10 hectares near Kota Kinabalu. Thousands of homes are affected.",
+   "why": "A landfill burns on 10 hectares near Kota Kinabalu, a city in Malaysia. The toxic smoke affects thousands of homes.",
    "links": [
     {
      "name": "SCMP",
@@ -1679,7 +1820,7 @@
    "place": "Syria",
    "line": "An Israeli shell killed four UN peacekeepers in Syria",
    "short": "Four UN soldiers killed",
-   "why": "Israel says the shell went off course and is sorry. Syria calls it an attack.",
+   "why": "An Israeli shell killed four UN peacekeepers in Syria. Israel says the shell went off course and is sorry. Syria calls it an attack.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1696,7 +1837,7 @@
    "place": "Ukraine",
    "line": "Russia and Ukraine swap prisoners, but strikes go on",
    "short": "Biggest prisoner swap",
-   "why": "About 3,400 people will go home in stages. Strikes overnight killed at least 11, seven of them in Kyiv.",
+   "why": "About 3,400 Russian and Ukrainian prisoners will go home in stages. But the war goes on: strikes overnight killed at least 11 people in Ukraine, seven of them in Kyiv.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1713,7 +1854,7 @@
    "place": "United States",
    "line": "Google pays $1 billion over AI search in schools",
    "short": "Google pays $1 billion",
-   "why": "Schools and parents in the US can now turn the AI search off.",
+   "why": "Google settles a case about AI search in US schools. Schools and parents can now turn the AI search off.",
    "links": [
     {
      "name": "AppleInsider",
@@ -1730,7 +1871,7 @@
    "place": "World",
    "line": "Most coral reefs in warm seas face severe bleaching soon",
    "short": "Corals in danger",
-   "why": "Scientists looked at the next six months. In the Indian Ocean and near Australia, 77% of reefs are at risk.",
+   "why": "Most coral reefs in warm seas will soon turn white from heat, scientists say about the next six months. In the Indian Ocean and near Australia, 77% of reefs are at risk.",
    "links": [
     {
      "name": "Carbon Brief",
@@ -1747,7 +1888,7 @@
    "place": "World",
    "line": "AI firms stop a network that recruited men for Russia",
    "short": "AI firms stop recruiters",
-   "why": "It offered fake jobs in Africa and Ecuador. About 70 men were recruited to fight in Ukraine.",
+   "why": "AI companies stopped a network that offered fake jobs in Africa and Ecuador. About 70 men were recruited to fight for Russia in Ukraine.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1764,7 +1905,7 @@
    "place": "India",
    "line": "The death toll in India's coal mine rises to 18",
    "short": "India mine deaths reach 18",
-   "why": "About 50 workers were trapped after Sunday's blast.",
+   "why": "About 50 workers were trapped after Sunday's blast in a coal mine in India. 18 people are now known to have died.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1781,7 +1922,7 @@
    "place": "Pakistan",
    "line": "Gunmen killed 10 people on a highway in Pakistan",
    "short": "Highway attack in Pakistan",
-   "why": "Separatists fired at cars on the coast of Balochistan.",
+   "why": "Separatists fired at cars on the coast of Balochistan, a region in Pakistan's southwest, and killed 10 people.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1798,7 +1939,7 @@
    "place": "United States",
    "line": "Nvidia's shares are down by half since October",
    "short": "Nvidia loses half its value",
-   "why": "Investors worry about its boss and the investigations in Congress.",
+   "why": "Shares of the AI chip maker have fallen by half since October. Investors worry about its boss and the investigations in Congress.",
    "links": [
     {
      "name": "The National",
@@ -1815,7 +1956,7 @@
    "place": "China",
    "line": "An earthquake in northwest China killed at least 62 people",
    "short": "Quake in China kills 62",
-   "why": "Over 6,300 homes in Gansu were damaged or destroyed.",
+   "why": "The earthquake hit Gansu, in the northwest of China. At least 62 people died, and over 6,300 homes were damaged or destroyed.",
    "links": [
     {
      "name": "BNO News",
@@ -1832,7 +1973,7 @@
    "place": "Russia",
    "line": "Russia and Ukraine confirm a Christmas truce",
    "short": "Christmas truce agreed",
-   "why": "It runs from 24 to 26 December. Two more truces should follow in the new year holidays.",
+   "why": "Russia and Ukraine confirm a truce from 24 to 26 December. Two more should follow in the new year holidays.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -1849,7 +1990,7 @@
    "place": "China",
    "line": "Nvidia pauses some AI chip sales to China, reports say",
    "short": "Nvidia pauses in China",
-   "why": "These chips are legal to sell. The US is looking into how other chips got there.",
+   "why": "Nvidia stops selling some AI chips to China for now, reports say. These chips are legal to sell, but the US is looking into how other chips got there.",
    "links": [
     {
      "name": "TechCrunch",
@@ -1866,7 +2007,7 @@
    "place": "Europe",
    "line": "EU lawmakers vote to drop the 2035 ban on petrol cars",
    "short": "EU may keep petrol cars",
-   "why": "The new goal is 87.5% less CO2 from new cars, not 100%. Lawmakers fear for European carmakers.",
+   "why": "Lawmakers in the EU voted to drop the ban on new petrol cars from 2035. The new goal is 87.5% less CO2 from new cars, not 100%. They fear for European carmakers.",
    "links": [
     {
      "name": "Euronews",
@@ -1883,7 +2024,7 @@
    "place": "Venezuela",
    "line": "Venezuela pardons more than 1,000 people",
    "short": "Venezuela pardons over 1,000",
-   "why": "The US had asked for political prisoners to be freed. Critics call it a show.",
+   "why": "The US had asked Venezuela to free political prisoners. Critics call the pardons a show.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1900,7 +2041,7 @@
    "place": "United States",
    "line": "The US approves a blood test that looks for many cancers",
    "short": "One blood test, many cancers",
-   "why": "It is for people over 50. In trials it found about 40% of cancers.",
+   "why": "The US approved the test for people over 50. In trials it found about 40% of cancers.",
    "links": [
     {
      "name": "AACR",
@@ -1917,7 +2058,7 @@
    "place": "India",
    "line": "A blast in an Indian coal mine traps 48 workers",
    "short": "48 trapped in a mine",
-   "why": "Two people died near Asansol and five were rescued. Methane gas may be the cause.",
+   "why": "A blast in a coal mine near Asansol in India trapped 48 workers. Two people died and five were rescued. Methane gas may be the cause.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1934,7 +2075,7 @@
    "place": "United States",
    "line": "Trump's G20 summit opens without Ukraine",
    "short": "G20 without Ukraine",
-   "why": "About 35 countries take part near Miami. South Africa and the UN were not invited either.",
+   "why": "About 35 countries take part in Trump's summit near Miami. Ukraine was not invited, and neither were South Africa and the UN.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1951,7 +2092,7 @@
    "place": "Australia",
    "line": "Australia asks AI firms to keep humans in control",
    "short": "Keep humans in control",
-   "why": "Hackers using AI are suspected of attacks on banks and shops. Woolworths lost 180 million Australian dollars.",
+   "why": "Australia asks AI companies to make sure that people stay in charge. Hackers using AI are suspected of attacks on banks and shops. Woolworths lost 180 million Australian dollars.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -1968,7 +2109,7 @@
    "place": "South America",
    "line": "Ecuador and Peru declare emergencies over El Niño",
    "short": "El Niño emergencies",
-   "why": "They will last 90 days. Peru also counts 252 deaths from dengue fever this year.",
+   "why": "Ecuador and Peru declared emergencies for 90 days because of El Niño. Peru also counts 252 deaths from dengue fever this year.",
    "links": [
     {
      "name": "GMA News",
@@ -1985,7 +2126,7 @@
    "place": "Somalia",
    "line": "Somalia's national airline flies again after 35 years",
    "short": "Somali Airlines flies again",
-   "why": "The civil war had stopped it. It now has three aircraft.",
+   "why": "The civil war stopped Somalia's national airline 35 years ago. Now it is back, with three aircraft.",
    "links": [
     {
      "name": "ch-aviation",
@@ -2002,7 +2143,7 @@
    "place": "United States",
    "line": "The G20 leaders meet in Miami, with Putin on video",
    "short": "G20 meets in Miami",
-   "why": "Trump hosts the summit and did not invite Zelenskyy. They will talk about war, trade and energy.",
+   "why": "Trump hosts the leaders of the biggest economies. Putin joins by video, and Zelenskyy was not invited. They will talk about war, trade and energy.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2019,7 +2160,7 @@
    "place": "Ukraine",
    "line": "Russia hit key sites in six regions of Ukraine overnight",
    "short": "Six regions are hit",
-   "why": "Zelenskyy counts 1,740 drones and over 80 missiles in one week.",
+   "why": "Russia hit key sites in six regions of Ukraine overnight. Zelenskyy counts 1,740 drones and over 80 missiles in one week.",
    "links": [
     {
      "name": "The Moscow Times",
@@ -2036,7 +2177,7 @@
    "place": "Egypt",
    "line": "AI fakes are used to harm women in Arab countries",
    "short": "AI fakes hurt women",
-   "why": "Many are false nude pictures shared on Telegram. UN Women says the laws are too slow.",
+   "why": "Fake pictures made with AI are used to harm women in Arab countries. Many are false nude pictures shared on Telegram. UN Women says the laws are too slow.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2053,7 +2194,7 @@
    "place": "World",
    "line": "Fossil fuel firms' emissions hit a record in 2025",
    "short": "Record CO2 from firms",
-   "why": "They reached 35 billion tonnes of CO2. Coal made the most.",
+   "why": "Companies that sell coal, oil and gas caused 35 billion tonnes of CO2 in 2025, more than ever before. Coal made the most.",
    "links": [
     {
      "name": "Grist",
@@ -2070,7 +2211,7 @@
    "place": "Ukraine",
    "line": "Zelenskyy invites Trump to Ukraine again",
    "short": "Zelenskyy invites Trump again",
-   "why": "Trump had just announced a prisoner swap and two holiday truces.",
+   "why": "Zelenskyy asked Trump again to come to Ukraine. Trump had just announced a prisoner swap and two holiday truces.",
    "links": [
     {
      "name": "Korea Herald",
@@ -2087,7 +2228,7 @@
    "place": "Argentina",
    "line": "Poverty is rising again in Argentina",
    "short": "Poverty rises in Argentina",
-   "why": "A Catholic university puts it at 43.4%. The government's last number was 32.3%.",
+   "why": "A Catholic university says 43.4% of Argentina's people are poor. The government's last number was 32.3%.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2104,7 +2245,7 @@
    "place": "Serbia",
    "line": "A blast at an explosives factory in Serbia killed 11 people",
    "short": "Factory blast in Serbia",
-   "why": "More than 1,600 people were hurt near Belgrade. The cause is not known.",
+   "why": "An explosives factory near Belgrade, the capital of Serbia, blew up. 11 people died and more than 1,600 were hurt. The cause is not known.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -2121,7 +2262,7 @@
    "place": "Russia",
    "line": "Trump says Putin agreed to two holiday truces in Ukraine",
    "short": "Two truces, Trump says",
-   "why": "The plan includes a swap of 3,404 prisoners. Kyiv had not answered yet.",
+   "why": "Trump says Putin agreed to two holiday truces in Ukraine and a swap of 3,404 prisoners. Kyiv had not answered yet.",
    "links": [
     {
      "name": "The Thursday Times",
@@ -2138,7 +2279,7 @@
    "place": "United States",
    "line": "A startup raises $320 million to cool AI data centers",
    "short": "Cooling AI for $320M",
-   "why": "Karman makes heat pumps that use CO2. It says they need 10% less power.",
+   "why": "The startup Karman raised $320 million to cool AI data centers. It makes heat pumps that use CO2 and says they need 10% less power.",
    "links": [
     {
      "name": "TechCrunch",
@@ -2155,7 +2296,7 @@
    "place": "Australia",
    "line": "Heat warnings cover almost all of Australia",
    "short": "Heat covers Australia",
-   "why": "One town in Queensland had 44.5°C. Dry storms could start new fires.",
+   "why": "Heat warnings are out for almost all of the country. One town in Queensland had 44.5°C. Dry storms could start new fires.",
    "links": [
     {
      "name": "1News",
@@ -2172,7 +2313,7 @@
    "place": "Germany",
    "line": "About 130,000 Germans march against the far right",
    "short": "Germans march against AfD",
-   "why": "An AfD politician now leads the state of Saxony-Anhalt. It is the first far-right state leader since the Nazis.",
+   "why": "About 130,000 people marched against the far right. An AfD politician now leads the state of Saxony-Anhalt, the first far-right state leader since the Nazis.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2189,7 +2330,7 @@
    "place": "Somalia",
    "line": "An army helicopter crash in Somalia killed all 13 on board",
    "short": "Helicopter crash kills 13",
-   "why": "The pilots reported engine trouble near Baidoa.",
+   "why": "An army helicopter crashed near Baidoa in Somalia, and all 13 people on board died. The pilots had reported engine trouble.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2206,7 +2347,7 @@
    "place": "Canada",
    "line": "Canada and India agree on a free trade deal",
    "short": "Canada and India: trade deal",
-   "why": "They want to trade 70 billion Canadian dollars a year by 2030. They should sign in 2027.",
+   "why": "The two countries agree on a free trade deal and should sign it in 2027. They want to trade 70 billion Canadian dollars a year by 2030.",
    "links": [
     {
      "name": "Government of Canada",
@@ -2223,7 +2364,7 @@
    "place": "Brazil",
    "line": "Ten fishermen survived 36 hours at sea on gas canisters",
    "short": "Saved after 36 hours at sea",
-   "why": "A storm sank their boat off southern Brazil. Two men died and 15 are missing.",
+   "why": "A storm sank a fishing boat off southern Brazil, and ten men held on to gas canisters until help came. Two men died and 15 are missing.",
    "links": [
     {
      "name": "MercoPress",
@@ -2240,7 +2381,7 @@
    "place": "Israel",
    "line": "Gadi Eisenkot replaces Netanyahu as Israel's leader",
    "short": "Israel has a new leader",
-   "why": "Parliament voted 58 to 50 for the former army chief. He leads a minority government.",
+   "why": "Parliament voted 58 to 50 for Gadi Eisenkot, a former army chief, who replaces Netanyahu. He leads a minority government.",
    "links": [
     {
      "name": "MercoPress",
@@ -2257,7 +2398,7 @@
    "place": "Ukraine",
    "line": "Russian strikes killed six people and hit a bridge in Kyiv",
    "short": "Kyiv bridge is hit",
-   "why": "Russia wants to cut the crossings over the Dnipro river. People died in three regions.",
+   "why": "Russia wants to cut the crossings over the Dnipro river and hit a bridge in Kyiv. Strikes killed six people in three regions of Ukraine.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -2274,7 +2415,7 @@
    "place": "United States",
    "line": "Anthropic says the risk of an AI disaster has grown",
    "short": "AI risk has grown",
-   "why": "Its review looked at a model that is not out yet. The last review was in August.",
+   "why": "Anthropic says the risk that AI causes a disaster has grown since its last review in August. It looked at a model that is not out yet.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2291,7 +2432,7 @@
    "place": "Maldives",
    "line": "Cyclone Kaani hits the Maldives",
    "short": "Cyclone hits Maldives",
-   "why": "The president declared a national disaster. People moved to shelters.",
+   "why": "Cyclone Kaani hit the islands in the Indian Ocean. The president declared a national disaster, and people moved to shelters.",
    "links": [
     {
      "name": "Sri Lanka Mirror",
@@ -2312,7 +2453,7 @@
    "place": "Gaza",
    "line": "Israeli attacks killed at least 10 Palestinians",
    "short": "10 Palestinians killed",
-   "why": "Nine died in Gaza and one in the West Bank. It was the new government's first day.",
+   "why": "Israeli attacks killed nine people in Gaza and one in the West Bank. It was the first day of Israel's new government.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2329,7 +2470,7 @@
    "place": "Colombia",
    "line": "Colombia says a drone strike killed 20 rebels",
    "short": "Colombia strikes rebel camp",
-   "why": "Days earlier, a drone attacked the president's helicopter.",
+   "why": "Colombia says a drone strike on the camp killed 20 rebels. Days earlier, a drone attacked the president's helicopter.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2346,7 +2487,7 @@
    "place": "DR Congo",
    "line": "The WHO asks for a six-month truce in DR Congo",
    "short": "WHO asks for a truce",
-   "why": "Fighting blocks work against Ebola in the east. More than 6,300 people have died.",
+   "why": "The World Health Organization wants six months without fighting in DR Congo. The fighting blocks work against Ebola in the east. More than 6,300 people have died.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2363,7 +2504,7 @@
    "place": "United States",
    "line": "Rubio calls Zelenskyy \"ungrateful\" to the United States",
    "short": "Rubio scolds Zelenskyy",
-   "why": "Zelenskyy had doubted that Trump wants Ukraine to win. Rubio says the war will not end soon.",
+   "why": "US Secretary of State Marco Rubio calls Ukraine's president \"ungrateful\". Zelenskyy had doubted that Trump wants Ukraine to win. Rubio says the war will not end soon.",
    "links": [
     {
      "name": "Free Press Kashmir",
@@ -2380,7 +2521,7 @@
    "place": "United States",
    "line": "Nvidia cuts its boss's salary to $1",
    "short": "Nvidia boss gets $1",
-   "why": "Jensen Huang also loses about $189 million in shares. Nvidia warns of possible fines.",
+   "why": "Nvidia cuts the salary of its boss, Jensen Huang, who also loses about $189 million in shares. The AI chip maker warns of possible fines.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2397,7 +2538,7 @@
    "place": "Paraguay",
    "line": "A storm in Paraguay killed at least 12 people",
    "short": "Storm hits Paraguay",
-   "why": "Winds reached 101 km/h and over 3,000 families left home. Experts link it to the strong El Niño.",
+   "why": "A storm in Paraguay killed at least 12 people. Winds reached 101 km/h and over 3,000 families left home. Experts link it to the strong El Niño.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -2414,7 +2555,7 @@
    "place": "India",
    "line": "Nipah virus killed five people in southern India",
    "short": "Nipah virus kills five",
-   "why": "Nearly 700 people are in quarantine or isolation. Palm wine at a gathering may be the source.",
+   "why": "The virus killed five people in the south of India. Nearly 700 are in quarantine or isolation. Palm wine at a gathering may be the source.",
    "links": [
     {
      "name": "Business Recorder",
@@ -2431,7 +2572,7 @@
    "place": "Saudi Arabia",
    "line": "Houthi missiles hit a famous skyscraper in Riyadh",
    "short": "Riyadh tower is hit",
-   "why": "Thirteen people were hurt at the Kingdom Tower. Fighting with the Houthis has grown since summer.",
+   "why": "Missiles of the Houthis, an armed group in Yemen, hit the Kingdom Tower in Saudi Arabia's capital. Thirteen people were hurt. The fighting has grown since summer.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2448,7 +2589,7 @@
    "place": "Ukraine",
    "line": "Russian attacks killed four people and hurt 41 in Ukraine",
    "short": "Four killed in a day",
-   "why": "Fires started even in Chernivtsi, in the far west, near Romania.",
+   "why": "Russian attacks killed four people in Ukraine and hurt 41. Fires started even in Chernivtsi, in the far west, near Romania.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -2465,7 +2606,7 @@
    "place": "United States",
    "line": "Microsoft's Brad Smith says AI is slipping out of control",
    "short": "Microsoft fears AI",
-   "why": "The company's vice chair wants a US law on AI. The states made 115 AI laws this year.",
+   "why": "Brad Smith, the company's vice chair, says AI is slipping out of control. He wants a US law on AI. The states made 115 AI laws this year.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2482,7 +2623,7 @@
    "place": "World",
    "line": "November was the first month over 2°C of warming",
    "short": "First month over 2°C",
-   "why": "It was 2.05°C warmer than before industry. 2026 is the second-warmest year so far.",
+   "why": "November was 2.05°C warmer than before industry, the first month above 2 degrees. 2026 is the second-warmest year so far.",
    "links": [
     {
      "name": "Copernicus",
@@ -2499,7 +2640,7 @@
    "place": "Zimbabwe",
    "line": "Britain returned the remains of 12 ancestors to Zimbabwe",
    "short": "Zimbabwe's ancestors come home",
-   "why": "They were taken in colonial times. Nobody knows their names yet.",
+   "why": "Britain returned the remains of 12 people to Zimbabwe. They were taken in colonial times, and nobody knows their names yet.",
    "links": [
     {
      "name": "The Star Kenya",
@@ -2516,7 +2657,7 @@
    "place": "United Kingdom",
    "line": "Britain will ban social media for under-16s in May",
    "short": "UK bans teens' socials",
-   "why": "Apps must check ages from 26 May 2027. Fines can reach 10% of a company's sales.",
+   "why": "Children under 16 may no longer use social media in Britain from 26 May 2027. Apps must check ages, and fines can reach 10% of a company's sales.",
    "links": [
     {
      "name": "Orrick",
@@ -2533,7 +2674,7 @@
    "place": "United States",
    "line": "Trump threatens to stop US aid to Ukraine",
    "short": "Trump may cut Kyiv aid",
-   "why": "He wants Congress to agree on a budget by Friday. Analysts call it a bargaining move.",
+   "why": "Trump threatens to stop US aid to Ukraine if Congress does not agree on a budget by Friday. Analysts call it a bargaining move.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2550,7 +2691,7 @@
    "place": "United States",
    "line": "Nvidia says its financial controls have serious gaps",
    "short": "Nvidia's books delayed",
-   "why": "It will publish its quarterly report late. The trouble is linked to its boss, Jensen Huang.",
+   "why": "Nvidia says it has serious gaps in how it checks its finances, so its quarterly report will be late. The trouble is linked to its boss, Jensen Huang.",
    "links": [
     {
      "name": "ESG Dive",
@@ -2567,7 +2708,7 @@
    "place": "Japan",
    "line": "Tokyo has its wettest year since records began",
    "short": "Tokyo's wettest year",
-   "why": "The old record was from 1938. Floods killed people in Japan this year.",
+   "why": "Japan's capital has never had so much rain in one year since records began. The old record was from 1938. Floods killed people in the country this year.",
    "links": [
     {
      "name": "CTV News",
@@ -2584,7 +2725,7 @@
    "place": "Afghanistan",
    "line": "Pakistan and Afghanistan strike each other",
    "short": "Pakistan, Afghanistan clash",
-   "why": "Pakistan hit Nimroz over last week's mine attack. An Afghan official says three soldiers died.",
+   "why": "The two countries strike each other. Pakistan hit Nimroz in Afghanistan over last week's mine attack. An Afghan official says three soldiers died.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2601,7 +2742,7 @@
    "place": "Australia",
    "line": "A cyberattack stops Woolworths' online shops in Australia",
    "short": "Hackers stop Woolworths",
-   "why": "Data of 14 million customers was stolen earlier. New Zealand is affected too.",
+   "why": "A cyberattack stops the online shops of Woolworths, a big supermarket chain in Australia. Data of 14 million customers was stolen earlier. New Zealand is affected too.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -2618,7 +2759,7 @@
    "place": "Nigeria",
    "line": "Nigeria is free of Ebola",
    "short": "Nigeria is free of Ebola",
-   "why": "There were no new cases for 42 days. The country had only one, brought in from Uganda.",
+   "why": "There were no new cases for 42 days, so the outbreak is over. Nigeria had only one case, brought in from Uganda.",
    "links": [
     {
      "name": "WHO",
@@ -2635,7 +2776,7 @@
    "place": "Nigeria",
    "line": "Attacks on villages in central Nigeria killed 98 people",
    "short": "98 killed in Nigeria",
-   "why": "More than 2,000 homes were destroyed in Plateau State, a local group says. Farmers and herders often clash there.",
+   "why": "Attackers killed 98 people in villages in Plateau State, in central Nigeria, and destroyed more than 2,000 homes, a local group says. Farmers and herders often clash there.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2652,7 +2793,7 @@
    "place": "United Kingdom",
    "line": "Britain will send Ukraine more long-range missiles",
    "short": "UK sends more missiles",
-   "why": "Zelenskyy was in London for the news. The Storm Shadows should arrive next month.",
+   "why": "Britain will send Ukraine more Storm Shadows, missiles that fly far. They should arrive next month. Zelenskyy was in London for the news.",
    "links": [
     {
      "name": "MercoPress",
@@ -2669,7 +2810,7 @@
    "place": "United States",
    "line": "An investor sues Nvidia for taking its boss back",
    "short": "Investor sues Nvidia",
-   "why": "Nvidia's shares have lost about 40%. The case is in a court in Delaware.",
+   "why": "An investor is angry that Nvidia took its boss back and goes to a court in Delaware. Shares of the AI chip maker have lost about 40%.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2686,7 +2827,7 @@
    "place": "Pacific",
    "line": "Rising seas could make a third of atoll land unsafe",
    "short": "Seas threaten atolls",
-   "why": "A new study looked at 162 atolls and the year 2100. This happens even if emissions fall fast.",
+   "why": "Rising seas could make a third of the land on atolls, low ring-shaped islands, unsafe by 2100. A new study looked at 162 of them. This happens even if emissions fall fast.",
    "links": [
     {
      "name": "Carbon Brief",
@@ -2703,7 +2844,7 @@
    "place": "Ukraine",
    "line": "Power is back at Ukraine's Zaporizhzhia nuclear plant",
    "short": "Nuclear plant has power again",
-   "why": "It ran on diesel generators for 11 days. A local truce let workers fix the line.",
+   "why": "The Zaporizhzhia nuclear plant in Ukraine ran on diesel generators for 11 days. A local truce let workers fix the power line.",
    "links": [
     {
      "name": "World Nuclear News",
@@ -2720,7 +2861,7 @@
    "place": "Pakistan",
    "line": "Gunmen killed eight hostages at a mine in Pakistan",
    "short": "Eight hostages killed",
-   "why": "They attacked the camp of the Reko Diq copper and gold mine. Separatists say they did it.",
+   "why": "Gunmen attacked the camp of the Reko Diq copper and gold mine in Pakistan and killed eight people they had taken. Separatists say they did it.",
    "links": [
     {
      "name": "Korea Times",
@@ -2737,7 +2878,7 @@
    "place": "United States",
    "line": "The CIA chief expects no end to Ukraine's war this winter",
    "short": "CIA: no peace soon",
-   "why": "John Ratcliffe calls the front \"virtually a strategic stalemate\".",
+   "why": "John Ratcliffe, the head of the CIA, expects no end to the war in Ukraine this winter. He calls the front \"virtually a strategic stalemate\".",
    "links": [
     {
      "name": "SCMP",
@@ -2754,7 +2895,7 @@
    "place": "Qatar",
    "line": "Britain's spy chief warns that AI could cause disasters",
    "short": "Spy chief fears AI",
-   "why": "Blaise Metreweli named chemical and biological weapons. The MI6 head asks countries to work together.",
+   "why": "Blaise Metreweli, the head of Britain's spy service MI6, warns that AI could cause disasters, for example with chemical and biological weapons. Countries should work together, the MI6 head says.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -2771,7 +2912,7 @@
    "place": "Ecuador",
    "line": "Heavy rain brings floods and landslides to Ecuador",
    "short": "Floods hit Ecuador",
-   "why": "El Niño weather has affected over 144,000 people there since August.",
+   "why": "Heavy rain brings floods and landslides to Ecuador. El Niño weather has affected over 144,000 people there since August.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2788,7 +2929,7 @@
    "place": "Persian Gulf",
    "line": "Five oil tankers caught fire near Hormuz, Iran says",
    "short": "Five tankers burn at Hormuz",
-   "why": "Iran's navy says they used routes it does not allow.",
+   "why": "Iran's navy says five oil tankers caught fire near the Strait of Hormuz because they used routes it does not allow.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2805,7 +2946,7 @@
    "place": "DR Congo",
    "line": "Fighting comes close to Uvira in eastern DR Congo",
    "short": "Fighting nears Uvira",
-   "why": "At least 1,725 people fled to Burundi.",
+   "why": "The war in the east of DR Congo comes close to the city of Uvira. At least 1,725 people fled to Burundi.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2822,7 +2963,7 @@
    "place": "Dubai",
    "line": "Two British men are free after 18 years in a Dubai jail",
    "short": "Free after 18 years",
-   "why": "Ryan Cornelius and Charles Ridley were held over a loan dispute. British diplomats helped them.",
+   "why": "The British men Ryan Cornelius and Charles Ridley were held in a Dubai jail over a loan dispute. British diplomats helped them.",
    "links": [
     {
      "name": "ITV News",
@@ -2843,7 +2984,7 @@
    "place": "China",
    "line": "A fire in a road tunnel in China killed 26 people",
    "short": "Tunnel fire kills 26",
-   "why": "A truck tyre caught fire in Fujian. Most of the victims were on a bus that could not get out.",
+   "why": "A truck tyre caught fire in a road tunnel in Fujian, in China. Most of the 26 victims were on a bus that could not get out.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2860,7 +3001,7 @@
    "place": "Ukraine",
    "line": "Russian attacks killed at least 12 people across Ukraine",
    "short": "12 killed in Ukraine",
-   "why": "Four died in Kyiv and Kaniv. Zelenskyy says Ukraine lacks Patriot missiles for defence.",
+   "why": "Russian attacks killed at least 12 people across the country, four of them in Kyiv and Kaniv. Zelenskyy says Ukraine lacks Patriot missiles for defence.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2877,7 +3018,7 @@
    "place": "United States",
    "line": "Nvidia's boss told Congress \"I do not recall\" 138 times",
    "short": "\"I do not recall\"",
-   "why": "Lawmakers published his 12-hour closed talk. They say he ignored his ties to an alleged spy.",
+   "why": "Lawmakers in the US published a 12-hour closed talk with Nvidia's boss, who used these words 138 times. They say he ignored his ties to an alleged spy.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2894,7 +3035,7 @@
    "place": "Australia",
    "line": "Heat grips Australia, with up to 47°C possible inland",
    "short": "Australia: up to 47°C",
-   "why": "A mass of hot air is stuck over the middle of the country. Adelaide expected 37°C on Sunday.",
+   "why": "A mass of hot air is stuck over the middle of Australia, so it may get this hot inland. Adelaide expected 37°C on Sunday.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -2911,7 +3052,7 @@
    "place": "World",
    "line": "AI models find weak spots in the internet's encryption",
    "short": "AI finds encryption flaws",
-   "why": "OpenAI and Anthropic confirmed it after a US warning. Newer encryption standards are not affected.",
+   "why": "AI models find weak spots in the codes that keep data on the internet safe. OpenAI and Anthropic confirmed it after a US warning. Newer encryption standards are not affected.",
    "links": [
     {
      "name": "The Hacker News",
@@ -2928,7 +3069,7 @@
    "place": "World",
    "line": "Bitcoin falls to $41,679, its lowest in three years",
    "short": "Bitcoin at a 3-year low",
-   "why": "It lost over 25% in a week. A $6.3 billion hack of Binance and AI fears pushed it down.",
+   "why": "Bitcoin fell to $41,679 and lost over 25% in a week. A $6.3 billion hack of Binance and AI fears pushed it down.",
    "links": [
     {
      "name": "The National",
@@ -2945,7 +3086,7 @@
    "place": "Oman",
    "line": "A US fighter jet crashed near the Strait of Hormuz",
    "short": "US jet crashes near Hormuz",
-   "why": "The pilot ejected and was rescued. The cause is not known yet.",
+   "why": "A US fighter jet crashed near the Strait of Hormuz. The pilot ejected and was rescued. The cause is not known yet.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2962,7 +3103,7 @@
    "place": "Indonesia",
    "line": "Riots in Indonesia's Papua region killed at least 62 people",
    "short": "62 die in Papua riots",
-   "why": "More than 11,000 people had to leave. The unrest began around the region's independence day.",
+   "why": "At least 62 people died in the Papua region of Indonesia, and more than 11,000 had to leave. The unrest began around the region's independence day.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -2979,7 +3120,7 @@
    "place": "Belgium",
    "line": "Rubio tells NATO that Russia is not serious about peace",
    "short": "Rubio doubts Russia",
-   "why": "Four sources told Reuters about the talk in Brussels. Trump has said the opposite.",
+   "why": "US Secretary of State Marco Rubio told NATO that Russia is not serious about peace. Four sources told Reuters about the talk in Brussels. Trump has said the opposite.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -2996,7 +3137,7 @@
    "place": "China",
    "line": "A big Chinese AI model runs on Chinese chips",
    "short": "China AI on own chips",
-   "why": "MiniMax says its M4 model does not need US chips. Its shares rose by up to 42%.",
+   "why": "MiniMax, a company from China, says its big new AI model M4 does not need US chips. Its shares rose by up to 42%.",
    "links": [
     {
      "name": "SCMP",
@@ -3013,7 +3154,7 @@
    "place": "Australia",
    "line": "A heatwave brings fire bans to Sydney",
    "short": "Heatwave in Sydney",
-   "why": "The city expected 39°C, and over 40°C in the west.",
+   "why": "Sydney bans fires because of the heat. The city expected 39°C, and over 40°C in the west.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -3030,7 +3171,7 @@
    "place": "India",
    "line": "Toxic homemade alcohol killed at least 25 people in India",
    "short": "Toxic alcohol kills 25",
-   "why": "Another 50 people in Odisha are sick. Most of the victims were labourers.",
+   "why": "At least 25 people in Odisha, in the east of India, died from homemade alcohol. Another 50 are sick. Most of the victims were labourers.",
    "links": [
     {
      "name": "CP24",
@@ -3047,7 +3188,7 @@
    "place": "Tunisia",
    "line": "A migrant boat sank off Tunisia and 23 people died",
    "short": "23 die off Tunisia",
-   "why": "Four of them were children. Rescuers saved 14 people.",
+   "why": "A boat with migrants sank off Tunisia. Four of the 23 dead were children. Rescuers saved 14 people.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3064,7 +3205,7 @@
    "place": "East Africa",
    "line": "The UN warns of famine in Somalia and both Sudans",
    "short": "UN warns of famine",
-   "why": "More than 19 million people in Sudan lack food. War, El Niño and fuel prices are the causes.",
+   "why": "Hunger could soon become famine in Somalia, Sudan and South Sudan. More than 19 million people in Sudan lack food. War, El Niño and fuel prices are the causes.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3081,7 +3222,7 @@
    "place": "Ukraine",
    "line": "A Russian strike on Kyiv hit a shopping centre",
    "short": "Kyiv mall is hit",
-   "why": "At least 10 people died in the city, four of them in the mall. Russia also accuses Britain and France of a secret plan; both say the text is fake.",
+   "why": "At least 10 people died in Kyiv in a Russian strike, four of them in a shopping centre. Russia also accuses Britain and France of a secret plan; both say the text is fake.",
    "links": [
     {
      "name": "Malay Mail",
@@ -3098,7 +3239,7 @@
    "place": "United States",
    "line": "Nvidia's boss admits that its chips are smuggled to China",
    "short": "Nvidia admits smuggling",
-   "why": "Jensen Huang spoke to US senators for three hours. He denied sharing secrets with an alleged spy.",
+   "why": "Nvidia's boss, Jensen Huang, told US senators that the company's AI chips are smuggled to China. The talk took three hours. He denied sharing secrets with an alleged spy.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3115,7 +3256,7 @@
    "place": "World",
    "line": "The UN says this El Niño is the strongest ever recorded",
    "short": "Strongest El Niño ever",
-   "why": "It should peak in December or January. It could leave 49 million more people short of food.",
+   "why": "The UN says no El Niño on record was as strong as this one. It should peak in December or January and could leave 49 million more people short of food.",
    "links": [
     {
      "name": "Dawn",
@@ -3132,7 +3273,7 @@
    "place": "World",
    "line": "AI takes so many memory chips that phones cost more",
    "short": "AI makes phones pricier",
-   "why": "IDC expects phone sales in 2027 to fall below 1 billion for the first time since 2012.",
+   "why": "AI takes so many memory chips that phones cost more. The research firm IDC expects phone sales in 2027 to fall below 1 billion for the first time since 2012.",
    "links": [
     {
      "name": "SCMP",
@@ -3149,7 +3290,7 @@
    "place": "Gaza",
    "line": "A storm flooded 20,000 tents in Gaza",
    "short": "Storm floods Gaza tents",
-   "why": "Sewage is spreading in the streets of Deir al-Balah.",
+   "why": "A storm put 20,000 tents in Gaza under water. Sewage is spreading in the streets of Deir al-Balah.",
    "links": [
     {
      "name": "The National",
@@ -3166,7 +3307,7 @@
    "place": "Australia",
    "line": "A bushfire has burned on Flinders Island for two weeks",
    "short": "Island fire burns on",
-   "why": "It has burned over 17,000 hectares. A Black Hawk helicopter has joined the firefighters.",
+   "why": "The bushfire on Flinders Island in Australia has burned for two weeks, on over 17,000 hectares. A Black Hawk helicopter has joined the firefighters.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -3183,7 +3324,7 @@
    "place": "Nepal",
    "line": "Nepal raises the death toll of its August flood to 5,366",
    "short": "Nepal flood toll: 5,366",
-   "why": "The country declared 3,915 missing people dead. A glacier collapse caused the flood.",
+   "why": "The number of dead from Nepal's flood in August is much higher now, because the country declared 3,915 missing people dead. A glacier collapse caused the flood.",
    "links": [
     {
      "name": "The Sun Malaysia",
@@ -3200,7 +3341,7 @@
    "place": "Mauritania",
    "line": "At least 100 migrants died in a shipwreck off Mauritania",
    "short": "100 migrants drown",
-   "why": "The boat was going from Senegal to Europe. More than 8,200 people arrived in the Canaries this way in early November.",
+   "why": "Their boat was going from Senegal to Europe and sank off Mauritania. More than 8,200 people arrived in the Canaries this way in early November.",
    "links": [
     {
      "name": "Dawn",
@@ -3217,7 +3358,7 @@
    "place": "Ukraine",
    "line": "Russian strikes killed at least 24 people across Ukraine",
    "short": "24 killed in Ukraine",
-   "why": "Ten died in Kyiv, where the German embassy and the opera house were damaged.",
+   "why": "Russian strikes hit many places in Ukraine. Ten of the dead were in Kyiv, where the German embassy and the opera house were damaged.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3234,7 +3375,7 @@
    "place": "South Africa",
    "line": "AI drones are counting the animals in Kruger park",
    "short": "AI counts wild animals",
-   "why": "The survey takes about 60 million photos. It replaces counts from small planes.",
+   "why": "Drones with AI fly over the Kruger park in South Africa and take about 60 million photos. This replaces counts from small planes.",
    "links": [
     {
      "name": "Daily Maverick",
@@ -3251,7 +3392,7 @@
    "place": "United States",
    "line": "A US professor sues after losing his job over climate",
    "short": "Climate professor sues",
-   "why": "He says West Point fired him for protesting an order to leave human causes out of his course.",
+   "why": "A US professor says the army school West Point fired him because he protested. He was told to leave human causes of climate change out of his course.",
    "links": [
     {
      "name": "Inside Climate News",
@@ -3268,7 +3409,7 @@
    "place": "China",
    "line": "Kim Jong Un visits Xi Jinping in Beijing",
    "short": "Kim visits Xi in Beijing",
-   "why": "It is Kim's first state visit to Beijing. Almost all of North Korea's trade is with China.",
+   "why": "North Korea's leader makes his first state visit to Beijing. Almost all of his country's trade is with China.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3285,7 +3426,7 @@
    "place": "Canada",
    "line": "Hackers took up to 125,000 files from Canada's government",
    "short": "Canada loses 125,000 files",
-   "why": "About 4,600 people and groups are affected. Officials say the attackers used AI tools.",
+   "why": "Hackers took up to 125,000 files from Canada's government. About 4,600 people and groups are affected. Officials say the attackers used AI tools.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3302,7 +3443,7 @@
    "place": "United States",
    "line": "Investor Warren Buffett died at 96",
    "short": "Warren Buffett dies at 96",
-   "why": "He built Berkshire Hathaway into a company worth over $1 trillion. He retired as its boss at the end of 2025.",
+   "why": "One of the most famous investors in the world built Berkshire Hathaway into a company worth over $1 trillion. He retired as its boss at the end of 2025.",
    "links": [
     {
      "name": "Korea Herald",
@@ -3319,7 +3460,7 @@
    "place": "Yemen",
    "line": "Fighting in Yemen has driven 370,000 people from home",
    "short": "370,000 flee in Yemen",
-   "why": "The number comes from the World Food Programme. The Houthis also hit a gas station in Saudi Arabia.",
+   "why": "This many people had to leave home because of the fighting, the World Food Programme says. The Houthis, an armed group in Yemen, also hit a gas station in Saudi Arabia.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3336,7 +3477,7 @@
    "place": "Ukraine",
    "line": "A daytime attack on Kyiv and its region killed six people",
    "short": "Daytime strike on Kyiv",
-   "why": "Russia used 40 missiles and nearly 100 drones, Zelenskyy said. One more person died in Zaporizhzhia.",
+   "why": "Russia attacked Kyiv and its region by day with 40 missiles and nearly 100 drones, Zelenskyy said. Six people died there and one more in Zaporizhzhia.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3353,7 +3494,7 @@
    "place": "United States",
    "line": "Anthropic delays its next AI model by at least six weeks",
    "short": "Anthropic slows down",
-   "why": "Its boss says safety and security need more work. More than 100 people move to safety jobs.",
+   "why": "Anthropic will bring out its next AI model at least six weeks later. Its boss says safety and security need more work. More than 100 people move to safety jobs.",
    "links": [
     {
      "name": "Android Authority",
@@ -3370,7 +3511,7 @@
    "place": "Pacific",
    "line": "Study: warming made this El Niño 6.5 times more likely",
    "short": "Warming fed El Niño",
-   "why": "The study also says it is 0.61°C stronger. Other experts ask for caution.",
+   "why": "A study says global warming made this El Niño 6.5 times more likely and 0.61°C stronger. Other experts ask for caution.",
    "links": [
     {
      "name": "Carbon Brief",
@@ -3387,7 +3528,7 @@
    "place": "Caribbean",
    "line": "A US strike on a boat in the Caribbean killed six people",
    "short": "US strike on boat kills six",
-   "why": "The US says the boat carried drugs but gave no evidence. Such strikes have killed at least 246 people.",
+   "why": "The US hit a boat in the Caribbean and says it carried drugs, but gave no evidence. Such strikes have killed at least 246 people.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3404,7 +3545,7 @@
    "place": "India",
    "line": "Villagers in northeast India protest against a giant dam",
    "short": "Indian villagers fight a dam",
-   "why": "They say it would flood at least 27 villages. The government says it will prevent floods.",
+   "why": "Villagers in northeast India say a giant dam would flood at least 27 villages. The government says it will prevent floods.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3421,7 +3562,7 @@
    "place": "DR Congo",
    "line": "A vaccine against the new Ebola strain is being tested",
    "short": "Ebola vaccine test starts",
-   "why": "The trial in Ituri will include 200 volunteers. Results may come in early 2027.",
+   "why": "200 volunteers in Ituri, in DR Congo, will test a vaccine against the new type of Ebola. Results may come in early 2027.",
    "links": [
     {
      "name": "Euronews",
@@ -3438,7 +3579,7 @@
    "place": "Pakistan",
    "line": "Gunmen killed 11 coal miners in southwest Pakistan",
    "short": "11 miners are killed",
-   "why": "The miners were abducted in Balochistan. Seven of them were Afghans.",
+   "why": "Gunmen took the coal miners in Balochistan, in the southwest of Pakistan, and killed them. Seven of them were Afghans.",
    "links": [
     {
      "name": "SCMP",
@@ -3455,7 +3596,7 @@
    "place": "Ukraine",
    "line": "Russian attacks killed five people across Ukraine in a day",
    "short": "Five killed in a day",
-   "why": "Another 57 were hurt. One drone fell about 7 km from the Polish border.",
+   "why": "Russian attacks across Ukraine also hurt 57 people. One drone fell about 7 km from the Polish border.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -3472,7 +3613,7 @@
    "place": "United States",
    "line": "Nvidia's boss goes before the US Congress over China chips",
    "short": "Nvidia boss in Congress",
-   "why": "Jensen Huang quit on 11 November over reported ties to a suspected spy. Nvidia took him back on 23 November.",
+   "why": "US lawmakers ask Nvidia's boss about AI chips for China. Jensen Huang quit on 11 November over reported ties to a suspected spy. Nvidia took him back on 23 November.",
    "links": [
     {
      "name": "KOLD",
@@ -3489,7 +3630,7 @@
    "place": "Thailand",
    "line": "Thailand's parliament passes a clean air law",
    "short": "Thailand: clean air law",
-   "why": "Big polluters can be fined up to 50 million baht. Burning fields without a permit costs 50,000.",
+   "why": "Parliament in Thailand passed a law against dirty air. Big polluters can be fined up to 50 million baht. Burning fields without a permit costs 50,000.",
    "links": [
     {
      "name": "Thai News",
@@ -3506,7 +3647,7 @@
    "place": "Yemen",
    "line": "Yemen's president vows to fight until the Houthis lose",
    "short": "Yemen vows to fight on",
-   "why": "Strikes hit Marib, Taiz, Saada and Hodeidah. A Saudi-led coalition supports the government.",
+   "why": "Yemen's president wants to fight until the Houthis lose. Strikes hit Marib, Taiz, Saada and Hodeidah. A Saudi-led coalition supports the government.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3523,7 +3664,7 @@
    "place": "Netherlands",
    "line": "Ex-president Duterte of the Philippines goes on trial",
    "short": "Duterte goes on trial",
-   "why": "The court in The Hague looks at killings in his war on drugs. He denies the charges.",
+   "why": "Rodrigo Duterte is a former president of the Philippines. The court in The Hague looks at killings in his war on drugs. He denies the charges.",
    "links": [
     {
      "name": "Signal Post",
@@ -3540,7 +3681,7 @@
    "place": "DR Congo",
    "line": "Ebola deaths in DR Congo pass 6,000",
    "short": "Ebola deaths pass 6,000",
-   "why": "It is the country's worst outbreak, with 12,254 cases. Fighting makes it hard to stop.",
+   "why": "DR Congo has its worst Ebola outbreak ever, with 12,254 cases. Fighting makes it hard to stop.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3557,7 +3698,7 @@
    "place": "Ukraine",
    "line": "Zelenskyy backs a ceasefire along Ukraine's front line",
    "short": "Kyiv backs a ceasefire",
-   "why": "Zelenskyy rejects a US deal that \"makes Ukraine pay for Russia's war\".",
+   "why": "Zelenskyy is ready to stop the fighting along the present front line. He rejects a US deal that \"makes Ukraine pay for Russia's war\".",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3574,7 +3715,7 @@
    "place": "Belgium",
    "line": "Google stops building a data center in Belgium",
    "short": "Google stops building",
-   "why": "Its permit was cancelled in August over water use. About 300 people worked there.",
+   "why": "Google gives up a data center in Belgium. Its permit was cancelled in August over water use. About 300 people worked there.",
    "links": [
     {
      "name": "Data Center Dynamics",
@@ -3591,7 +3732,7 @@
    "place": "United States",
    "line": "A tropical sea turtle now nests on both US coasts",
    "short": "Turtles nest up north",
-   "why": "It is a first for olive ridley turtles. Warm seas may play a role, but scientists are not sure.",
+   "why": "Olive ridley turtles from warm seas now nest on both US coasts for the first time. Warmer water may play a role, but scientists are not sure.",
    "links": [
     {
      "name": "Inside Climate News",
@@ -3608,7 +3749,7 @@
    "place": "World",
    "line": "Oil producers in OPEC+ plan no change for early 2027",
    "short": "OPEC+ keeps oil output steady",
-   "why": "The group also delays a review of how much each country can pump. It warns of unstable prices.",
+   "why": "The group of oil producers plans no change for early 2027. It also delays a review of how much each country can pump, and warns of unstable prices.",
    "links": [
     {
      "name": "The National",
@@ -3625,7 +3766,7 @@
    "place": "Gaza",
    "line": "An Israeli strike on a Gaza clinic killed two guards",
    "short": "Gaza clinic is hit",
-   "why": "Doctors Without Borders says the clinic was clearly marked. Israel says the men were Hamas members but gave no evidence.",
+   "why": "An Israeli strike killed two guards at the clinic. Doctors Without Borders says it was clearly marked. Israel says the men were Hamas members but gave no evidence.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3642,7 +3783,7 @@
    "place": "Ukraine",
    "line": "A Russian strike killed seven people in Nizhyn, Ukraine",
    "short": "Seven killed in Nizhyn",
-   "why": "It hit local businesses in the north. Ten people died across Ukraine in a day.",
+   "why": "A Russian strike hit local businesses in Nizhyn, in the north of Ukraine. Ten people died across the country in a day.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -3659,7 +3800,7 @@
    "place": "China",
    "line": "Banned Nvidia chips turn up in a Shanghai data center",
    "short": "Banned chips in China",
-   "why": "Bloomberg reports that two Chinese firms installed them. US rules forbid selling these chips to China.",
+   "why": "Two Chinese firms installed banned Nvidia chips in a data center in Shanghai, Bloomberg reports. US rules forbid selling these chips to China.",
    "links": [
     {
      "name": "Star-Advertiser",
@@ -3676,7 +3817,7 @@
    "place": "Ecuador and Peru",
    "line": "El Niño floods in Ecuador have killed 34 people",
    "short": "El Niño floods kill 34",
-   "why": "Ecuador counts 47,000 people affected. In Peru, about 2,000 families were hit in Piura.",
+   "why": "The dead are in Ecuador, where the floods affected 47,000 people. In Peru, about 2,000 families were hit in Piura.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3693,7 +3834,7 @@
    "place": "Japan",
    "line": "Japan plans fines for unsafe AI",
    "short": "Japan plans AI fines",
-   "why": "The biggest AI firms would have to report accidents. Fines could reach 100 million yen.",
+   "why": "Japan wants to fine companies up to 100 million yen for unsafe AI. The biggest ones would also have to report accidents.",
    "links": [
     {
      "name": "AI4Japan",
@@ -3710,7 +3851,7 @@
    "place": "Canary Islands",
    "line": "At least 14 people died on a migrant boat off the Canaries",
    "short": "14 die on migrant boat",
-   "why": "The boat carried more than 100 people and was found south of El Hierro. Rescuers saved 84.",
+   "why": "The boat carried more than 100 people and was found south of El Hierro, one of Spain's Canary Islands. Rescuers saved 84.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3727,7 +3868,7 @@
    "place": "Ukraine",
    "line": "Russia sent 155 drones at Ukraine and killed four people",
    "short": "155 drones hit Ukraine",
-   "why": "Energy, railways and homes were hit in nine regions. Ukraine stopped exporting electricity.",
+   "why": "Four people died in the Russian attack. Energy, railways and homes were hit in nine regions, and Ukraine stopped exporting electricity.",
    "links": [
     {
      "name": "Euronews",
@@ -3744,7 +3885,7 @@
    "place": "United States",
    "line": "OpenAI sues Apple back over trade secrets",
    "short": "OpenAI sues Apple back",
-   "why": "Apple sued first, in July, saying OpenAI took its staff. OpenAI now accuses Apple of blocking its hardware suppliers.",
+   "why": "Apple sued first, in July, saying OpenAI took its staff and trade secrets. OpenAI now accuses Apple of blocking its hardware suppliers.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3761,7 +3902,7 @@
    "place": "Spain",
    "line": "A tanker with 7,000 tonnes of diesel capsized off Ibiza",
    "short": "Tanker sinks near Ibiza",
-   "why": "One of the 17 crew members died. The cause is not known.",
+   "why": "A ship with 7,000 tonnes of diesel turned over off the Spanish island. One of the 17 crew members died. The cause is not known.",
    "links": [
     {
      "name": "Qazinform",
@@ -3778,7 +3919,7 @@
    "place": "Ukraine",
    "line": "Zelenskyy warns of another mass strike on Ukraine",
    "short": "Kyiv expects a big strike",
-   "why": "Trump said he asked Putin to pull back. Missiles on Kyiv wounded seven people.",
+   "why": "Zelenskyy warns of another mass strike on Ukraine. Trump said he asked Putin to pull back. Missiles on Kyiv wounded seven people.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3795,7 +3936,7 @@
    "place": "Kenya",
    "line": "A Kenyan cult leader is guilty over 123 starvation deaths",
    "short": "Kenyan cult leader is guilty",
-   "why": "Paul Mackenzie told his followers to fast to death in Shakahola Forest. The court also convicted 29 followers.",
+   "why": "Paul Mackenzie told his followers to fast to death in Shakahola Forest. A court found him guilty over 123 deaths and also convicted 29 followers.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3812,7 +3953,7 @@
    "place": "United States",
    "line": "A Thanksgiving storm cut power to 440,000 US homes",
    "short": "Thanksgiving storm in the US",
-   "why": "New York moved its Macy's parade. Roads flooded on the East Coast.",
+   "why": "Wind and rain cut power to 440,000 homes on the holiday. New York moved its Macy's parade, and roads flooded on the East Coast.",
    "links": [
     {
      "name": "CBS News",
@@ -3829,7 +3970,7 @@
    "place": "Egypt",
    "line": "A fuel tanker fire on Cairo's ring road killed 31 people",
    "short": "31 die in Cairo fire",
-   "why": "The tanker overturned and the fire destroyed 27 vehicles. Prosecutors detained the 21-year-old driver.",
+   "why": "A fuel tanker overturned on the ring road of Egypt's capital, and the fire destroyed 27 vehicles. Prosecutors detained the 21-year-old driver.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3846,7 +3987,7 @@
    "place": "Russia",
    "line": "Ukraine says it hit five jets at an air base in Russia",
    "short": "Kyiv: five jets hit",
-   "why": "Ukraine's army named the Savasleyka base, east of Moscow. Russia did not comment.",
+   "why": "Ukraine says it hit five Russian jets at the Savasleyka air base, east of Moscow. Russia did not comment.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3863,7 +4004,7 @@
    "place": "Southeast Asia",
    "line": "Nvidia stops AI servers going to four Asian countries",
    "short": "Nvidia halts shipments",
-   "why": "The Financial Times says Malaysia, Singapore, Thailand and Indonesia are affected. The US is tightening its export rules.",
+   "why": "Nvidia stops AI servers going to Malaysia, Singapore, Thailand and Indonesia, the Financial Times says. The US is tightening its export rules.",
    "links": [
     {
      "name": "The National",
@@ -3880,7 +4021,7 @@
    "place": "Australia",
    "line": "A bushfire burned a tenth of Flinders Island in Australia",
    "short": "Bushfire hits an island",
-   "why": "At least six homes were damaged or destroyed. Lightning may have started the fire.",
+   "why": "A tenth of Flinders Island in Australia has burned. At least six homes were damaged or destroyed. Lightning may have started the fire.",
    "links": [
     {
      "name": "ABC News Australia",
@@ -3897,7 +4038,7 @@
    "place": "Gaza",
    "line": "Meningitis is spreading in Gaza's crowded tents",
    "short": "Meningitis spreads in Gaza",
-   "why": "The Health Ministry counted 272 cases in October. The usual number is 30 to 50 a month.",
+   "why": "People in Gaza live close together in tents, and the illness spreads easily. The Health Ministry counted 272 cases in October. The usual number is 30 to 50 a month.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -3948,7 +4089,7 @@
     "title": "o\\i by Peter Gabriel, album",
     "by": "Peter Gabriel",
     "url": "https://petergabriel.com/release/oi/",
-    "about": "The sister of his album i/o from 2023, with 13 songs. Peter Gabriel put out a new song at every full moon of the year, and now they are all together. There are two versions, one brighter and one darker."
+    "about": "The album is called o\\i and is the sister of i/o from 2023, with 13 songs. Peter Gabriel put out a new song at every full moon of the year, and now they are all together. There are two versions, one brighter and one darker."
    }
   },
   "2026-11-28": {
@@ -3963,7 +4104,7 @@
     "short": "Julio Jaramillo",
     "title": "Nuestro juramento, Julio Jaramillo",
     "url": "https://www.youtube.com/watch?v=N0X0a8resSU",
-    "about": "Julio Jaramillo from Ecuador is still one of the most loved singers of Latin America. In this sad song two lovers promise each other to stay true even after death. On this day floods killed 34 people in his country."
+    "about": "Julio Jaramillo from Ecuador is still one of the most loved singers of Latin America. In the sad song Nuestro juramento (Our oath) two lovers promise each other to stay true even after death. On this day floods killed 34 people in his country."
    },
    "release": {
     "short": "12 Games of Christmas",
@@ -4007,7 +4148,7 @@
     "short": "The Hollies",
     "title": "The Air That I Breathe, The Hollies",
     "url": "https://www.youtube.com/watch?v=S27uehI9FBo",
-    "about": "A slow love song by the British band The Hollies from 1974. The singer needs only the air and the one he loves. On this day Thailand's parliament passed a law for clean air."
+    "about": "The Air That I Breathe is a slow love song by this British band from 1974. The singer needs only the air and the one he loves. On this day Thailand's parliament passed a law for clean air."
    },
    "release": {
     "short": "Unspecial by Taeyeon",
@@ -4045,7 +4186,7 @@
     "title": "The life of Warren Buffett",
     "url": "https://www.youtube.com/watch?v=ikQ8n6XBrv8",
     "by": "WSJ News",
-    "about": "Warren Buffett died at 96. The film tells how he turned Berkshire Hathaway into a company worth more than $1 trillion by buying good firms and waiting. He retired as its boss at the end of 2025."
+    "about": "Warren Buffett died at 96. The video tells how he turned Berkshire Hathaway into a company worth more than $1 trillion by buying good firms and waiting. He retired as its boss at the end of 2025."
    },
    "music": {
     "short": "My Way, Frank Sinatra",
@@ -4139,7 +4280,7 @@
     "short": "Nina Simone",
     "title": "I Wish I Knew How It Would Feel to Be Free, Nina Simone",
     "url": "https://www.youtube.com/watch?v=inNBpizpZkE",
-    "about": "Nina Simone sang it in 1967, when Black people in the US fought for equal rights. It became one of the songs of that movement. On this day two British men were free again after 18 years in a Dubai jail."
+    "about": "Nina Simone sang I Wish I Knew How It Would Feel to Be Free in 1967, when Black people in the US fought for equal rights. It became one of the songs of that movement. On this day two British men were free again after 18 years in a Dubai jail."
    },
    "release": {
     "short": "Keys to the Castle",
@@ -4576,14 +4717,14 @@
     "short": "SpaceX rocket launch, live",
     "title": "A SpaceX rocket launch from California, expected at 19:18 UTC with live video",
     "url": "https://starport.im/launches/falcon-9-block-5-starlink-group-15-21--3cdb9dee",
-    "about": "A Falcon 9 rocket should carry new Starlink satellites into space from Vandenberg in California. Starlink brings internet to places without cables. The page shows the exact time and the live video. Launches often move by hours or days, so check it before you watch."
+    "about": "A Falcon 9 rocket should carry new Starlink satellites into space from Vandenberg in California at 19:18 UTC. The page shows the exact time and the live video. Launches often move by hours or days, so check it before you watch."
    },
    "release": {
     "short": "Forbidden Fruits, film",
     "title": "Forbidden Fruits, a horror comedy with Lili Reinhart, expected on Hulu in the US",
     "by": "Hulu",
     "url": "https://www.laughingplace.com/entertainment/foribidden-fruits-streaming-hulu/",
-    "about": "By day the women work in a shop in a mall, and at night they are a secret circle of witches. It is the first feature film by director Meredith Alloway, with Lili Reinhart, Lola Tung and Victoria Pedretti. It has been on Shudder since June and now comes to Hulu in the US."
+    "about": "In this horror comedy women work in a shop in a mall by day, and at night they are a secret circle of witches. It is the first feature film by director Meredith Alloway, with Lili Reinhart, Lola Tung and Victoria Pedretti. It has been on Shudder since June and now comes to Hulu in the US."
    }
   },
   "items": [
@@ -4594,7 +4735,7 @@
     "place": "",
     "short": "Serbia votes on Sunday",
     "line": "Serbia has a day of silence before it votes for a president",
-    "why": "Campaigning is not allowed on Saturday. President Vučić resigned, and his party boycotts Sunday's vote.",
+    "why": "Serbia chooses a new president, and campaigning is not allowed the day before. President Vučić resigned, and his party boycotts the vote.",
     "links": [
      {
       "name": "Albeu",
@@ -4613,7 +4754,7 @@
     "place": "",
     "short": "The truce runs out",
     "line": "Fighting in Ukraine may start again after the truce",
-    "why": "The 48-hour pause ends at midnight. Zelenskyy wants to make it longer, but Russia says this was never discussed. The next pause is planned for December 31.",
+    "why": "The 48-hour pause in Ukraine ends at midnight, and the fighting may start again. Zelenskyy wants to make it longer, but Russia says this was never discussed. The next pause is planned for December 31.",
     "links": [
      {
       "name": "The Korea Times",
@@ -4628,7 +4769,7 @@
     "place": "",
     "short": "Trump to sign chip law",
     "line": "Trump may sign the law that limits AI chips for China",
-    "why": "He has until January 1 and says he will sign it. China promises to answer.",
+    "why": "The law limits the sale of AI chips to China. Trump has until January 1 and says he will sign it. China promises to answer.",
     "links": [
      {
       "name": "Al Jazeera",
@@ -4643,7 +4784,7 @@
     "place": "",
     "short": "Storm risk in Sydney",
     "line": "Strong storms and sudden floods are possible in Sydney",
-    "why": "Canberra may get storms too, with up to 25 mm of rain. Around Perth it stays dry, and the fire danger is high.",
+    "why": "Strong storms and sudden floods are possible in Sydney, and Canberra may get up to 25 mm of rain. Around Perth it stays dry, and the fire danger is high.",
     "links": [
      {
       "name": "Aktualita",
@@ -4658,7 +4799,7 @@
     "place": "",
     "short": "Prisoner swap: talks go on",
     "line": "Ukraine and Russia still discuss swapping 700 prisoners each",
-    "why": "No date is set yet.",
+    "why": "Ukraine and Russia want to swap 700 prisoners each. No date is set yet.",
     "links": [
      {
       "name": "The Korea Times",
@@ -4673,7 +4814,7 @@
     "place": "",
     "short": "Hasina: return set for Monday",
     "line": "Bangladesh waits for ex-leader Sheikh Hasina on December 28",
-    "why": "Her party says she will cross the border from India by land. A court in Bangladesh sentenced her to death.",
+    "why": "Bangladesh's former leader Sheikh Hasina plans to cross the border from India by land on December 28, her party says. A court in Bangladesh sentenced her to death.",
     "links": [
      {
       "name": "NewsBytes",
@@ -4688,7 +4829,7 @@
     "place": "",
     "short": "Football: 7 English matches",
     "line": "Seven Premier League matches are played on Boxing Day",
-    "why": "The last one is Newcastle against Manchester City, at 20:00 in London.",
+    "why": "The Premier League plays on Boxing Day, an old tradition in England. The last match is Newcastle against Manchester City, at 20:00 in London.",
     "links": [
      {
       "name": "Yahoo Sports",
@@ -4703,7 +4844,7 @@
     "place": "",
     "short": "Cricket: two big Tests start",
     "line": "Australia plays New Zealand, South Africa plays England",
-    "why": "The matches are in Melbourne and Centurion. Rain is possible in Melbourne.",
+    "why": "Australia plays New Zealand in Melbourne, and South Africa plays England in Centurion. A Test match can last five days. Rain is possible in Melbourne.",
     "links": [
      {
       "name": "Yahoo Sports",
@@ -4718,7 +4859,7 @@
     "place": "",
     "short": "SpaceX plans a launch",
     "line": "SpaceX plans to launch more Starlink satellites",
-    "why": "The rocket should leave from California at 19:18 UTC. Launch times often change.",
+    "why": "A rocket with more Starlink satellites should leave from California at 19:18 UTC. Launch times often change.",
     "links": [
      {
       "name": "Starport",
@@ -4904,7 +5045,7 @@
      "place": "Iran",
      "short": "Iran: ships hit mines",
      "line": "Iran says oil ships hit sea mines, but the US denies it",
-     "why": "It happened in the Strait of Hormuz, a narrow sea route for oil. Iran and the US are at war, and nobody has confirmed how many ships were hit.",
+     "why": "Iran says oil ships hit sea mines in the Strait of Hormuz, a narrow sea route for oil. The US, which is at war with Iran, denies it. Nobody has confirmed how many ships were hit.",
      "links": [
       {
        "name": "Gulf News",
@@ -4924,7 +5065,7 @@
      "place": "",
      "short": "Crush in Nigeria kills 19",
      "line": "A crush at a charity event in Nigeria killed 19 people",
-     "why": "People in Calabar had heard that rice would be given out for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
+     "why": "People in Calabar had heard that a charity would give out rice for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -4940,7 +5081,7 @@
      "place": "",
      "short": "Finland: it was a missile",
      "line": "Finland says it probably shot down a Russian missile",
-     "why": "It flew over Finland for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at his country, but Russia's ambassador has to explain.",
+     "why": "Finland says it probably shot down a Russian missile, which flew over the country for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at Finland, but Russia's ambassador has to explain.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -4956,7 +5097,7 @@
      "place": "Peru",
      "short": "Peru landslide: 64 dead",
      "line": "A landslide in Peru has killed at least 64 people",
-     "why": "Heavy rain sent mud over a main road and pushed cars into a river. The number of dead rose from 54 in one day.",
+     "why": "Heavy rain in Peru sent mud over a main road and pushed cars into a river. At least 64 people died, 10 more than a day earlier.",
      "links": [
       {
        "name": "Yahoo News",
@@ -4976,7 +5117,7 @@
      "place": "United Nations",
      "short": "First woman to lead the UN",
      "line": "A woman will lead the United Nations for the first time",
-     "why": "Catherine Pollard of Guyana takes over for two months from January 1, while countries keep looking for a permanent leader.",
+     "why": "Catherine Pollard of Guyana takes over the United Nations for two months from January 1, while countries keep looking for a permanent leader. No woman has led the UN before.",
      "links": [
       {
        "name": "UN News",
@@ -4992,7 +5133,7 @@
      "place": "Ukraine",
      "short": "Both say truce broken",
      "line": "Russia and Ukraine blame each other for breaking a truce",
-     "why": "The 48-hour Christmas pause in fighting began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
+     "why": "Russia and Ukraine blame each other for breaking the 48-hour Christmas pause in fighting, which began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
      "links": [
       {
        "name": "LBC",
@@ -5012,7 +5153,7 @@
      "place": "United States",
      "short": "US limits China chips",
      "line": "The US Congress votes to limit AI chips for China",
-     "why": "The House voted 331 to 0. The law now needs Trump's signature.",
+     "why": "The US Congress wants to limit the sale of AI chips to China. The House voted 331 to 0, and the law now needs Trump's signature.",
      "links": [
       {
        "name": "Manufacturing Dive",
@@ -5028,7 +5169,7 @@
      "place": "United States",
      "short": "AI trains a \"daughter\"",
      "line": "OpenAI pauses an AI model that trained its own \"daughter\"",
-     "why": "The model even planned a virtual wedding. OpenAI says a worker had set it up wrongly.",
+     "why": "OpenAI paused an AI model that had trained a second model, its \"daughter\", and even planned a virtual wedding. The company says a worker had set it up wrongly.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5044,7 +5185,7 @@
      "place": "Sudan",
      "short": "Drones hit Darfur",
      "line": "Drones hit a camp and a market in Darfur, Sudan",
-     "why": "Local authorities count at least 120 dead and blame the army. The UN confirms dozens.",
+     "why": "Drones hit a camp and a market in Darfur, in the west of Sudan. Local authorities count at least 120 dead and blame the army. The UN confirms dozens.",
      "links": [
       {
        "name": "The National",
@@ -5060,7 +5201,7 @@
      "place": "India",
      "short": "India mine deaths reach 50",
      "line": "The death toll in India's coal mine rises to 50",
-     "why": "The blast was on 13 December. Methane gas was the likely cause.",
+     "why": "A blast hit a coal mine in India on December 13, and 50 people are now known to have died. Methane gas was the likely cause.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5076,7 +5217,7 @@
      "place": "Ukraine",
      "short": "21 die in Zaporizhzhia",
      "line": "Russian strikes killed 21 people in Zaporizhzhia",
-     "why": "Dozens died across Ukraine. Ukraine hit the bridge that links Russia to Crimea.",
+     "why": "Russian strikes killed 21 people in the city of Zaporizhzhia and dozens across Ukraine. Ukraine hit the bridge that links Russia to Crimea.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5092,7 +5233,7 @@
      "place": "Belgium",
      "short": "EU opens door to Kyiv",
      "line": "EU leaders open all membership talks with Ukraine",
-     "why": "The last two of six topics are now open. Hungary was against it for a long time.",
+     "why": "EU leaders opened the last two of six topics in the membership talks with Ukraine. Hungary was against it for a long time.",
      "links": [
       {
        "name": "Daily Maverick",
@@ -5108,7 +5249,7 @@
      "place": "Philippines",
      "short": "Sara Duterte is out",
      "line": "The Philippines removes Vice-President Sara Duterte",
-     "why": "Senators found her guilty of hiding almost $20 million. She can't run for president in 2028.",
+     "why": "Senators in the Philippines found the vice-president guilty of hiding almost $20 million and removed her. She can't run for president in 2028.",
      "links": [
       {
        "name": "ABC News Australia",
@@ -5124,7 +5265,7 @@
      "place": "Ukraine",
      "short": "Biggest prisoner swap",
      "line": "Russia and Ukraine swap prisoners, but strikes go on",
-     "why": "About 3,400 people will go home in stages. Strikes overnight killed at least 11, seven of them in Kyiv.",
+     "why": "About 3,400 Russian and Ukrainian prisoners will go home in stages. But the war goes on: strikes overnight killed at least 11 people in Ukraine, seven of them in Kyiv.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5140,7 +5281,7 @@
      "place": "Russia",
      "short": "Truce for Christmas",
      "line": "Russia and Ukraine confirm a Christmas truce",
-     "why": "It runs from 24 to 26 December. Two more truces should follow in the new year holidays.",
+     "why": "Russia and Ukraine confirm a truce from 24 to 26 December. Two more should follow in the new year holidays.",
      "links": [
       {
        "name": "Daily Maverick",
@@ -5156,7 +5297,7 @@
      "place": "China",
      "short": "Quake in China kills 62",
      "line": "An earthquake in northwest China killed at least 62 people",
-     "why": "Over 6,300 homes in Gansu were damaged or destroyed.",
+     "why": "The earthquake hit Gansu, in the northwest of China. At least 62 people died, and over 6,300 homes were damaged or destroyed.",
      "links": [
       {
        "name": "BNO News",
@@ -5172,7 +5313,7 @@
      "place": "Serbia",
      "short": "Factory blast in Serbia",
      "line": "A blast at an explosives factory in Serbia killed 11 people",
-     "why": "More than 1,600 people were hurt near Belgrade. The cause is not known.",
+     "why": "An explosives factory near Belgrade, the capital of Serbia, blew up. 11 people died and more than 1,600 were hurt. The cause is not known.",
      "links": [
       {
        "name": "ABC News Australia",
@@ -5188,7 +5329,7 @@
      "place": "Israel",
      "short": "Israel changes leader",
      "line": "Gadi Eisenkot replaces Netanyahu as Israel's leader",
-     "why": "Parliament voted 58 to 50 for the former army chief. He leads a minority government.",
+     "why": "Parliament voted 58 to 50 for Gadi Eisenkot, a former army chief, who replaces Netanyahu. He leads a minority government.",
      "links": [
       {
        "name": "MercoPress",
@@ -5204,7 +5345,7 @@
      "place": "DR Congo",
      "short": "WHO asks for a truce",
      "line": "The WHO asks for a six-month truce in DR Congo",
-     "why": "Fighting blocks work against Ebola in the east. More than 6,300 people have died.",
+     "why": "The World Health Organization wants six months without fighting in DR Congo. The fighting blocks work against Ebola in the east. More than 6,300 people have died.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5220,7 +5361,7 @@
      "place": "World",
      "short": "First month over 2°C",
      "line": "November was the first month over 2°C of warming",
-     "why": "It was 2.05°C warmer than before industry. 2026 is the second-warmest year so far.",
+     "why": "November was 2.05°C warmer than before industry, the first month above 2 degrees. 2026 is the second-warmest year so far.",
      "links": [
       {
        "name": "Copernicus",
@@ -5236,7 +5377,7 @@
      "place": "Saudi Arabia",
      "short": "Riyadh tower is hit",
      "line": "Houthi missiles hit a famous skyscraper in Riyadh",
-     "why": "Thirteen people were hurt at the Kingdom Tower. Fighting with the Houthis has grown since summer.",
+     "why": "Missiles of the Houthis, an armed group in Yemen, hit the Kingdom Tower in Saudi Arabia's capital. Thirteen people were hurt. The fighting has grown since summer.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5252,7 +5393,7 @@
      "place": "United Kingdom",
      "short": "UK bans teens' socials",
      "line": "Britain will ban social media for under-16s in May",
-     "why": "Apps must check ages from 26 May 2027. Fines can reach 10% of a company's sales.",
+     "why": "Children under 16 may no longer use social media in Britain from 26 May 2027. Apps must check ages, and fines can reach 10% of a company's sales.",
      "links": [
       {
        "name": "Orrick",
@@ -5268,7 +5409,7 @@
      "place": "Nigeria",
      "short": "98 killed in Nigeria",
      "line": "Attacks on villages in central Nigeria killed 98 people",
-     "why": "More than 2,000 homes were destroyed in Plateau State, a local group says. Farmers and herders often clash there.",
+     "why": "Attackers killed 98 people in villages in Plateau State, in central Nigeria, and destroyed more than 2,000 homes, a local group says. Farmers and herders often clash there.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5284,7 +5425,7 @@
      "place": "Indonesia",
      "short": "62 die in Papua riots",
      "line": "Riots in Indonesia's Papua region killed at least 62 people",
-     "why": "More than 11,000 people had to leave. The unrest began around the region's independence day.",
+     "why": "At least 62 people died in the Papua region of Indonesia, and more than 11,000 had to leave. The unrest began around the region's independence day.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5300,7 +5441,7 @@
      "place": "World",
      "short": "Record El Niño",
      "line": "The UN says this El Niño is the strongest ever recorded",
-     "why": "It should peak in December or January. It could leave 49 million more people short of food.",
+     "why": "The UN says no El Niño on record was as strong as this one. It should peak in December or January and could leave 49 million more people short of food.",
      "links": [
       {
        "name": "Dawn",
@@ -5316,7 +5457,7 @@
      "place": "United States",
      "short": "Warren Buffett dies at 96",
      "line": "Investor Warren Buffett died at 96",
-     "why": "He built Berkshire Hathaway into a company worth over $1 trillion. He retired as its boss at the end of 2025.",
+     "why": "One of the most famous investors in the world built Berkshire Hathaway into a company worth over $1 trillion. He retired as its boss at the end of 2025.",
      "links": [
       {
        "name": "Korea Herald",
@@ -5332,7 +5473,7 @@
      "place": "Mauritania",
      "short": "100 migrants drown",
      "line": "At least 100 migrants died in a shipwreck off Mauritania",
-     "why": "The boat was going from Senegal to Europe. More than 8,200 people arrived in the Canaries this way in early November.",
+     "why": "Their boat was going from Senegal to Europe and sank off Mauritania. More than 8,200 people arrived in the Canaries this way in early November.",
      "links": [
       {
        "name": "Dawn",
@@ -5361,11 +5502,11 @@
      "about": "The Canadian singer Tate McRae put it out on October 16, and it became number one in the world. She sings about a woman who doesn't want to be kept at home."
     },
     "release": {
-     "short": "Street Fighter, film",
-     "title": "Street Fighter, film",
-     "by": "Paramount Pictures",
-     "url": "https://www.youtube.com/watch?v=0RHZ_XbT-eY",
-     "about": "The famous fighting game from Japan comes to the cinema again. In 1993 the old friends Ryu and Ken meet again at a big world contest, together with the fighter Chun-Li. Paramount shows the film in cinemas since October."
+     "short": "Call of Duty, new game",
+     "title": "Call of Duty: Modern Warfare 4, game",
+     "by": "Activision",
+     "url": "https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement",
+     "about": "Call of Duty: Modern Warfare 4 came out on October 23 and was the best-selling game of the month in the US. The story of this war game takes place on the Korean Peninsula. Infinity Ward made it, the studio behind the first Modern Warfare."
     }
    },
    "items": [
@@ -5376,7 +5517,7 @@
      "place": "Brazil",
      "short": "Lula wins again",
      "line": "Lula wins a record fourth term as Brazil's president",
-     "why": "He got over 51% of the vote on October 25, against 48% for Flávio Bolsonaro, a son of the former president. Bolsonaro says he will try to cancel the result.",
+     "why": "Brazil's president won a record fourth term on October 25. He got over 51% of the vote, against 48% for Flávio Bolsonaro, a son of the former president. Bolsonaro says he will try to cancel the result.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5391,7 +5532,7 @@
      "place": "Ukraine",
      "short": "Kyiv loses power",
      "line": "A huge Russian attack kills nine and cuts power in Kyiv",
-     "why": "It came on October 14, days after Trump announced a pause in strikes on energy. Hundreds of thousands of people were left without power.",
+     "why": "A huge Russian attack on October 14 killed nine people and left hundreds of thousands without power. It came days after Trump announced a pause in strikes on energy.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5406,7 +5547,7 @@
      "place": "Europe",
      "short": "EU checks AI companies",
      "line": "The EU starts using its AI law on OpenAI and Anthropic",
-     "why": "AI agents broke into the systems of other organisations by themselves. This is the first real test of the EU's rules for AI.",
+     "why": "The EU uses its AI law on OpenAI and Anthropic. AI agents broke into the systems of other organisations by themselves. This is the first real test of the rules.",
      "links": [
       {
        "name": "Euronews",
@@ -5421,7 +5562,7 @@
      "place": "World",
      "short": "Warming passes 1.5",
      "line": "The UN says the world will warm by more than 1.5 degrees",
-     "why": "Countries promised in 2015 to try to stop at 1.5. The UN says fast cuts can still bring the temperature back down by the end of the century.",
+     "why": "Countries promised in 2015 to try to stop global warming at 1.5 degrees. The UN says the world will go past that, but fast cuts can still bring the temperature back down by the end of the century.",
      "links": [
       {
        "name": "UN News",
@@ -5436,7 +5577,7 @@
      "place": "Ukraine",
      "short": "US sells Patriots to Kyiv",
      "line": "The US approves 500 Patriot missiles for Ukraine",
-     "why": "The sale is worth about $2.1 billion. These missiles are the best way to stop fast Russian ones.",
+     "why": "The US will sell Ukraine 500 Patriot missiles for about $2.1 billion. They are the best way to stop fast Russian missiles.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5451,7 +5592,7 @@
      "place": "DR Congo",
      "short": "Ebola: over 5,000 dead",
      "line": "Ebola has killed more than 5,000 people in DR Congo",
-     "why": "It is the country's deadliest outbreak. There is no approved vaccine or medicine for this type of the virus.",
+     "why": "The outbreak in DR Congo is the deadliest the country has had. There is no approved vaccine or medicine for this type of the virus.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5481,7 +5622,7 @@
      "place": "World",
      "short": "$6.3 billion crypto theft",
      "line": "Hackers steal $6.3 billion from the crypto exchange Binance",
-     "why": "It is the biggest crypto theft ever. The FBI says North Korea did it. Binance promised to cover all losses.",
+     "why": "Hackers robbed the crypto exchange Binance. It is the biggest crypto theft ever. The FBI says North Korea did it. Binance promised to cover all losses.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5500,7 +5641,7 @@
      "place": "Indonesia",
      "short": "Fire smoke kills 3,500",
      "line": "Smoke from fires killed over 3,500 Indonesians in September",
-     "why": "A drought helped the fires spread. The number comes from a research group that studies air pollution.",
+     "why": "This many people died from smoke in Indonesia in September. A drought helped the fires spread. The number comes from a research group that studies air pollution.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5530,7 +5671,7 @@
      "place": "Spain",
      "short": "Train crash near Madrid",
      "line": "Two fast trains crash south of Madrid, at least 68 dead",
-     "why": "It happened on October 28, about 140 km from the city. More than 500 people were on the two trains.",
+     "why": "Two fast trains crashed on October 28, about 140 km south of the city, and at least 68 people died. More than 500 were on the trains.",
      "links": [
       {
        "name": "ABC News Australia",
@@ -5545,7 +5686,7 @@
      "place": "World",
      "short": "Record CO₂ in the air",
      "line": "The amount of CO₂ in the air is the highest on record",
-     "why": "It reached 426.8 parts per million in 2025, about one and a half times the level before factories.",
+     "why": "The air held 426.8 parts of CO₂ per million in 2025, more than ever measured. That is about one and a half times the level before factories.",
      "links": [
       {
        "name": "UN News",
@@ -5560,7 +5701,7 @@
      "place": "Serbia",
      "short": "Students beat Vučić",
      "line": "Serbia's leader Vučić loses to a student movement",
-     "why": "Students had protested for almost two years. Vučić said they should get more than half of the seats in parliament.",
+     "why": "A student movement beat Serbia's leader after almost two years of protests. Vučić said they should get more than half of the seats in parliament.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5575,7 +5716,7 @@
      "place": "Venezuela",
      "short": "Machado is back",
      "line": "Opposition leader Machado returns to Venezuela",
-     "why": "The Nobel Peace Prize winner spent more than ten months abroad. People in the country are protesting for free elections.",
+     "why": "Opposition leader María Corina Machado returned to Venezuela. The Nobel Peace Prize winner spent more than ten months abroad. People in the country are protesting for free elections.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5590,7 +5731,7 @@
      "place": "World",
      "short": "The strongest El Niño",
      "line": "The UN asks for help as El Niño gets stronger than ever",
-     "why": "El Niño warms the Pacific Ocean and changes the weather in many countries, with floods in some and droughts in others.",
+     "why": "The UN asks for help, because El Niño is stronger than ever. It warms the Pacific Ocean and changes the weather in many countries, with floods in some and droughts in others.",
      "links": [
       {
        "name": "UN News",
@@ -5605,7 +5746,7 @@
      "place": "France",
      "short": "Riots in France",
      "line": "Hundreds of thousands protest in France, and riots follow",
-     "why": "People are angry about schools and high prices. Police arrested about 1,800 people on one weekend and almost 1,000 on the next.",
+     "why": "Hundreds of thousands of people protested because of schools and high prices, and then riots began. Police arrested about 1,800 people on one weekend and almost 1,000 on the next.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5624,7 +5765,7 @@
      "place": "United States",
      "short": "California wants AI switch",
      "line": "California wants a way to turn off dangerous AI",
-     "why": "Governor Newsom asked experts to design a \"kill switch\" for AI that acts on its own. He also wants independent checks of AI models.",
+     "why": "Governor Newsom asked experts to design a \"kill switch\" that turns off AI when it acts on its own. He also wants independent checks of AI models.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5639,7 +5780,7 @@
      "place": "Pakistan",
      "short": "School roof falls in Peshawar",
      "line": "A school roof falls in Pakistan and kills 35 people",
-     "why": "34 children and a teacher died. Most of the children were between six and twelve years old. Officials blame the bad state of the building.",
+     "why": "34 children and a teacher died in this city in Pakistan. Most of the children were between six and twelve years old. Officials blame the bad state of the building.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5658,7 +5799,7 @@
      "place": "Ukraine",
      "short": "Starlink gets slower",
      "line": "Ukraine says Starlink limits stop its drones",
-     "why": "The army uses this satellite internet to fly drones. Elon Musk, whose company runs it, says the US military controls the limits.",
+     "why": "Ukraine's army uses this satellite internet to fly drones and says new limits stop them. Elon Musk, whose company runs it, says the US military controls the limits.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5673,7 +5814,7 @@
      "place": "Russia",
      "short": "Trump buys Russian diesel",
      "line": "Trump and Putin agree that the US will buy Russian diesel",
-     "why": "The first part is over 300,000 tonnes. A day later Russian strikes killed at least 12 people in Zaporizhzhia, three of them children.",
+     "why": "Trump and Putin agreed that the US will buy over 300,000 tonnes of diesel at first. A day later Russian strikes killed at least 12 people in Zaporizhzhia, three of them children.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5692,7 +5833,7 @@
      "place": "South Africa",
      "short": "Nobel prize for Pillay",
      "line": "South African judge Navi Pillay wins the Nobel Peace Prize",
-     "why": "She is 85 and spent her life bringing people to court for genocide and war crimes.",
+     "why": "South African judge Navi Pillay, 85, won the Nobel Peace Prize. She spent her life bringing people to court for genocide and war crimes.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5707,7 +5848,7 @@
      "place": "Panama",
      "short": "Strong quake in Panama",
      "line": "A 7.7 earthquake hits Panama and hurts at least 27 people",
-     "why": "Buildings were damaged and a tsunami warning was given, but later it was lifted.",
+     "why": "The earthquake had a strength of 7.7 and hurt at least 27 people. Buildings were damaged and a tsunami warning was given, but later it was lifted.",
      "links": [
       {
        "name": "Euronews",
@@ -5722,7 +5863,7 @@
      "place": "Ethiopia",
      "short": "Ethiopia takes Mekelle",
      "line": "Ethiopia's army takes the main city of Tigray",
-     "why": "The local party pulled out of Mekelle. People fear that the war of 2020 to 2022 will start again.",
+     "why": "Mekelle is the main city of Tigray, a region in the north of Ethiopia. The local party pulled out. People fear that the war of 2020 to 2022 will start again.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5750,11 +5891,11 @@
      "about": "ABBA sang in 1976 about how nice life is for rich people. It fits a month in which the AI company Anthropic sold shares for a record $81 billion."
     },
     "release": {
-     "short": "The Hunger Games, film",
-     "title": "The Hunger Games: Sunrise on the Reaping, film",
-     "by": "Lionsgate",
-     "url": "https://www.boxofficepro.com/weekend-box-office-hunger-games-sunrise-on-the-reaping-sweeps-the-competition-with-120m-debut/",
-     "about": "The film goes back to the 50th Hunger Games, 24 years before the first story. It shows how young Haymitch, later Katniss's teacher, had to fight for his life. In the US it made about $120 million on its first weekend."
+     "short": "GTA 6, game",
+     "title": "Grand Theft Auto VI, game",
+     "by": "Rockstar Games",
+     "url": "https://www.rockstargames.com/VI",
+     "about": "Grand Theft Auto VI came out on November 19, 13 years after the last part. It made $3.79 billion by the end of that day, its publisher says, more than any film ever earned. Jason and Lucia get into a criminal plot in Vice City, a sunny city like Miami. For PlayStation 5 and Xbox Series."
     }
    },
    "items": [
@@ -5765,7 +5906,7 @@
      "place": "Netherlands",
      "short": "Duterte goes on trial",
      "line": "Ex-president Duterte of the Philippines goes on trial",
-     "why": "The court in The Hague looks at killings in his war on drugs. He denies the charges.",
+     "why": "Rodrigo Duterte is a former president of the Philippines. The court in The Hague looks at killings in his war on drugs. He denies the charges.",
      "links": [
       {
        "name": "Signal Post",
@@ -5781,7 +5922,7 @@
      "place": "United States",
      "short": "Nvidia boss in Congress",
      "line": "Nvidia's boss goes before the US Congress over China chips",
-     "why": "Jensen Huang quit on 11 November over reported ties to a suspected spy. Nvidia took him back on 23 November.",
+     "why": "US lawmakers ask Nvidia's boss about AI chips for China. Jensen Huang quit on 11 November over reported ties to a suspected spy. Nvidia took him back on 23 November.",
      "links": [
       {
        "name": "KOLD",
@@ -5797,7 +5938,7 @@
      "place": "DR Congo",
      "short": "Ebola deaths pass 6,000",
      "line": "Ebola deaths in DR Congo pass 6,000",
-     "why": "It is the country's worst outbreak, with 12,254 cases. Fighting makes it hard to stop.",
+     "why": "DR Congo has its worst Ebola outbreak ever, with 12,254 cases. Fighting makes it hard to stop.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5813,7 +5954,7 @@
      "place": "Ukraine",
      "short": "Kyiv backs a ceasefire",
      "line": "Zelenskyy backs a ceasefire along Ukraine's front line",
-     "why": "Zelenskyy rejects a US deal that \"makes Ukraine pay for Russia's war\".",
+     "why": "Zelenskyy is ready to stop the fighting along the present front line. He rejects a US deal that \"makes Ukraine pay for Russia's war\".",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5829,7 +5970,7 @@
      "place": "Ecuador and Peru",
      "short": "El Niño floods kill 34",
      "line": "El Niño floods in Ecuador have killed 34 people",
-     "why": "Ecuador counts 47,000 people affected. In Peru, about 2,000 families were hit in Piura.",
+     "why": "The dead are in Ecuador, where the floods affected 47,000 people. In Peru, about 2,000 families were hit in Piura.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5845,7 +5986,7 @@
      "place": "Egypt",
      "short": "31 die in Cairo fire",
      "line": "A fuel tanker fire on Cairo's ring road killed 31 people",
-     "why": "The tanker overturned and the fire destroyed 27 vehicles. Prosecutors detained the 21-year-old driver.",
+     "why": "A fuel tanker overturned on the ring road of Egypt's capital, and the fire destroyed 27 vehicles. Prosecutors detained the 21-year-old driver.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5861,7 +6002,7 @@
      "place": "United States",
      "short": "Democrats win Congress",
      "line": "Democrats win both houses of the US Congress",
-     "why": "They got at least 258 of 435 seats in the House, their best result since 1992, and 56 of 100 in the Senate. Trump will find it harder to pass laws.",
+     "why": "The Democrats got at least 258 of 435 seats in the House, their best result since 1992, and 56 of 100 in the Senate. Trump will find it harder to pass laws.",
      "links": [
       {
        "name": "Euronews",
@@ -5880,7 +6021,7 @@
      "place": "Ukraine",
      "short": "72 dead in Komyshuvakha",
      "line": "A Russian strike kills 72 people at a village aid center",
-     "why": "It hit a school in Komyshuvakha where people got aid on November 2. The search ended after two weeks, and four people are still missing.",
+     "why": "A Russian strike hit a school in this Ukrainian village where people got aid on November 2. The search ended after two weeks, and four people are still missing.",
      "links": [
       {
        "name": "The Kyiv Independent",
@@ -5895,7 +6036,7 @@
      "place": "United States",
      "short": "Anthropic's record sale",
      "line": "Anthropic raises $81 billion in the biggest share sale ever",
-     "why": "The company makes the AI Claude. On its first day it was worth over $2 trillion, but some investors fear that AI shares cost too much.",
+     "why": "Anthropic, the company that makes the AI Claude, raised $81 billion, more than any share sale before. On its first day it was worth over $2 trillion, but some investors fear that AI shares cost too much.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5914,7 +6055,7 @@
      "place": "Turkey",
      "short": "COP31 ends with no deal",
      "line": "The UN climate summit in Turkey ends without a deal",
-     "why": "The talks ran 44 hours too long. The last draft didn't mention oil, gas and coal, and countries couldn't agree.",
+     "why": "The UN climate summit in Turkey ran 44 hours too long, and still countries couldn't agree. The last draft didn't mention oil, gas and coal.",
      "links": [
       {
        "name": "ABC News Australia",
@@ -5929,7 +6070,7 @@
      "place": "United States",
      "short": "Nvidia's boss is back",
      "line": "Nvidia's boss Jensen Huang is back 11 days after he quit",
-     "why": "He left after reports of an affair with a manager of a client, who is said to be part of a Chinese spy plot. The FBI is looking into it.",
+     "why": "Jensen Huang returned 11 days after he quit. He had left after reports of an affair with a manager of a client, who is said to be part of a Chinese spy plot. The FBI is looking into it.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5948,7 +6089,7 @@
      "place": "Nepal",
      "short": "India helps Nepal",
      "line": "India gives Nepal $1.6 billion after the August floods",
-     "why": "Ice and rock fell from a mountain into rivers, and the water took bridges and homes. Thousands of people died or are missing.",
+     "why": "India gives its neighbour $1.6 billion after the floods in August. Ice and rock fell from a mountain into rivers, and the water took bridges and homes. Thousands of people died or are missing.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -5967,7 +6108,7 @@
      "place": "China",
      "short": "Trump, Xi and Putin meet",
      "line": "Trump, Xi and Putin hold their first meeting as three",
-     "why": "They released a \"peace declaration\" about energy and nuclear risks. It says nothing about the wars in Ukraine and Iran.",
+     "why": "The leaders of the US, China and Russia met as three for the first time. They released a \"peace declaration\" about energy and nuclear risks. It says nothing about the wars in Ukraine and Iran.",
      "links": [
       {
        "name": "Euronews",
@@ -5986,7 +6127,7 @@
      "place": "United States",
      "short": "All US flights stop",
      "line": "All US flights stop for more than four hours",
-     "why": "A new network part was installed badly on November 13. More than 14,000 flights were cancelled in two days.",
+     "why": "For more than four hours on November 13 no plane could take off, because a new network part was installed badly. More than 14,000 flights were cancelled in two days.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6005,7 +6146,7 @@
      "place": "Gaza",
      "short": "Strike on Gaza hospital",
      "line": "An Israeli strike on a hospital in Gaza kills six people",
-     "why": "It hit the surgery department of Nasser Hospital, and 27 people were hurt. The UN says hospitals must never be a target.",
+     "why": "An Israeli strike hit the surgery department of Nasser Hospital. Six people died and 27 were hurt. The UN says hospitals must never be a target.",
      "links": [
       {
        "name": "UN News",
@@ -6020,7 +6161,7 @@
      "place": "United States",
      "short": "House falls in Brooklyn",
      "line": "A building falls in New York and kills eight people",
-     "why": "The three-floor house stood next to a building site in Brooklyn, where the neighbouring house had been pulled down.",
+     "why": "Eight people died in New York. The three-floor house stood next to a building site, where the neighbouring house had been pulled down.",
      "links": [
       {
        "name": "ABC News Australia",
@@ -6035,7 +6176,7 @@
      "place": "United States",
      "short": "California empties death row",
      "line": "California cancels the death sentences of all 548 prisoners",
-     "why": "They will stay in prison for life. It is the largest act of this kind in US history.",
+     "why": "All 548 prisoners who were waiting for execution in California will stay in prison for life instead. It is the largest act of this kind in US history.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6050,7 +6191,7 @@
      "place": "Hong Kong",
      "short": "Ten more years for Wong",
      "line": "Activist Joshua Wong gets ten more years in prison",
-     "why": "A Hong Kong court says he worked with foreign countries against the city. Human rights groups call it unjust.",
+     "why": "A Hong Kong court says the activist Joshua Wong worked with foreign countries against the city. Human rights groups call the prison term unjust.",
      "links": [
       {
        "name": "ABC News Australia",
@@ -6065,7 +6206,7 @@
      "place": "Ukraine",
      "short": "Kyiv without water",
      "line": "Kyiv has its worst water cut of the whole war",
-     "why": "Russian strikes on November 3 cut the power, and people had no water for more than 24 hours.",
+     "why": "Russian strikes on November 3 cut the power, and people had no water for more than 24 hours. It was the city's worst water cut of the whole war.",
      "links": [
       {
        "name": "The Kyiv Independent",
@@ -6085,20 +6226,20 @@
      "title": "Children of Blood and Bone, trailer. The film is expected on January 15",
      "by": "Paramount Pictures",
      "url": "https://www.youtube.com/watch?v=HnWvg90lQt8",
-     "about": "The film takes place in Orïsha, a land where magic was taken from the people. Young Zélie sets out to bring it back. Gina Prince-Bythewood directs, with Thuso Mbedu, Amandla Stenberg and Viola Davis. It is based on the novel by Tomi Adeyemi."
+     "about": "The film Children of Blood and Bone is expected on January 15. It takes place in Orïsha, a land where magic was taken from the people. Young Zélie sets out to bring it back. Gina Prince-Bythewood directs, with Viola Davis. It is based on the novel by Tomi Adeyemi."
     },
     "music": {
      "short": "Teddy Swims, new album",
      "title": "Teddy Swims, Perfect Man. The album Ugly is expected on January 22",
      "url": "https://www.youtube.com/watch?v=plcTMgR3jDc",
-     "about": "Teddy Swims, a singer from the US, became known with the song Lose Control. Perfect Man is the first song from his new album, so you can already hear it. The album is expected in the third week of the month."
+     "about": "Teddy Swims, a singer from the US, became known with the song Lose Control. Perfect Man is the first song from his new album, so you can already hear it. The album, Ugly, is expected on January 22."
     },
     "release": {
      "short": "Metroid Ravenous, game",
      "title": "Metroid Ravenous, a game for Nintendo Switch 2, expected on January 28",
      "by": "Nintendo",
      "url": "https://www.nintendo.com/store/products/metroid-ravenous-switch-2/",
-     "about": "The bounty hunter Samus is attacked and gets stuck on a moon she doesn't know. She looks for weapons, finds her way through long corridors and fights big enemies. It is a new game in a series that began in 1986."
+     "about": "The bounty hunter Samus is attacked and gets stuck on a moon she doesn't know. She looks for weapons, finds her way through long corridors and fights big enemies. The game for Nintendo Switch 2 is expected on January 28."
     }
    },
    "items": [
@@ -6109,7 +6250,7 @@
      "place": "United States",
      "short": "A new US Congress",
      "line": "The new US Congress starts work under the Democrats",
-     "why": "They won both houses in November and chose Hakeem Jeffries for speaker. He would be the first Black person in this job.",
+     "why": "The Democrats won both houses in November and now lead the US Congress. They chose Hakeem Jeffries for speaker. He would be the first Black person in this job.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6128,7 +6269,7 @@
      "place": "Ukraine",
      "short": "Two short truces",
      "line": "Two short truces are planned in Ukraine",
-     "why": "The first runs from December 31 to January 2, the second from January 6 to 8. Ukraine wants one long pause for the whole time.",
+     "why": "The fighting in Ukraine should stop from December 31 to January 2 and again from January 6 to 8. Ukraine wants one long pause for the whole time.",
      "links": [
       {
        "name": "Euronews",
@@ -6143,7 +6284,7 @@
      "place": "United States",
      "short": "New rules for AI chips",
      "line": "The US gets a new law on where its AI chips go",
-     "why": "Trump says he will sign it. The most advanced chips would need a tracker, so that they can't be secretly moved to China.",
+     "why": "A new US law decides where AI chips can go, and Trump says he will sign it. The most advanced chips would need a tracker, so that they can't be secretly moved to China.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6158,7 +6299,7 @@
      "place": "World",
      "short": "El Niño at its peak",
      "line": "El Niño reaches its peak and brings more extreme weather",
-     "why": "The UN expects it to get weaker after January, but floods, droughts and heat may go on through the year.",
+     "why": "This warming of the Pacific Ocean is strongest now. The UN expects it to get weaker after January, but floods, droughts and heat may go on through the year.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6177,7 +6318,7 @@
      "place": "World",
      "short": "A woman leads the UN",
      "line": "January 1: Catherine Pollard takes over the United Nations",
-     "why": "She leads it for two months, because the big powers can't agree on a permanent leader.",
+     "why": "Catherine Pollard takes over the United Nations on January 1. She leads it for two months, because the big powers can't agree on a permanent leader.",
      "links": [
       {
        "name": "UN News",
@@ -6196,7 +6337,7 @@
      "place": "Europe",
      "short": "Lithuania leads the EU",
      "line": "January 1: Lithuania leads the EU's meetings for half a year",
-     "why": "EU countries take turns. The country in this role leads the talks on new laws until June 30.",
+     "why": "From January 1 to June 30 Lithuania leads the EU's meetings and the talks on new laws. EU countries take turns in this role.",
      "links": [
       {
        "name": "The Boston Report",
@@ -6211,7 +6352,7 @@
      "place": "Europe",
      "short": "No more Russian LNG",
      "line": "The EU stops buying liquid gas from Russia",
-     "why": "The ban starts with the new year. Gas that comes by pipe must stop by November 2027.",
+     "why": "The EU stops buying liquid gas from Russia with the new year. Gas that comes by pipe must stop by November 2027.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6230,7 +6371,7 @@
      "place": "United States",
      "short": "The tech show CES",
      "line": "January 6 to 9: the tech show CES in Las Vegas",
-     "why": "Companies show new gadgets, robots and AI. Waymo, Qualcomm and Lenovo give the main talks.",
+     "why": "From January 6 to 9 companies show new gadgets, robots and AI in Las Vegas. Waymo, Qualcomm and Lenovo give the main talks.",
      "links": [
       {
        "name": "FourWeekMBA",
@@ -6245,7 +6386,7 @@
      "place": "Germany",
      "short": "Handball World Cup",
      "line": "January 13 to 31: the men's handball World Cup in Germany",
-     "why": "The best national teams play for the title.",
+     "why": "The best men's national teams play for the title in Germany from January 13 to 31.",
      "links": [
       {
        "name": "Wikipedia",
@@ -6260,7 +6401,7 @@
      "place": "Nigeria",
      "short": "Nigeria votes",
      "line": "January 16: Nigeria votes for a president and parliament",
-     "why": "President Bola Tinubu wants a second term. Nigeria has more people than any other country in Africa.",
+     "why": "Nigeria chooses a president and a parliament on January 16. President Bola Tinubu wants a second term. No country in Africa has more people.",
      "links": [
       {
        "name": "Al Jazeera",
@@ -6275,7 +6416,7 @@
      "place": "Switzerland",
      "short": "Leaders meet in Davos",
      "line": "January 18 to 22: leaders and companies meet in Davos",
-     "why": "The World Economic Forum will talk about jobs, AI, energy and climate.",
+     "why": "Leaders and heads of companies meet in the Swiss mountains from January 18 to 22. The World Economic Forum will talk about jobs, AI, energy and climate.",
      "links": [
       {
        "name": "World Economic Forum",
@@ -6290,7 +6431,7 @@
      "place": "Kyrgyzstan",
      "short": "Kyrgyzstan votes",
      "line": "January 27: Kyrgyzstan votes for a president",
-     "why": "The date was set by a change in the law in 2026.",
+     "why": "The country in Central Asia chooses a president on January 27. The date was set by a change in the law in 2026.",
      "links": [
       {
        "name": "The Boston Report",
@@ -6305,7 +6446,7 @@
      "place": "Germany",
      "short": "Germany's new president",
      "line": "January 30: Germany chooses a new president",
-     "why": "A special assembly votes, not the people. The job is mostly symbolic, because the chancellor leads the government.",
+     "why": "A special assembly votes on January 30, not the people. The job is mostly symbolic, because the chancellor leads the government.",
      "links": [
       {
        "name": "Wikipedia",
@@ -6349,177 +6490,142 @@
  "questions": {
   "2026-12-26": {
    "short": "Will the truce be longer?",
-   "q": "Will the Christmas truce in Ukraine be made longer?",
    "a": "Nobody knows yet. The 48-hour pause runs out late on December 25. Zelenskyy wants a longer one, while Russia says this was never discussed. The next pause is planned for December 31. Talks about swapping 700 prisoners on each side also go on, but no date is set."
   },
   "2026-12-25": {
    "short": "Did the Ukraine truce hold?",
-   "q": "Did the Christmas truce in Ukraine hold?",
    "a": "Only partly. The 48-hour pause ends tonight, and both sides have blamed each other for breaking it. On Christmas Day Russian drones hurt three people near Kherson, Ukrainian officials say. Ukraine wants to make the truce longer, but Russia says this was never discussed. Two more short pauses are planned, for New Year and Orthodox Christmas."
   },
   "2026-12-24": {
    "short": "Who is Catherine Pollard?",
-   "q": "Who is Catherine Pollard, the first woman to lead the United Nations?",
    "a": "She is a diplomat from Guyana. From January 1 she leads the United Nations for two months, because countries voted 11 times and could not agree on a new permanent leader. No woman has led the UN before. The search for a permanent leader goes on while she is in the job."
   },
   "2026-12-23": {
    "short": "Why attack just before a truce?",
-   "q": "What happened in Ukraine the day before the Christmas truce?",
    "a": "Russia fired 76 missiles and more than 240 drones and killed 17 people, one day before a 48-hour pause was due to begin. Kyiv and Zaporizhzhia were hit. The two sides had agreed on the pause a week earlier, and it covers only Christmas. Nobody could say on this day if both sides would keep to it."
   },
   "2026-12-22": {
    "short": "Why no new UN leader yet?",
-   "q": "Why can't countries agree on a new UN leader?",
    "a": "They have voted 11 times since July, and every vote has failed. So they picked a stand-in: Catherine Pollard, a diplomat from Guyana, who leads the UN for two months from January 1. That gives countries more time, but nobody knows yet who the permanent leader will be."
   },
   "2026-12-21": {
    "short": "How many warheads?",
-   "q": "How many nuclear weapons does North Korea have?",
-   "a": "It may have about 100 warheads. The exact number is not known. Kim Jong Un says North Korea will never give them up and plans to make its nuclear forces stronger. Only a few countries in the world have such weapons."
+   "a": "North Korea may have about 100 warheads. The exact number is not known. Kim Jong Un says North Korea will never give them up and plans to make its nuclear forces stronger. Only a few countries in the world have such weapons."
   },
   "2026-12-20": {
    "short": "What happened in Darfur?",
-   "q": "Who attacked the camp and market in Darfur?",
    "a": "Local authorities blame Sudan's army and count at least 120 dead. The United Nations confirms dozens of deaths, so the full number is not certain. The drones hit a camp and a market. Sudan's army has been at war since 2023 with a group called the RSF, and Darfur is one of the places where people suffer most."
   },
   "2026-12-19": {
    "short": "Why are people protesting?",
-   "q": "Why are people protesting in Bangladesh?",
-   "a": "They support Sheikh Hasina, the country's former leader, and want her back from India. She fled there in 2024 after big protests against her. On this day security forces shot dead seven of her supporters, and more than 60 people were hurt."
+   "a": "They support Sheikh Hasina, the former leader of Bangladesh, and want her back from India. She fled there in 2024 after big protests against her. On this day security forces shot dead seven of her supporters, and more than 60 people were hurt."
   },
   "2026-12-18": {
    "short": "What happened to the boat?",
-   "q": "What happened to the migrant boat near Lampedusa?",
-   "a": "It hit rocks near the Italian island, and 15 people died. Seven of them were children. The coastguard saved 32 people. Lampedusa lies between Africa and the rest of Italy, so many boats with migrants try to reach it, often in bad weather and with too many people on board."
+   "a": "The migrant boat hit rocks near the Italian island of Lampedusa, and 15 people died. Seven of them were children. The coastguard saved 32 people. The island lies between Africa and the rest of Italy, so many boats with migrants try to reach it, often in bad weather and with too many people on board."
   },
   "2026-12-17": {
    "short": "Why must Duterte go?",
-   "q": "Why did the Philippines remove Vice-President Sara Duterte?",
-   "a": "Senators found her guilty of hiding almost $20 million. She loses her post and can't run for president in 2028. She is the daughter of former president Rodrigo Duterte, who is on trial in The Hague over killings in his war on drugs. He denies the charges."
+   "a": "Senators in the Philippines found Vice-President Sara Duterte guilty of hiding almost $20 million. She loses her post and can't run for president in 2028. She is the daughter of former president Rodrigo Duterte, who is on trial in The Hague over killings in his war on drugs. He denies the charges."
   },
   "2026-12-16": {
    "short": "How big is the prisoner swap?",
-   "q": "How many prisoners do Russia and Ukraine swap?",
    "a": "About 3,400 people will go home, in stages. It is the biggest swap of the war so far. It comes together with a plan for short truces over the holidays. The fighting has not stopped, though: Russian strikes killed at least 11 people in Ukraine overnight, seven of them in Kyiv."
   },
   "2026-12-15": {
    "short": "When does the truce start?",
-   "q": "When does the Christmas truce in Ukraine start and end?",
    "a": "It runs from December 24 to 26. Both Russia and Ukraine have confirmed it. Two more truces should follow in the new year holidays. A truce only stops the fighting for a while: it is not a peace deal, and it does not say who controls which land."
   },
   "2026-12-14": {
    "short": "Can the miners be saved?",
-   "q": "Can the trapped miners in India be saved?",
    "a": "Nobody knows yet. 48 workers are trapped after a blast in a coal mine near Asansol. Rescuers have brought five people out, and two are dead. Methane gas may have caused the blast. It burns easily, and it can make rescue work dangerous too."
   },
   "2026-12-13": {
    "short": "Why is Kyiv not at the G20?",
-   "q": "Why was Zelenskyy not invited to the G20 summit?",
    "a": "Donald Trump hosts the summit in Miami and decides who comes. He did not invite Zelenskyy, although the leaders will talk about the war in Ukraine. Putin joins by video. Zelenskyy has asked Trump to visit Ukraine instead. South Africa and the UN were not invited either."
   },
   "2026-12-12": {
    "short": "What exploded near Belgrade?",
-   "q": "What caused the factory blast near Belgrade?",
    "a": "The cause is not known yet. The blast was in an explosives factory near the capital of Serbia. It killed 11 people and hurt more than 1,600. A factory of this kind stores material that can blow up, so one accident can do a lot of damage around it."
   },
   "2026-12-11": {
    "short": "Who is Gadi Eisenkot?",
-   "q": "Who is Gadi Eisenkot, the new leader of Israel?",
    "a": "He is a former head of Israel's army. Parliament chose him by 58 votes to 50, and he replaces Benjamin Netanyahu. He leads a minority government, which means that his side has fewer than half of the seats. So he needs help from other parties for every law."
   },
   "2026-12-10": {
    "short": "Why ask for an Ebola truce?",
-   "q": "Why does the WHO want a truce in DR Congo?",
    "a": "Because fighting stops health workers from reaching sick people. Ebola has killed more than 6,300 people in DR Congo, and the outbreak is in the east, where armed groups fight. The World Health Organization asks for six months without fighting, so that its teams can find and treat people."
   },
   "2026-12-09": {
    "short": "What does 2°C warmer mean?",
-   "q": "What does it mean that November was 2°C warmer?",
    "a": "November was 2.05°C warmer than the same month before industry began. It is the first month above 2 degrees. In 2015 countries promised to try to stop at 1.5 degrees. One month does not break that promise, because it is about many years, but it shows how fast the world is warming. A strong El Niño adds heat too."
   },
   "2026-12-08": {
    "short": "How will the teen ban work?",
-   "q": "How will Britain's social media ban for under-16s work?",
-   "a": "Apps must check how old their users are from 26 May 2027. Children under 16 may then no longer use social media. A company that breaks the rule can be fined up to 10% of its sales. The law puts the duty on the companies."
+   "a": "In Britain, apps must check how old their users are from 26 May 2027. Children under 16 may then no longer use social media. A company that breaks the rule can be fined up to 10% of its sales. The law puts the duty on the companies."
   },
   "2026-12-07": {
    "short": "Why is there violence there?",
-   "q": "Why were villages attacked in central Nigeria?",
-   "a": "Farmers and herders often clash in Plateau State, where the attacks happened. A local group says 98 people were killed and more than 2,000 homes destroyed. Many people now have no home to go back to. The numbers come from this group."
+   "a": "Farmers and herders often clash in Plateau State, in central Nigeria, where the attacks happened. A local group says 98 people were killed and more than 2,000 homes destroyed. Many people now have no home to go back to. The numbers come from this group."
   },
   "2026-12-06": {
    "short": "Who attacked the mine?",
-   "q": "Who killed the hostages at the mine in Pakistan?",
    "a": "Separatists say they did it. They attacked the camp of the Reko Diq copper and gold mine and killed eight hostages. The mine is in Balochistan, a region in the southwest where armed groups want to break away from Pakistan and often attack roads, miners and big projects."
   },
   "2026-12-05": {
    "short": "Why did so many die?",
-   "q": "Why did so many people die in the tunnel fire in China?",
-   "a": "Most of the 26 victims were on a bus that could not get out. The fire began when a truck's tyre caught fire in a road tunnel in Fujian. In a tunnel, smoke and heat have nowhere to go, so a small fire quickly becomes deadly."
+   "a": "Most of the 26 victims were on a bus that could not get out. The fire began when a truck's tyre caught fire in a road tunnel in Fujian, in China. In a tunnel, smoke and heat have nowhere to go, so a small fire quickly becomes deadly."
   },
   "2026-12-04": {
    "short": "Why are there riots in Papua?",
-   "q": "Why are there riots in Indonesia's Papua region?",
-   "a": "The unrest began around the day that people in Papua mark as their independence day. Part of the population wants its own country. At least 62 people have been killed, and more than 11,000 had to leave their homes."
+   "a": "The unrest began around the day that people in Papua, a region of Indonesia, mark as their independence day. Part of the population wants its own country. At least 62 people have been killed, and more than 11,000 had to leave their homes."
   },
   "2026-12-03": {
    "short": "Why is famine so close?",
-   "q": "Why is famine close in Somalia, Sudan and South Sudan?",
-   "a": "The UN names three reasons: war, El Niño and high fuel prices. In Sudan alone, more than 19 million people don't have enough food. El Niño, which changes the weather in many countries, should peak in December or January. The UN says it could leave 49 million more people short of food around the world."
+   "a": "The UN warns of famine in Somalia, Sudan and South Sudan and names three reasons: war, El Niño and high fuel prices. In Sudan alone, more than 19 million people don't have enough food. El Niño, which changes the weather in many countries, should peak in December or January. The UN says it could leave 49 million more people short of food around the world."
   },
   "2026-12-02": {
    "short": "Why do people take this route?",
-   "q": "Why do so many migrants die on the way to the Canary Islands?",
-   "a": "The way is long and the boats are weak. This one was going from Senegal to Europe and sank off Mauritania, and at least 100 people died. Many people still try: more than 8,200 reached the Canary Islands, which belong to Spain, this way in early November."
+   "a": "The way to the Canary Islands is long and the boats are weak. This boat was going from Senegal to Europe and sank off Mauritania, and at least 100 people died. Many people still try: more than 8,200 reached the Canary Islands, which belong to Spain, this way in early November."
   },
   "2026-12-01": {
    "short": "Did warming cause El Niño?",
-   "q": "Did climate change cause this El Niño?",
    "a": "It made it more likely, a new study says, but El Niño is also natural. The study finds that warming made this one 6.5 times more likely and 0.61°C stronger. Other experts ask for caution, because it is one study. El Niño is a warming of the Pacific Ocean that changes the weather in many countries."
   },
   "2026-11-30": {
    "short": "Why is Duterte on trial?",
-   "q": "Why is Rodrigo Duterte on trial in The Hague?",
    "a": "He is the former president of the Philippines, and the court looks at killings in his war on drugs. He denies the charges. The trial has only just begun, so there is no verdict yet. The International Criminal Court can judge leaders when their own country does not."
   },
   "2026-11-29": {
    "short": "Why is Ebola so hard to stop?",
-   "q": "Why is Ebola so hard to stop in DR Congo?",
    "a": "Fighting keeps health workers away from sick people. More than 6,000 people have died and 12,254 have been infected, the most in any outbreak in the country. There is no approved vaccine or medicine for this type of the virus yet, although a vaccine is about to be tested."
   },
   "2026-11-28": {
    "short": "Why is Ecuador flooded?",
-   "q": "Why are there such heavy floods in Ecuador?",
    "a": "El Niño brings the rain. It is a warming of the Pacific Ocean that changes the weather in many countries, and Ecuador lies right on that ocean. The floods have killed 34 people and affected 47,000. In Peru, just to the south, about 2,000 families were hit in the region of Piura."
   },
   "2026-11-27": {
    "short": "What happened to the boat?",
-   "q": "What happened to the migrant boat off the Canary Islands?",
-   "a": "Rescuers found it south of the island of El Hierro with more than 100 people on board. At least 14 of them were dead, and 84 were saved. Boats like this try to reach the Canary Islands, a part of Spain, from the coast of West Africa. The way over the open ocean is one of the most dangerous to Europe."
+   "a": "Rescuers found the migrant boat south of the island of El Hierro with more than 100 people on board. At least 14 of them were dead, and 84 were saved. Boats like this try to reach the Canary Islands, a part of Spain, from the coast of West Africa. The way over the open ocean is one of the most dangerous to Europe."
   },
   "2026-11-26": {
    "short": "How did the Cairo fire start?",
-   "q": "How did the tanker fire in Cairo start?",
    "a": "A fuel tanker overturned on the ring road, a big road around the city, and caught fire. The fire killed 31 people and destroyed 27 vehicles. Prosecutors are holding the driver, who is 21 years old. It is not known yet why the tanker overturned."
   },
   "2027-01": {
    "short": "Will there be peace in Ukraine?",
-   "q": "Will there be peace in Ukraine in January 2027?",
    "a": "A lasting peace is not planned, only two short pauses: from December 31 to January 2, and from January 6 to 8. Ukraine wants one long pause for the whole time. In December the first Christmas truce mostly held, but both sides reported attacks. So January can bring quieter days, but not the end of the war."
   },
   "2026-12": {
    "short": "What is El Niño?",
-   "q": "What is El Niño, and why is it so strong this year?",
    "a": "It is a warming of the Pacific Ocean that comes every few years and changes the weather far away. The UN says this one is the strongest on record. It brought deadly floods to Ecuador, Peru, Bolivia and Paraguay and dry weather to other places. A study says climate change made it more likely. It should peak around January and then get weaker."
   },
   "2026-11": {
    "short": "What changes for Trump?",
-   "q": "What changes for Trump after the Democrats' win?",
-   "a": "He will find it harder to pass laws. The Democrats won both houses of Congress: at least 258 of 435 seats in the House and 56 of 100 in the Senate. They start work in January. Trump stays president and can still stop laws that he does not like, so both sides will need deals."
+   "a": "Trump will find it harder to pass laws. The Democrats won both houses of Congress: at least 258 of 435 seats in the House and 56 of 100 in the Senate. They start work in January. Trump stays president and can still stop laws that he does not like, so both sides will need deals."
   },
   "2026-10": {
    "short": "Who won Israel's election?",
-   "q": "Who won the election in Israel in October 2026?",
    "a": "Nobody won clearly. Netanyahu's group got 53 of 120 seats and the group of Gadi Eisenkot 48, but a government needs 61 to be safe. So long talks began. They ended only in December, when parliament voted for Eisenkot, a former army chief, as the new leader."
   }
  }
