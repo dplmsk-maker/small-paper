@@ -1,15 +1,15 @@
 # Small Paper
 
-The main world news, one short and simple line each. The page shows one day at a time, and arrows, swiping and a calendar (click the date) move between days. After today there is a page with what is expected tomorrow. Every day has its own address, such as `/2026-12-25/`. Tap a line for an explanation and its sources.
+The main world news, one short and simple line each. The page shows one day at a time, and arrows, swiping and a calendar (click the date) move between days. After today there is a page with what is expected tomorrow. Every month has its own address, such as `/2026/12/`, and every day is inside its month: `/2026/12/25/`. The first addresses, such as `/2026-12-25/`, lead to the new ones. Tap a line for an explanation and its sources.
 
 Website: https://small-paper.com/
 
 - `template.html`: the design and the code of the page. Change this one.
 - `news.json`: the news, the video, music and release of each day, what is expected tomorrow, and the numbers in the running line.
-- `build.py`: makes the home page (`index.html`), one folder with a page for each day, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
+- `build.py`: makes the home page (`index.html`), a folder for each month with the pages of its days inside, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
 - `cards.py`: draws the preview image of each day (shown when a link is shared) and the icons, with the font in `fonts/`. Run it before `build.py`. It needs Pillow (`pip install pillow`).
 
-Don't edit `index.html` or the day folders by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.
+Don't edit `index.html` or the folders of days and months by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.
 
 ## Search engines
 

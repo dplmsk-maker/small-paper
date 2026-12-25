@@ -164,6 +164,7 @@ const {root:way,day:first="",home=document.title}=document.documentElement.datas
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
 const key=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
+const path=k=>k.replaceAll("-","/")+"/"; // the address of a day, 2026/12/25/, is inside its month, 2026/12/
 const kind=k=>k.length===7?"month":"day"; // "2026-12" is a month, "2026-12-25" is a day
 const dayName=k=>{if(kind(k)==="month")return date(k,{month:"long",year:"numeric"});const n=new Date(),near=i=>key(new Date(n.getFullYear(),n.getMonth(),n.getDate()+i)),[a,b,c]=k.split("-").map(Number),d=new Date(a,b-1,c);
   const name=k===key(n)?"Today":k===near(-1)?"Yesterday":k===near(1)?"Tomorrow":d.toLocaleDateString("en-GB",{weekday:"long"});
@@ -180,7 +181,7 @@ const story=(x,label)=>{
   const h=el(label?"h3":"h4");if(label){d.className="main";h.append(el("span",label)," ")}
   if(x.short){const p=el("p",x.line);p.className="line";m.append(p)}
   h.append(el("b",x.short||x.line));s.append(h);if(x.why)m.append(el("p",x.why));
-  if(root&&find(x.from)){const a=el("a",date(x.from,{day:"numeric",month:"long"}));a.href=root+x.from+"/";a.dataset.day=x.from;m.append(a)} // in a month: the day it comes from
+  if(root&&find(x.from)){const a=el("a",date(x.from,{day:"numeric",month:"long"}));a.href=root+path(x.from);a.dataset.day=x.from;m.append(a)} // in a month: the day it comes from
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
 // The video, the music or the release of a day. The link to it is inside the unfolded row.
@@ -226,7 +227,7 @@ const label=()=>{
   $("days").hidden=!list.length;if(!list.length)return;
   const k=list[at][0],month=kind(k)==="month",to=month?lists.day.slice(newest()).find(([d])=>d.startsWith(k))?.[0]||lists.day[newest()][0]:k.slice(0,7),a=$("swap");
   $("day").textContent=dayName(k);
-  a.hidden=!find(to);if(!a.hidden){a.textContent=month?"Day by day":review(to);a.href=root+to+"/";a.dataset.day=to}
+  a.hidden=!find(to);if(!a.hidden){a.textContent=month?"Day by day":review(to);a.href=root+path(to);a.dataset.day=to}
   $("back").setAttribute("aria-label",(month?"Month":"Day")+" before");$("next").setAttribute("aria-label",(month?"Month":"Day")+" after");
   $("back").setAttribute("aria-disabled",at>=list.length-1);$("next").setAttribute("aria-disabled",at<=0)};
 const show=raw=>{
@@ -251,12 +252,12 @@ const width=()=>$("view").clientWidth+GAP,current=()=>$("view").querySelector("s
 // The address and the title of the day on screen, so that it can be shared and the browser's back button works.
 // Short links such as "../" would point elsewhere when the address changes, so they are made full first.
 document.querySelectorAll("link[href^='.'],.logo a").forEach(e=>e.href=e.href);
-const canon=document.querySelector("link[rel=canonical]"),site=canon?.href.replace(/[\d-]+\/$/,"");
-const address=()=>{const k=list[at][0];history.pushState(null,"",root+k+"/");title(k)};
+const canon=document.querySelector("link[rel=canonical]"),site=canon?.href.replace(/\d{4}\/[\d\/]+$/,"");
+const address=()=>{const k=list[at][0];history.pushState(null,"",root+path(k));title(k)};
 // Without a day it is the home page. build.py writes the same titles into the pages.
 const title=k=>{
   const d=k&&(kind(k)==="month"?dayName(k):date(k,{day:"numeric",month:"long",year:"numeric"})),words=str(seo?.[k]?.topics);
-  document.title=k?(isSoon(k)?"What to expect "+(kind(k)==="month"?"in ":"on "):"World news ")+d+(words?": "+words:""):home;if(canon)canon.href=site+(k?k+"/":"")};
+  document.title=k?(isSoon(k)?"What to expect "+(kind(k)==="month"?"in ":"on "):"World news ")+d+(words?": "+words:""):home;if(canon)canon.href=site+(k?path(k):"")};
 // Slides to another day: the day before (1), the day after (-1) or any other, from dx pixels if a swipe already moved it.
 const go=(by,dx=0,push=true)=>{
   if(!by||!list[at+by])return;
@@ -308,7 +309,7 @@ for(const d of[$("board"),$("cal")])d.addEventListener("click",e=>{if(e.target==
 let scale="day",month=""; // month: the month on show, or the year ("2026") when scale is "month"
 const cell=(k,text,name)=>{
   if(!lists[k.length===7?"month":"day"].some(([x])=>x===k))return el("s",text);
-  const c=el("a",text);c.href=root+k+"/";c.dataset.day=k;c.setAttribute("aria-label",name);if(k===list[at][0])c.setAttribute("aria-current","date");return c};
+  const c=el("a",text);c.href=root+path(k);c.dataset.day=k;c.setAttribute("aria-label",name);if(k===list[at][0])c.setAttribute("aria-current","date");return c};
 const drawCalendar=()=>{
   const all=lists[scale].map(([k])=>k),size=scale==="day"?7:4,pad=n=>String(n).padStart(2,"0"),cells=[];
   const [y,m]=month.split("-").map(Number);
@@ -340,7 +341,7 @@ for(const place of["grid","view","days"])$(place).addEventListener("click",e=>{
   const c=e.target.closest("a[data-day]");if(!c||e.ctrlKey||e.metaKey||e.shiftKey||!find(c.dataset.day))return; // not loaded: the link opens the page itself
   e.preventDefault();$("cal").close();jump(c.dataset.day)});
 if(root)addEventListener("popstate",()=>{
-  const k=location.href.slice(root.length).match(/^\d{4}-\d\d(-\d\d)?/)?.[0]||"",to=k||lists.day[newest()]?.[0];
+  const k=location.href.slice(root.length).match(/^\d{4}\/\d\d(\/\d\d)?/)?.[0].replaceAll("/","-")||"",to=k||lists.day[newest()]?.[0];
   if(!to||!find(to))return location.reload();
   document.querySelectorAll("dialog[open]").forEach(d=>d.close());jump(to,false);
   title(k)});

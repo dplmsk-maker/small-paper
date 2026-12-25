@@ -1,4 +1,4 @@
-"""Draws the preview image of each day and month (<day>/card.png, shown when a link is shared), the one of the home page and the icons.
+"""Draws the preview image of each day and month (2026/12/25/card.png, shown when a link is shared), the one of the home page and the icons.
 
 Run it before build.py: python3 cards.py
 It needs Pillow (pip install pillow). It draws only what is new or has changed. The words come from `seo` in news.json.
@@ -67,7 +67,7 @@ def card(path, small, large):
         draw.text((EDGE - 4, top + 104 * n + 52), row, INK, face, anchor="lm")
     info = PngImagePlugin.PngInfo()
     info.add_itxt("words", words)
-    path.parent.mkdir(exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
     image.quantize(32).save(path, pnginfo=info)
     return 1
 
@@ -79,12 +79,12 @@ def main():
     for day, words in news["seo"].items():
         if len(day) == 7:  # a month
             soon = news["months"][day].get("ahead")
-            drawn += card(HERE / day / "card.png", ("What to expect in " if soon else "") + f"{date.fromisoformat(day + '-01'):%B %Y}", words["topics"])
+            drawn += card(HERE / day.replace("-", "/") / "card.png", ("What to expect in " if soon else "") + f"{date.fromisoformat(day + '-01'):%B %Y}", words["topics"])
             continue
         d = date.fromisoformat(day)
         # The day that is still expected gets its normal image when its own news arrives.
         expected = day == ahead and not any(x["day"] == day for x in news["stories"])
-        drawn += card(HERE / day / "card.png", ("What to expect on " if expected else "") + f"{d:%A}, {d.day} {d:%B %Y}", words["topics"])
+        drawn += card(HERE / day.replace("-", "/") / "card.png", ("What to expect on " if expected else "") + f"{d:%A}, {d.day} {d:%B %Y}", words["topics"])
     for name, size in ICONS.items():
         if not (HERE / name).exists():
             icon(size).convert("RGB").save(HERE / name)

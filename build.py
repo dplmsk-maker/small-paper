@@ -1,4 +1,4 @@
-"""Makes the pages of the site from template.html and news.json: the home page, one page per day, one per month and the sitemap.
+"""Makes the pages of the site from template.html and news.json: the home page, one page per month (2026/12/), one per day inside its month (2026/12/25/) and the sitemap.
 
 Run it after every change: python3 build.py (and cards.py before it, for the preview images)
 Every page has its news in the HTML, so search engines can read it without running the script.
@@ -21,6 +21,14 @@ HOME_TEXT = "The main world news today in one short paragraph: the world, Ukrain
 START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
 
 
+OLD = ("2026-11-26", "2026-12-26")  # days in this range had pages at /2026-12-25/, and December at /2026-12/: these addresses lead to the new ones
+
+
+def folder(day):
+    """2026/12/25 for a day, 2026/12 for a month: the folder of its page and its address."""
+    return day.replace("-", "/")
+
+
 def story(x, label="", way=""):
     """way: the way to the home page, only in a month, where a story links to the day it comes from."""
     tag = "h3" if label else "h4"
@@ -29,7 +37,7 @@ def story(x, label="", way=""):
     more += f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
     if way and x.get("from"):
         d = date.fromisoformat(x["from"])
-        more += f'<a href="{way}{x["from"]}/" data-day="{x["from"]}">{d.day} {d:%B}</a>'
+        more += f'<a href="{way}{folder(x["from"])}/" data-day="{x["from"]}">{d.day} {d:%B}</a>'
     more += "".join(f'<a href="{escape(l["url"])}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
                     for l in x["links"] if l["url"].startswith("https://"))
     return (f'<details{" class=" + chr(34) + "main" + chr(34) if label else ""} data-id="{escape(x["day"] + x["line"])}"'
@@ -94,7 +102,7 @@ def cut(text, size):
 
 def image(day=""):
     """The address of the preview image that cards.py drew. The number at the end changes with the image, so that no old copy is shown."""
-    path = f"{day}/card.png" if day and (HERE / day / "card.png").exists() else "card.png"
+    path = f"{folder(day)}/card.png" if day and (HERE / folder(day) / "card.png").exists() else "card.png"
     return f"{SITE}{path}?v={crc32((HERE / path).read_bytes()):08x}"
 
 
@@ -114,11 +122,22 @@ def schema(day, title, head, about, url, published, modified, soon, month):
              "author": {"@type": "Organization", "name": "Small Paper", "url": SITE}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Small Paper", "item": SITE},
-                *([] if is_month(day) or not month else [{"@type": "ListItem", "position": 2, "name": long_date(day[:7]), "item": f"{SITE}{day[:7]}/"}]),
+                *([] if is_month(day) or not month else [{"@type": "ListItem", "position": 2, "name": long_date(day[:7]), "item": f"{SITE}{folder(day[:7])}/"}]),
                 {"@type": "ListItem", "position": 2 if is_month(day) or not month else 3, "name": long_date(day), "item": url}]},
             website, maker]
     text = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{text}</script>\n'
+
+
+def moved(old, url):
+    """A page that only leads to another address. GitHub Pages has no other way, and search engines read it as a permanent move."""
+    (HERE / old).mkdir(exist_ok=True)
+    (HERE / old / "index.html").write_text(f'''<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><title>Small Paper</title>
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={url}">
+<p><a href="{url}">This page is now at {url}</a></p></html>
+''')
 
 
 def main():
@@ -151,11 +170,11 @@ def main():
         return (k, f"{date.fromisoformat(k + '-01'):%B} " + ("ahead" if k in soon else "so far" if k == now else "in review")) if k in months else None
 
     def page(day, home):
-        way = "./" if home else "../"
+        way = "./" if home else "../../" if is_month(day) else "../../../"
         words = news.get("seo", {}).get(day, {})
         title = (f"What to expect {'in' if is_month(day) else 'on'} " if day in soon else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
         about = words.get("text") or cut(texts.get(day) or days[day][0]["line"], 155)
-        url = f"{SITE}{day}/"
+        url = f"{SITE}{folder(day)}/"
         if home:
             title, about, url = HOME_TITLE, HOME_TEXT, SITE
         published = min(changed[day], news["stats"]["at"]) if day == ahead or is_month(day) else max(START, min(x["at"] for x in days[day]))
@@ -176,10 +195,10 @@ def main():
         meta += '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">\n<meta name="theme-color" content="#121212" media="(prefers-color-scheme:dark)">\n'
         meta += (f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="icon" type="image/png" href="{way}favicon-96.png" sizes="96x96">\n'
                  f'<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n<link rel="manifest" href="{way}site.webmanifest">\n')
-        meta += "".join(f'<link rel="{rel}" href="{way}{d}/">\n' for rel, d in links)
+        meta += "".join(f'<link rel="{rel}" href="{way}{folder(d)}/">\n' for rel, d in links)
         meta += schema("" if home else day, title, heads.get(day), about, url, published, modified, day in soon, day[:7] in months)
         # All days and months as links, for search engines and in case news.json can't be loaded. The script draws the calendar here.
-        every = "".join(f'<a href="{way}{d}/" aria-label="{long_date(d)}">{int(d[8:]) if d[8:] else long_date(d)}</a>' for d in [*order, *months])
+        every = "".join(f'<a href="{way}{folder(d)}/" aria-label="{long_date(d)}">{int(d[8:]) if d[8:] else long_date(d)}</a>' for d in [*order, *months])
         html = template
         for old, new in [
             ('<html lang="en">', f'<html lang="en" data-root="{way}"' + ("" if home else f' data-day="{day}" data-home="{escape(HOME_TITLE)}"') + ">"),
@@ -187,7 +206,7 @@ def main():
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
-            ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, link[0], link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),
+            ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, folder(link[0]), link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
             ('<div id="grid" class="day"></div>', f'<div id="grid" class="day">{every}</div>'),
             ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], heads.get(day, ""), texts.get(day, ""), picks.get(day, {}), day in soon, changed[day], way)}</div>'),
@@ -199,9 +218,14 @@ def main():
 
     (HERE / "index.html").write_text(page(newest, True))
     for day in [*order, *months]:
-        (HERE / day).mkdir(exist_ok=True)
-        (HERE / day / "index.html").write_text(page(day, False))
-    urls = [(SITE, changed[newest])] + [(f"{SITE}{d}/", changed[d]) for d in [*order, *months]]
+        (HERE / folder(day)).mkdir(parents=True, exist_ok=True)
+        (HERE / folder(day) / "index.html").write_text(page(day, False))
+        if OLD[0] <= day <= OLD[1] or day == OLD[1][:7]:
+            moved(day, f"{SITE}{folder(day)}/")
+    for year in {d[:4] for d in order}:  # /2026/ opens the newest month of that year
+        k = next((k for k in months if k <= now and k.startswith(year)), next(d for d in order if d.startswith(year)))
+        moved(year, f"{SITE}{folder(k)}/")
+    urls = [(SITE, changed[newest])] + [(f"{SITE}{folder(d)}/", changed[d]) for d in [*order, *months]]
     (HERE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{at}</lastmod></url>\n" for u, at in urls) + "</urlset>\n")
