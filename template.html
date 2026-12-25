@@ -111,7 +111,7 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .all{border:0;border-top:1px solid var(--line);width:100%;min-height:44px;padding:0;background:none;color:var(--dim);font:500 16px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
 .all:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .more{padding:0 0 8px 120px;color:var(--dim)}
-.more p{margin:0}
+.more p,.more h4{margin:0;font:inherit}
 .more .line{color:var(--ink)}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;text-underline-offset:3px}
 .plain>p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
@@ -186,7 +186,8 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
 // Updated: {"2026-12-25":"<ISO time>"}, when the page of that day last changed. It stands above the paragraph.
-// Picks: {"2026-12-25":{video:{short,title,by,url}, music:{short,title,url}, release:{short,title,by,url}}}, the first three lines.
+// Questions: {"2026-12-25":{short:"<a few words>", q:"<the whole question>", a:"<the answer>"}}, the first line of a day, of tomorrow or of a month ("2026-12").
+// Picks: {"2026-12-25":{video:{short,title,about,by,url}, music:{short,title,about,url}, release:{short,title,about,by,url}}}, the next three lines. about: two or three sentences.
 // Seo: {"2026-12-25":{topics:"<a few words>", text:"<one or two sentences>"}}, the title and the description for search engines. Only in news.json.
 // Months: {"2026-12":{head,text,ahead:true|false,items:[stories with "from", the day they come from, or none],picks:{video,music,release}}}. ahead: the month has not begun.
 // Looks: {"2026-12-25":"snow"}, the background of a day or a month, by its id in looks.js. Without one, looks.js picks a neutral one.
@@ -194,7 +195,7 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 // short: the story in a few words. The page shows it until the reader opens the story.
 // Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url, move:"up"|"down", was}]}. move: compared with the previous value, was; left out when there is none or it is the same. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","World"],["ukraine","Ukraine"],["ai","AI"],["climate","Climate"]]; // the main lines of each day, then all other news
-const LIMIT=400; // the longest paragraph of a day, in characters: about 9 lines on a phone. The rest is cut after a whole sentence. The same number is in build.py.
+const LIMIT=355; // the longest paragraph of a day, in characters: about 8 lines on a phone. The rest is cut after a whole sentence. The same number is in build.py.
 // On the public site build.py makes one page per day from this file. It sets data-root (the way to the home page) and data-day.
 // Without data-root (this file opened directly) the days have no addresses of their own.
 const {root:way,day:first="",home=document.title}=document.documentElement.dataset,root=way?new URL(way,location.href).href:"";
@@ -227,15 +228,22 @@ const pick=(k,kind,name,x)=>{
   d.className="main pick";d.dataset.id=k+kind;d.setAttribute("name",k);m.className="more";
   h.append(el("span",name)," ",el("b",str(x.short)||str(x.title)));s.append(h);
   if(str(x.short)&&x.short!==x.title){const full=el("p",str(x.title));full.className="line";m.append(full)}
+  if(str(x.about))m.append(el("p",str(x.about)));
   if(str(x.by))m.append(el("p","From "+str(x.by)));
   const a=el("a",host==="youtube.com"?(kind==="music"?"Listen":"Watch")+" on YouTube":"Open "+host);a.href=x.url;a.target="_blank";a.rel="noopener";m.append(a);
   d.append(s,m);return d};
+// The most important question of the day. The answer is inside the unfolded row.
+const ask=(k,x)=>{
+  const d=el("details"),s=el("summary"),h=el("h3"),m=el("div"),full=el("h4",str(x.q));
+  d.className="main ask";d.dataset.id=k+"question";d.setAttribute("name",k);m.className="more";full.className="line";
+  h.append(el("span","Question")," ",el("b",str(x.short)||str(x.q)));s.append(h);m.append(full,el("p",str(x.a)));d.append(s,m);return d};
 const cut=t=>{let out="";for(const s of t.match(/.+?[.!?](?= |$)/g)||[t]){if(out&&out.length+1+s.trim().length>LIMIT)break;out+=(out?" ":"")+s.trim()}return out};
 const section=([k,list])=>{const s=el("section"),used=new Set;
   const t=str(updated?.[k])||list.reduce((a,x)=>x.at>a?x.at:a,"");if(t){const p=el("p",ago(t));p.className="when";p.dataset.at=t;s.append(p)}
   const own=months[k]||(k===ahead?tomorrow:null),soon=isSoon(k),top=soon?expect(k):str(own?own.head:heads?.[k]);if(top)s.append(el("h1",top)); // the only h1 of the page
   const text=str(own?own.text:days?.[k]);if(text){const p=el("p",cut(text));p.className="sum";s.append(p)}
   const part=el("h2","Main of the "+kind(k));part.className="sr";const block=el("div");block.className="block";block.append(part);s.append(block);
+  const q=questions?.[k];if(str(q?.q)&&str(q.a))block.append(ask(k,q));
   for(const[type,name]of[["video","Video"],["music","Music"],["release","Release"]]){
     const x=(own?own.picks:picks?.[k])?.[type];if(str(x?.title)&&/^https:\/\//.test(x.url))block.append(pick(k,type,name,x))}
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);block.append(story(x,name))}}
@@ -247,7 +255,7 @@ const section=([k,list])=>{const s=el("section"),used=new Set;
 const page=document.querySelector("main");
 let want=first; // the day or month to stay on; empty: always the newest day with news
 let months={},lists={day:[],month:[]};
-let stories=[],days={},heads={},updated={},seo={},picks={},looks={},tomorrow=null,ahead="",list=[],at=0; // list: [day, its stories], newest first; at: the day on screen; ahead: the day that is only expected, always first in the list
+let stories=[],days={},heads={},updated={},seo={},picks={},questions={},looks={},tomorrow=null,ahead="",list=[],at=0; // list: [day, its stories], newest first; at: the day on screen; ahead: the day that is only expected, always first in the list
 const newest=()=>ahead?1:0; // the place of the newest day with news in lists.day
 const find=k=>!!k&&lists[kind(k)].some(([x])=>x===k);
 const isSoon=k=>k===ahead||months[k]?.ahead===true; // only expected, not happened yet
@@ -272,7 +280,7 @@ const hold=()=>{
 const fit=()=>{
   const v=$("view"),now=v.querySelector("section:not(.out)");if(!now?.querySelector(".sum"))return;
   const test=now.cloneNode(true),block=test.querySelector(".block"),rows=[...block.children].filter(d=>d.localName==="details"),style=document.documentElement.style;
-  rows.forEach(d=>{d.open=false;d.removeAttribute("name")});for(let n=rows.length;n&&n<8;n++)block.append(rows[0].cloneNode(true));
+  rows.forEach(d=>{d.open=false;d.removeAttribute("name")});for(let n=rows.length;n&&n<9;n++)block.append(rows[0].cloneNode(true));
   test.querySelector(".sum").textContent="The news of this day in simple words, with facts, names and places. ".repeat(9).slice(0,LIMIT+30);
   test.className="out";test.inert=true;test.style.cssText="visibility:hidden;bottom:auto";v.append(test);
   const foot=parseFloat(getComputedStyle(page).paddingBottom);
@@ -438,7 +446,7 @@ head();if($("view").dataset.day)$("day").textContent=dayName($("view").dataset.d
 setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;showStats();if(stories.length)show(stories)}},6e4);
 (async()=>{
   const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();
-  days=j.days;heads=j.heads;updated=j.updated;seo=j.seo;picks=j.picks||{};looks=j.looks||{};tomorrow=j.tomorrow;months=j.months||{};show(j.stories);showStats(j.stats);
+  days=j.days;heads=j.heads;updated=j.updated;seo=j.seo;picks=j.picks||{};questions=j.questions||{};looks=j.looks||{};tomorrow=j.tomorrow;months=j.months||{};show(j.stories);showStats(j.stats);
 })().catch(fail);
 }
 </script></body></html>
