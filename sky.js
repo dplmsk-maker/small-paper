@@ -41,7 +41,7 @@ globalThis.wearLook=(day,looks)=>{
 const tuck=()=>{
   lid.style.height=Math.max(0,top.getBoundingClientRect().bottom+14)+"px";lid.className=scrollY>3?"on":"";
   for(const s of view.querySelectorAll(".sum")){
-    const block=s.parentNode.querySelector(".block"),box=s.getBoundingClientRect(),cut=block?block.getBoundingClientRect().top-box.top:1e4;
+    const block=s.parentNode.querySelector(".block"),box=s.getBoundingClientRect(),slide=new DOMMatrix(getComputedStyle(s).transform).m42,cut=block?block.getBoundingClientRect().top-box.top+slide:1e4; // slide: the paragraph may still be on its way up or down
     s.style.webkitMaskImage=s.style.maskImage=cut<box.height-1?`linear-gradient(#000 ${cut-24}px,#0000 ${cut}px)`:""}};
 const loop=ms=>{if(still.matches)return;if(ms-last>31){last=ms;paint()}requestAnimationFrame(loop)}; // about 30 pictures a second; it rests while the page is hidden
 addEventListener("scroll",tuck,{passive:true});addEventListener("resize",()=>{size();tuck()});view.addEventListener("toggle",tuck,true);

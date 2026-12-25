@@ -38,7 +38,7 @@ html,dialog,dialog *{touch-action:pan-x pan-y} /* no zoom from taps or pinching 
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
 main{max-width:960px;margin:auto;padding:0 clamp(20px,4vw,32px) 24px;overflow-x:clip;touch-action:pan-y}
 /* The logo and the running line stay at the top (on a computer also the day), and the page passes under them. */
-html{scroll-padding-top:235px}
+html{scroll-padding-top:235px;overflow-anchor:none}
 /* With all rows folded the page stands still. It scrolls only while a row is unfolded. */
 [data-static],[data-static] body{height:100%;overflow:hidden;overscroll-behavior:none}[data-static] main{touch-action:none}
 #top{position:sticky;top:0;z-index:2;padding-top:calc(var(--edge)*(.4 + .6*var(--g)));background:var(--bg)}
@@ -120,7 +120,7 @@ summary h3,summary h4{display:contents;font:inherit}
 summary span{color:var(--dim);white-space:nowrap}
 summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .block{font-size:calc(var(--rows)*var(--f))}
-.block>details{border-top:1px solid var(--line)}
+.block>details>summary{border-top:1px solid var(--line)}
 .pick>summary b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .block>details>summary::after{content:"+";color:var(--dim);line-height:1}
 .block>details[open]>summary::after{content:"\2013"}
@@ -129,7 +129,7 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .rest div summary{grid-template-columns:minmax(0,1fr) auto}
 .rest div summary::after{content:"+";color:var(--dim);line-height:1}
 .rest div [open]>summary::after{content:"\2013"}
-.rest div details{border-top:1px solid var(--line)}
+.rest div summary{border-top:1px solid var(--line)}
 .rest .more{padding-left:0}
 .more{padding-left:0}
 .all{border:0;border-top:1px solid var(--line);width:100%;min-height:44px;padding:0;background:none;color:var(--dim);font:500 16px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
@@ -175,8 +175,8 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 #art{position:absolute;inset:0;width:100%;height:100%;transition:opacity .22s}
 [data-light] #art{filter:invert(1) hue-rotate(180deg)}
 /* Behind the logo and the running line once the page is scrolled: the same sky, so that the text passes under it. */
-[data-look] #lid{display:block;position:fixed;inset:0 0 auto;z-index:1;opacity:0;pointer-events:none;background:linear-gradient(var(--a),var(--b) 50%,var(--c)) 0 0/100% 100vh no-repeat;-webkit-mask-image:linear-gradient(#000 calc(100% - 14px),#0000);mask-image:linear-gradient(#000 calc(100% - 14px),#0000);transition:opacity .15s}
-[data-look] #lid.on{opacity:1}
+[data-look] #lid{display:block;position:fixed;inset:0 0 auto;z-index:1;opacity:0;pointer-events:none;background:linear-gradient(var(--a),var(--b) 50%,var(--c)) 0 0/100% 100vh no-repeat;-webkit-mask-image:linear-gradient(#000 calc(100% - 14px),#0000);mask-image:linear-gradient(#000 calc(100% - 14px),#0000);transition:opacity .1s .2s}
+[data-look] #lid.on{opacity:1;transition:none}
 @media(prefers-reduced-motion:reduce){#air::before,#air::after{animation:none}:root[data-look],#art{transition:none}}
 @media(max-width:600px){[data-look] #days{background:var(--c)}}
 @media(max-height:480px){[data-look] #lid{display:none}}
@@ -204,7 +204,7 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 <button id="newer" type="button" aria-label="Month after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
 </header><div id="grid" class="day"><a href="../../2026/12/26/" aria-label="26 December 2026">26</a><a href="../../2026/12/25/" aria-label="25 December 2026">25</a><a href="../../2026/12/24/" aria-label="24 December 2026">24</a><a href="../../2026/12/23/" aria-label="23 December 2026">23</a><a href="../../2026/12/22/" aria-label="22 December 2026">22</a><a href="../../2026/12/21/" aria-label="21 December 2026">21</a><a href="../../2026/12/20/" aria-label="20 December 2026">20</a><a href="../../2026/12/19/" aria-label="19 December 2026">19</a><a href="../../2026/12/18/" aria-label="18 December 2026">18</a><a href="../../2026/12/17/" aria-label="17 December 2026">17</a><a href="../../2026/12/16/" aria-label="16 December 2026">16</a><a href="../../2026/12/15/" aria-label="15 December 2026">15</a><a href="../../2026/12/14/" aria-label="14 December 2026">14</a><a href="../../2026/12/13/" aria-label="13 December 2026">13</a><a href="../../2026/12/12/" aria-label="12 December 2026">12</a><a href="../../2026/12/11/" aria-label="11 December 2026">11</a><a href="../../2026/12/10/" aria-label="10 December 2026">10</a><a href="../../2026/12/09/" aria-label="9 December 2026">9</a><a href="../../2026/12/08/" aria-label="8 December 2026">8</a><a href="../../2026/12/07/" aria-label="7 December 2026">7</a><a href="../../2026/12/06/" aria-label="6 December 2026">6</a><a href="../../2026/12/05/" aria-label="5 December 2026">5</a><a href="../../2026/12/04/" aria-label="4 December 2026">4</a><a href="../../2026/12/03/" aria-label="3 December 2026">3</a><a href="../../2026/12/02/" aria-label="2 December 2026">2</a><a href="../../2026/12/01/" aria-label="1 December 2026">1</a><a href="../../2026/11/30/" aria-label="30 November 2026">30</a><a href="../../2026/11/29/" aria-label="29 November 2026">29</a><a href="../../2026/11/28/" aria-label="28 November 2026">28</a><a href="../../2026/11/27/" aria-label="27 November 2026">27</a><a href="../../2026/11/26/" aria-label="26 November 2026">26</a><a href="../../2027/01/" aria-label="January 2027">January 2027</a><a href="../../2027/" aria-label="2027">2027</a><a href="../../2026/12/" aria-label="December 2026">December 2026</a><a href="../../2026/11/" aria-label="November 2026">November 2026</a><a href="../../2026/10/" aria-label="October 2026">October 2026</a><a href="../../2026/" aria-label="2026">2026</a></div>
 <div id="scale" role="group" aria-label="Show"><button id="by-day" type="button" aria-pressed="true">Days</button><button id="by-month" type="button" aria-pressed="false">Months</button><button id="by-year" type="button" aria-pressed="false">Years</button></div></dialog>
-</main><script src="../../looks.js?v=1e1c56fb"></script><script src="../../sky.js?v=9e23104c"></script><script>
+</main><script src="../../looks.js?v=1e1c56fb"></script><script src="../../sky.js?v=8230d3a6"></script><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
@@ -288,12 +288,23 @@ const other=(k,to)=>{
   const size={day:10,month:7,year:4}[to];if(k.length>size)return k.slice(0,size);
   const near=lists[to].map(([x])=>x).filter(x=>x.startsWith(k));return near.find(x=>!isSoon(x))||near.at(-1)||lists.day[newest()][0].slice(0,size)};
 const head=()=>document.querySelectorAll(".when").forEach(p=>p.textContent=ago(p.dataset.at));
-// When a row above folds or the lines leave the bottom of the screen, the row just opened stays where the finger is.
+// An opened row grows upwards: the rows under it stay where they are, and everything above slides under the logo. Folding it goes the other way.
+// Only a text that is too long for the screen pushes the rows under it down, so that its own title stays in sight.
 $("view").addEventListener("click",e=>{
-  const s=e.target.closest("summary");
-  const y=s?.getBoundingClientRect().top;
-  if(s)document.documentElement.removeAttribute("data-static"); // toggle, below, locks the page again when nothing is unfolded
-  if(s)requestAnimationFrame(()=>{scrollBy(0,s.getBoundingClientRect().top-y);if(s.getBoundingClientRect().top<$("top").getBoundingClientRect().bottom)s.scrollIntoView({block:"start"})})});
+  const s=e.target.closest("summary");if(!s||!current()?.contains(s))return;
+  const now=current(),row=s.parentNode,parts=()=>[...now.querySelectorAll(".when,h1,.sum,summary,details[open]>:not(summary)")].filter(x=>x.checkVisibility?.()??x.offsetParent);
+  const top=x=>x.getBoundingClientRect().top,was=new Map(parts().map(x=>[x,top(x)]));
+  const floor=innerWidth>600?innerHeight:top($("days")),end=Math.min(row.getBoundingClientRect().bottom,floor);
+  document.documentElement.removeAttribute("data-static"); // hold() locks the page again when nothing is unfolded
+  requestAnimationFrame(()=>{
+    now.getAnimations({subtree:true}).forEach(a=>a.effect.target!==now&&a.cancel());
+    scrollBy(0,Math.min(row.getBoundingClientRect().bottom-end,top(s)-Math.max(0,$("top").getBoundingClientRect().bottom)-10));hold();
+    if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+    const text=row.open?s.nextElementSibling:null,from=was.get(s)-top(s);
+    for(const x of parts()){
+      if(x===text||text?.contains(x)||x.querySelector("summary"))continue;
+      const by=was.has(x)?was.get(x)-top(x):0;if(Math.abs(by)>.5)x.animate({transform:[`translateY(${by}px)`,"none"]},MOVE)}
+    text?.animate({transform:[`translateY(${from}px)`,"none"],clipPath:[`inset(0 0 ${text.offsetHeight}px)`,"inset(0)"]},MOVE)})});
 // The page stands still: fit() makes the spaces, and then the letters, smaller until a day with the longest paragraph and all rows fits. So all days have the same size.
 const SIZES=[...[1,.9,.8,.7,.6,.5,.4,.3,.2,.1,0].map(g=>[g,1]),[0,.97],[0,.94],[0,.91]];
 let fits=false;
