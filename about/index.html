@@ -152,7 +152,7 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 #air.low::before{top:12vmax}#air.low::after{top:20vmax}
 @keyframes drift{to{transform:translate(22vmax,9vmax) scale(1.15)}}
 #art{position:absolute;inset:0;width:100%;height:100%;transition:opacity .22s}
-[data-light]:not([data-own]) #art{filter:invert(1) hue-rotate(180deg)}
+[data-light] #art{filter:invert(1) hue-rotate(180deg)}
 /* Behind the logo and the running line once the page is scrolled: the same sky, so that the text passes under it. */
 [data-look] #lid{display:block;position:fixed;inset:0 0 auto;z-index:1;opacity:0;pointer-events:none;background:linear-gradient(var(--a),var(--b) 50%,var(--c)) 0 0/100% 100vh no-repeat;-webkit-mask-image:linear-gradient(#000 calc(100% - 14px),#0000);mask-image:linear-gradient(#000 calc(100% - 14px),#0000);transition:opacity .15s}
 [data-look] #lid.on{opacity:1}

@@ -22,7 +22,7 @@ const paint=()=>{
   if(!look)return;
   const wide=W>1100,ease=x=>{const u=Math.max(0,Math.min(1,(Math.abs(x-W/2)-400)/170));return .16+.84*u*u*(3-2*u)};
   g.clearRect(0,0,W,H);
-  look.draw(g,W,W>600?H:H-bar.offsetHeight,now(),{still:still.matches,light:!isDark(),calm:x=>wide?(Math.abs(x-W/2)<470?.6:1):.5,side:x=>wide?ease(x):.2})};
+  look.draw(g,W,W>600?H:H-bar.offsetHeight,now(),{still:still.matches,calm:x=>wide?(Math.abs(x-W/2)<470?.6:1):.5,side:x=>wide?ease(x):.2})};
 const size=()=>{
   if(innerWidth===W&&Math.abs(innerHeight-H)<130)return; // the bars of a phone's browser come and go while scrolling: the picture only stretches a little
   const r=Math.min(devicePixelRatio||1,1.75);W=innerWidth;H=innerHeight;canvas.width=W*r;canvas.height=H*r;g.setTransform(r,0,0,r,0,0);paint()};
@@ -30,8 +30,8 @@ const dress=()=>{
   if(!look)return;
   const c=look.sky.map(css);["--a","--b","--c","--glow"].forEach((name,i)=>root.style.setProperty(name,c[i]));
   document.querySelectorAll("meta[name=theme-color]").forEach(m=>m.content=c[0]);
-  root.dataset.look=look.id;root.toggleAttribute("data-light",!isDark());root.toggleAttribute("data-own",look.mood==="special");root.toggleAttribute("data-warm",WARM.includes(look.id));air.className=look.low?"low":"";
-  canvas.style.opacity=(W<=600&&look.artPhone)||look.art||1;paint()};
+  root.dataset.look=look.id;root.toggleAttribute("data-light",!isDark());root.toggleAttribute("data-warm",WARM.includes(look.id));air.className=look.low?"low":"";
+  canvas.style.opacity=look.art||1;paint()};
 globalThis.wearLook=(day,looks)=>{
   const next=lookOf(day,looks||{});clearTimeout(wait);
   if(next===look)return dress();
