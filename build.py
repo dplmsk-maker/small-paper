@@ -48,7 +48,7 @@ def section(day, stories, text, picks, ahead, at):
     when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
     out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
     out += f'<p class="sum">{escape(cut(text, LIMIT))}</p>' if text else ""
-    out += '<div class="block"><h2 class="part">Main of the day</h2>'
+    out += '<div class="block"><h2 class="sr">Main of the day</h2>'
     for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]:
         if (x := picks.get(kind)) and x["url"].startswith("https://"):
             out += pick(day, kind, name, x)
