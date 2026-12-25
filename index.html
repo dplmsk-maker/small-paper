@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Small Paper</title>
-<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, newest day on top. Tap a line for a plain explanation and links to the sources; older days are tucked away under Older news. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with two lines, the main story in the world and the main story in Ukraine. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
+<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, newest day on top. Tap a line for a plain explanation and links to the sources; older days are tucked away under Older news. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
 <meta name="description" content="The main world news, one short and simple line each.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
@@ -47,9 +47,9 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 <div id="archive" hidden></div>
 </main><script>
 {
-// Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine", main:true|false, place, line, why, links:[{name,url}]}
+// Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, why, links:[{name,url}]}
 // Stats: {checked:"2026-12-25", items:[{group:"World"|"War in Ukraine", value, label, url}]}
-const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"]]; // two lines on top of each day, then all other news
+const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
 const OPEN_DAYS=2,MAX=1000; // newest days shown at once; the rest sit behind "Older news"
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
@@ -61,7 +61,7 @@ const dayName=k=>{const n=new Date(),y=new Date(n.getFullYear(),n.getMonth(),n.g
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));
   return m<2?"Updated just now":m<60?`Updated ${m} minutes ago`:m<120?"Updated 1 hour ago":m<2880?`Updated ${Math.floor(m/60)} hours ago`:`Updated ${Math.floor(m/1440)} days ago`};
 // Stories are shown as text only, never as HTML, and only https links are kept.
-const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:x.group==="ukraine"?"ukraine":"world",main:x.main===true,place:str(x.place),line:str(x.line),why:str(x.why),
+const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:MAIN.some(([g])=>g===x.group)?x.group:"world",main:x.main===true,place:str(x.place),line:str(x.line),why:str(x.why),
   links:(Array.isArray(x.links)?x.links:[]).filter(l=>/^https:\/\//.test(l?.url)).map(l=>({name:str(l.name)||"Source",url:l.url}))}))
   .sort((a,b)=>b.day.localeCompare(a.day)||b.at.localeCompare(a.at)||a.n-b.n);
 const story=(x,label)=>{

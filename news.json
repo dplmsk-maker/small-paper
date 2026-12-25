@@ -100,8 +100,8 @@
      "url": "https://www.clickorlando.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/"
     }
    ],
-   "group": "world",
-   "main": false
+   "group": "ai",
+   "main": true
   },
   {
    "day": "2026-12-24",
@@ -419,8 +419,8 @@
    "day": "2026-12-24",
    "at": "2026-12-25T11:43:00Z",
    "n": 12,
-   "group": "world",
-   "main": false,
+   "group": "ai",
+   "main": true,
    "place": "US and China",
    "line": "Trump says he will sign a law to keep AI chips from China",
    "why": "Companies will have to track their best chips so nobody can smuggle them. China says it will respond.",
@@ -519,7 +519,7 @@
    "day": "2026-12-24",
    "at": "2026-12-25T11:43:00Z",
    "n": 18,
-   "group": "world",
+   "group": "ai",
    "main": false,
    "place": "Science",
    "line": "A short AI chat made nearly 1 in 3 drop a false belief",
@@ -544,6 +544,74 @@
     {
      "name": "Kyiv Independent",
      "url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T11:49:00Z",
+   "n": 10,
+   "group": "climate",
+   "main": true,
+   "place": "South America",
+   "line": "A very strong El Niño brings deadly floods to South America",
+   "why": "El Niño is a warming of the Pacific Ocean that changes the weather. In Paraguay, more than 200,000 people have to leave their homes.",
+   "links": [
+    {
+     "name": "Seoul Economic Daily",
+     "url": "https://en.sedaily.com/world/2026/12/25/super-el-nino-batters-south-america-peak-due-in-january"
+    },
+    {
+     "name": "SBS News",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008907622"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-25T11:49:00Z",
+   "n": 20,
+   "group": "climate",
+   "main": true,
+   "place": "World",
+   "line": "The UN says 2027 could be even hotter than 2026",
+   "why": "The strongest El Niño since 1950 will peak in January. It warms the ocean and the air, and brings more storms and floods.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-25T11:49:00Z",
+   "n": 21,
+   "group": "ai",
+   "main": false,
+   "place": "United States",
+   "line": "Hackers used AI helpers to attack 51 US government bodies",
+   "why": "People chose the targets, and AI programs did most of the work. A security company found it, but does not know who did it.",
+   "links": [
+    {
+     "name": "CyberScoop",
+     "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-25T11:49:00Z",
+   "n": 22,
+   "group": "ai",
+   "main": false,
+   "place": "Netherlands",
+   "line": "A Dutch court banned the sale of Meta's smart glasses",
+   "why": "The judge said people cannot easily see when the glasses are filming them. Meta disagrees and will appeal.",
+   "links": [
+    {
+     "name": "BNO News",
+     "url": "https://bnonews.com/index.php/2026/12/dutch-court-bans-the-sale-of-meta-smart-glasses-over-privacy-concerns/"
     }
    ]
   }
