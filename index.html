@@ -13,11 +13,13 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,syst
 main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 64px}
 h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:12px}
-#when{color:var(--dim);font-size:16px}
+h1{white-space:nowrap}
+#when{color:var(--dim);font-size:16px;text-align:right}
 #stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;border-block:1px solid var(--line);padding:8px 0}
 #stats a,#stats p{display:block;margin:0;padding:6px 0;color:var(--dim);font-size:14.5px;line-height:1.4;text-decoration:none}
+#stats .all{display:none}
 #stats b{display:block;color:var(--ink);font-weight:500;font-size:17px;font-variant-numeric:tabular-nums}
-#stats a:hover b{text-decoration:underline;text-underline-offset:3px}
+@media(hover:hover){#stats a:hover b{text-decoration:underline;text-underline-offset:3px}}
 #days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:20px 0 10px;padding:4px 0;background:var(--bg)}
 h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
@@ -50,8 +52,14 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
-/* On a phone the numbers are four rows that scroll sideways, so the news stays near the top. */
-@media(max-width:600px){#stats{grid-template:repeat(4,auto)/none;grid-auto-flow:column;grid-auto-columns:148px;gap:0 16px;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}}
+/* On a phone the board is a plain list, name on the left and number on the right. Four numbers show first. */
+@media(max-width:600px){#stats{display:block;padding:6px 0}
+#stats a,#stats p{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;font-size:15px}
+#stats b{flex:none;font-size:15px}
+#stats span::first-letter{text-transform:uppercase}
+#when{font-size:14.5px}
+#stats:not(.full) .extra{display:none}
+#stats .all{display:block;border:0;min-height:40px;font-size:15px}}
 /* Labels move above the lines before the longest headlines (60 characters) would need two rows. */
 @media(max-width:920px){summary,.rest{grid-template-columns:minmax(0,1fr)}.more{padding-left:0}.rest h3{padding-bottom:0}}
 @media(max-width:600px){summary b{font-size:18px}.rest summary b,.sum{font-size:17px}}
@@ -71,6 +79,7 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
 // Stats: {checked:"2026-12-25", items:[{value, label, url}]}, shown four in a row. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
+const KEY=[4,6,8,12]; // stats shown first on a phone: oil, ChatGPT, heat, days of war
 const MAX=1000,FIRST=6; // MAX: stories loaded. FIRST: other stories shown per day, the rest sit behind "Show more"
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
@@ -140,7 +149,9 @@ let stats=null;
 const showStats=x=>{
   if(x)stats=x;
   const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
-  $("stats").replaceChildren(...items.map(i=>{const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}e.append(el("b",i.value),i.label);return e}));
+  const more=el("button"),set=o=>{$("stats").classList.toggle("full",o);more.textContent=o?"Fewer numbers":"All numbers";more.setAttribute("aria-expanded",o)};
+  more.type="button";more.className="all";more.addEventListener("click",()=>set(!$("stats").classList.contains("full")));set($("stats").classList.contains("full"));
+  $("stats").replaceChildren(...items.map((i,n)=>{const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}if(!KEY.includes(n))e.className="extra";e.append(el("b",i.value),el("span",i.label));return e}),more);
   $("stats").hidden=false};
 $("back").addEventListener("click",()=>go(1));$("next").addEventListener("click",()=>go(-1));
 addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});

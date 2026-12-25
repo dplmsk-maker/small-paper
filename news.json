@@ -24,12 +24,12 @@
    },
    {
     "value": "$91",
-    "label": "for a barrel of oil",
+    "label": "barrel of oil",
     "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
    },
    {
     "value": "$3,637",
-    "label": "for an ounce of gold",
+    "label": "ounce of gold",
     "url": "https://fortune.com/article/current-price-of-gold-12-24-2026/"
    },
    {
@@ -49,7 +49,7 @@
    },
    {
     "value": "429 ppm",
-    "label": "of CO₂ in the air",
+    "label": "CO₂ in the air",
     "url": "https://gml.noaa.gov/ccgg/trends/"
    },
    {
@@ -58,8 +58,8 @@
     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
    },
    {
-    "value": "10% less",
-    "label": "Arctic sea ice than normal",
+    "value": "−10%",
+    "label": "Arctic sea ice vs normal",
     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
    },
    {
@@ -68,7 +68,7 @@
    },
    {
     "value": "About 19%",
-    "label": "of Ukraine held by Russia",
+    "label": "Ukraine held by Russia",
     "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
    },
    {
