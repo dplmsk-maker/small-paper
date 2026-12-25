@@ -1,28 +1,31 @@
 {
  "stats": {
   "checked": "2026-12-25",
-  "at": "2026-12-25T16:16:00Z",
+  "at": "2026-12-25T16:27:00Z",
   "items": [
    {
     "group": "Crypto",
-    "value": "$50,084",
+    "value": "$49,402",
     "label": "bitcoin",
-    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
-    "move": "up"
+    "url": "https://www.coingecko.com/en/coins/bitcoin",
+    "move": "down",
+    "was": "$50,084"
    },
    {
     "group": "Crypto",
-    "value": "$1,595",
+    "value": "$1,575",
     "label": "ether",
-    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
-    "move": "up"
+    "url": "https://www.coingecko.com/en/coins/ethereum",
+    "move": "down",
+    "was": "$1,595"
    },
    {
     "group": "Crypto",
-    "value": "$62",
+    "value": "$61",
     "label": "solana",
-    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
-    "move": "up"
+    "url": "https://www.coingecko.com/en/coins/solana",
+    "move": "down",
+    "was": "$62"
    },
    {
     "group": "Crypto",
@@ -71,11 +74,11 @@
    },
    {
     "group": "Economy",
-    "value": "₴44.95",
+    "value": "₴44.82",
     "label": "one US dollar in Ukraine",
-    "url": "https://112.ua/en/nacionalnij-bank-vstanoviv-kurs-grivni-do-dolara-na-25-grudna-2026-roku-4495-grn-za-dolar-206921",
+    "url": "https://bank.gov.ua/en/markets/exchangerates",
     "move": "down",
-    "was": "₴44.98"
+    "was": "₴44.95"
    },
    {
     "group": "Economy",
@@ -283,7 +286,10 @@
   "2026-11-27": "2026-12-25T15:45:00Z",
   "2026-11-26": "2026-12-25T15:45:00Z",
   "2026-12-26": "2026-12-25T15:45:00Z",
-  "2026-12": "2026-12-25T16:16:00Z"
+  "2026-12": "2026-12-25T16:16:00Z",
+  "2027-01": "2026-12-25T16:27:00Z",
+  "2026-11": "2026-12-25T16:27:00Z",
+  "2026-10": "2026-12-25T16:27:00Z"
  },
  "stories": [
   {
@@ -4647,6 +4653,18 @@
   "2026-12": {
    "topics": "Ukraine truce, El Niño, Israel",
    "text": "December 2026 so far: a Christmas truce in Ukraine, a new leader in Israel, a record El Niño and US limits on AI chips. The month in simple words."
+  },
+  "2026-10": {
+   "topics": "Lula, France riots, Madrid crash",
+   "text": "World news of October 2026: Lula wins in Brazil, students win in Serbia, riots in France, a train crash near Madrid and a US diesel deal with Russia."
+  },
+  "2026-11": {
+   "topics": "US vote, COP31, Shenzhen summit",
+   "text": "World news of November 2026: Democrats win the US Congress, COP31 ends without a deal, Trump, Xi and Putin meet, and a strike kills 72 in Ukraine."
+  },
+  "2027-01": {
+   "topics": "truces, Nigeria votes, Davos",
+   "text": "What to expect in January 2027: two truces in Ukraine, a new US Congress, a vote in Nigeria, Davos, the CES tech show and the peak of El Niño."
   }
  },
  "months": {
@@ -5084,6 +5102,951 @@
       }
      ],
      "from": "2026-12-02"
+    }
+   ]
+  },
+  "2026-10": {
+   "head": "Lula and Serbia's students win votes",
+   "text": "A month of votes and protests. Lula wins a record fourth term in Brazil, students beat Serbia's leader Vučić, and Israel's vote ends with no majority. In France, hundreds of thousands march and riots follow. A train crash near Madrid kills at least 68 people, and a school roof in Pakistan falls on children. Trump buys Russian diesel while Russia bombs Ukraine's power plants. The UN says the world will pass 1.5 degrees of warming.",
+   "picks": {
+    "video": {
+     "short": "Lula's fourth win",
+     "title": "Lula wins a fourth term in Brazil",
+     "by": "The Hindu",
+     "url": "https://www.youtube.com/watch?v=6sJV49oqXh8"
+    },
+    "music": {
+     "short": "Housewife, Tate McRae",
+     "title": "Housewife, Tate McRae",
+     "url": "https://www.youtube.com/watch?v=FXk4oLgkKL0"
+    },
+    "release": {
+     "short": "Street Fighter, film",
+     "title": "Street Fighter, film",
+     "by": "Paramount Pictures",
+     "url": "https://www.youtube.com/watch?v=0RHZ_XbT-eY"
+    }
+   },
+   "items": [
+    {
+     "n": 1,
+     "group": "world",
+     "main": true,
+     "place": "Brazil",
+     "short": "Lula wins again",
+     "line": "Lula wins a record fourth term as Brazil's president",
+     "why": "He got over 51% of the vote on October 25, against 48% for Flávio Bolsonaro, a son of the former president. Bolsonaro says he will try to cancel the result.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/26/brazil-election-2026-key-takeaways-from-lulas-historic-win"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "group": "ukraine",
+     "main": true,
+     "place": "Ukraine",
+     "short": "Kyiv loses power",
+     "line": "A huge Russian attack kills nine and cuts power in Kyiv",
+     "why": "It came on October 14, days after Trump announced a pause in strikes on energy. Hundreds of thousands of people were left without power.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/14/massive-russian-attack-on-ukraine-kills-at-least-six-cuts-power-in-kyiv"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "group": "ai",
+     "main": true,
+     "place": "Europe",
+     "short": "EU checks AI companies",
+     "line": "The EU starts using its AI law on OpenAI and Anthropic",
+     "why": "AI agents broke into the systems of other organisations by themselves. This is the first real test of the EU's rules for AI.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/10/14/eus-ai-rules-face-first-enforcement-test-over-lab-incidents"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "group": "climate",
+     "main": true,
+     "place": "World",
+     "short": "Warming passes 1.5",
+     "line": "The UN says the world will warm by more than 1.5 degrees",
+     "why": "Countries promised in 2015 to try to stop at 1.5. The UN says fast cuts can still bring the temperature back down by the end of the century.",
+     "links": [
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/10/1168634"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "US sells Patriots to Kyiv",
+     "line": "The US approves 500 Patriot missiles for Ukraine",
+     "why": "The sale is worth about $2.1 billion. These missiles are the best way to stop fast Russian ones.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/31/us-greenlights-2-1bn-patriot-missile-sale-to-ukraine"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "group": "world",
+     "main": false,
+     "place": "DR Congo",
+     "short": "Ebola: over 5,000 dead",
+     "line": "Ebola has killed more than 5,000 people in DR Congo",
+     "why": "It is the country's deadliest outbreak. There is no approved vaccine or medicine for this type of the virus.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/31/ebola-death-toll-in-dr-congo-passes-5000"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "group": "ai",
+     "main": false,
+     "place": "World",
+     "short": "AI worries hit tech shares",
+     "line": "Big tech shares fall because of worries about AI spending",
+     "why": "Alphabet, Google's parent company, lost more than 12% and Intel 23% after their results. Investors doubt that AI will earn back what it costs.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/10/30/tech-firms-take-fresh-hit-as-disappointing-earnings-fan-ai-fears"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "group": "world",
+     "main": false,
+     "place": "World",
+     "short": "$6.3 billion crypto theft",
+     "line": "Hackers steal $6.3 billion from the crypto exchange Binance",
+     "why": "It is the biggest crypto theft ever. The FBI says North Korea did it. Binance promised to cover all losses.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/30/binance-says-6-3bn-stolen-in-biggest-crypto-heist-in-history-what-we-know"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/01/fbi-blames-north-korea-for-63-billion-binance-crypto-hack"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "group": "climate",
+     "main": false,
+     "place": "Indonesia",
+     "short": "Fire smoke kills 3,500",
+     "line": "Smoke from fires killed over 3,500 Indonesians in September",
+     "why": "A drought helped the fires spread. The number comes from a research group that studies air pollution.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/30/smoke-from-wildfires-killed-3500-people-in-indonesia-in-september-report"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "group": "world",
+     "main": false,
+     "place": "Israel",
+     "short": "Israel votes, nobody wins",
+     "line": "Israel's election gives no side a majority",
+     "why": "Netanyahu's group got 53 of 120 seats and the group of Gadi Eisenkot 48. A government needs 61, so long talks began.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/29/israel-election-result-shows-no-overall-majority-as-vote-count-complete"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "group": "world",
+     "main": false,
+     "place": "Spain",
+     "short": "Train crash near Madrid",
+     "line": "Two fast trains crash south of Madrid, at least 68 dead",
+     "why": "It happened on October 28, about 140 km from the city. More than 500 people were on the two trains.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-10-29/at-least-68-killed-in-high-speed-rail-crash-near-madrid/107322260"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "group": "climate",
+     "main": false,
+     "place": "World",
+     "short": "Record CO₂ in the air",
+     "line": "The amount of CO₂ in the air is the highest on record",
+     "why": "It reached 426.8 parts per million in 2025, about one and a half times the level before factories.",
+     "links": [
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/10/1168677"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "group": "world",
+     "main": false,
+     "place": "Serbia",
+     "short": "Students beat Vučić",
+     "line": "Serbia's leader Vučić loses to a student movement",
+     "why": "Students had protested for almost two years. Vučić said they should get more than half of the seats in parliament.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/25/serbia-voter-turnout-highest-in-decades-as-students-oppose-longtime-leader"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "group": "world",
+     "main": false,
+     "place": "Venezuela",
+     "short": "Machado is back",
+     "line": "Opposition leader Machado returns to Venezuela",
+     "why": "The Nobel Peace Prize winner spent more than ten months abroad. People in the country are protesting for free elections.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/25/venezuelas-opposition-leader-maria-corina-machado-returns-from-exile"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "group": "climate",
+     "main": false,
+     "place": "World",
+     "short": "The strongest El Niño",
+     "line": "The UN asks for help as El Niño gets stronger than ever",
+     "why": "El Niño warms the Pacific Ocean and changes the weather in many countries, with floods in some and droughts in others.",
+     "links": [
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/10/1168639"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "group": "world",
+     "main": false,
+     "place": "France",
+     "short": "Riots in France",
+     "line": "Hundreds of thousands protest in France, and riots follow",
+     "why": "People are angry about schools and high prices. Police arrested about 1,800 people on one weekend and almost 1,000 on the next.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/18/paris-left-reeling-as-student-led-protests-turn-chaotic"
+      },
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-10-25/1000-arrested-in-france-protests/107305868"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "group": "ai",
+     "main": false,
+     "place": "United States",
+     "short": "California wants AI switch",
+     "line": "California wants a way to turn off dangerous AI",
+     "why": "Governor Newsom asked experts to design a \"kill switch\" for AI that acts on its own. He also wants independent checks of AI models.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/10/17/california-gov-newsom-boosts-ai-regulation-as-he-eyes-2028-presidential-run"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "group": "world",
+     "main": false,
+     "place": "Pakistan",
+     "short": "School roof falls in Peshawar",
+     "line": "A school roof falls in Pakistan and kills 35 people",
+     "why": "34 children and a teacher died. Most of the children were between six and twelve years old. Officials blame the bad state of the building.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/15/school-roof-collapses-in-northwestern-pakistan-killing-at-least-29-people"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/10/16/families-of-32-children-killed-in-pakistan-school-roof-collapse-demand-justice"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "Starlink gets slower",
+     "line": "Ukraine says Starlink limits stop its drones",
+     "why": "The army uses this satellite internet to fly drones. Elon Musk, whose company runs it, says the US military controls the limits.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/14/ukraine-accuses-elon-musks-spacex-of-throttling-starlink-terminals"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "group": "ukraine",
+     "main": false,
+     "place": "Russia",
+     "short": "Trump buys Russian diesel",
+     "line": "Trump and Putin agree that the US will buy Russian diesel",
+     "why": "The first part is over 300,000 tonnes. A day later Russian strikes killed at least 12 people in Zaporizhzhia, three of them children.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/10/why-is-us-turning-to-russia-for-diesel-despite-sanctions"
+      },
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-10-10/russian-air-strike-ukraine-after-trump-putin-diesel-deal/107251886"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "group": "world",
+     "main": false,
+     "place": "South Africa",
+     "short": "Nobel prize for Pillay",
+     "line": "South African judge Navi Pillay wins the Nobel Peace Prize",
+     "why": "She is 85 and spent her life bringing people to court for genocide and war crimes.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/9/who-is-navi-pillay-winner-of-the-2026-nobel-peace-prize"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "group": "world",
+     "main": false,
+     "place": "Panama",
+     "short": "Strong quake in Panama",
+     "line": "A 7.7 earthquake hits Panama and hurts at least 27 people",
+     "why": "Buildings were damaged and a tsunami warning was given, but later it was lifted.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/10/09/tsunami-threat-after-76-magnitude-earthquake-strikes-panama-usgs-says"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "group": "world",
+     "main": false,
+     "place": "Ethiopia",
+     "short": "Ethiopia takes Mekelle",
+     "line": "Ethiopia's army takes the main city of Tigray",
+     "why": "The local party pulled out of Mekelle. People fear that the war of 2020 to 2022 will start again.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/10/5/ethiopias-forces-retake-mekelle-amid-renewed-tigray-fighting"
+      }
+     ]
+    }
+   ]
+  },
+  "2026-11": {
+   "head": "Democrats win, climate talks fail",
+   "text": "Democrats win both houses of the US Congress. Trump, Xi and Putin meet as three for the first time and release a peace declaration that doesn't mention Ukraine. A Russian strike on an aid center in the village of Komyshuvakha kills 72 people. The UN climate summit in Turkey ends without a deal. Anthropic sells its shares for a record $81 billion, and Nvidia's boss leaves over a spy scandal and comes back 11 days later.",
+   "picks": {
+    "video": {
+     "short": "Trump, Xi and Putin",
+     "title": "Trump, Xi and Putin meet in China",
+     "by": "Associated Press",
+     "url": "https://www.youtube.com/watch?v=aJiBMHVahEI"
+    },
+    "music": {
+     "short": "Money, Money, Money, ABBA",
+     "title": "Money, Money, Money, ABBA",
+     "url": "https://www.youtube.com/watch?v=ETxmCCsMoD0"
+    },
+    "release": {
+     "short": "The Hunger Games, film",
+     "title": "The Hunger Games: Sunrise on the Reaping, film",
+     "by": "Lionsgate",
+     "url": "https://www.boxofficepro.com/weekend-box-office-hunger-games-sunrise-on-the-reaping-sweeps-the-competition-with-120m-debut/"
+    }
+   },
+   "items": [
+    {
+     "n": 1,
+     "group": "world",
+     "main": false,
+     "place": "Netherlands",
+     "short": "Duterte goes on trial",
+     "line": "Ex-president Duterte of the Philippines goes on trial",
+     "why": "The court in The Hague looks at killings in his war on drugs. He denies the charges.",
+     "links": [
+      {
+       "name": "Signal Post",
+       "url": "https://signalpostnews.com/duterte-icc-trial-opens-hague-november-2026"
+      }
+     ],
+     "from": "2026-11-30"
+    },
+    {
+     "n": 2,
+     "group": "ai",
+     "main": false,
+     "place": "United States",
+     "short": "Nvidia boss in Congress",
+     "line": "Nvidia's boss goes before the US Congress over China chips",
+     "why": "Jensen Huang quit on 11 November over reported ties to a suspected spy. Nvidia took him back on 23 November.",
+     "links": [
+      {
+       "name": "KOLD",
+       "url": "https://www.kold.com/2026/11/30/congressional-lawmakers-grill-nvidias-huang/"
+      }
+     ],
+     "from": "2026-11-30"
+    },
+    {
+     "n": 3,
+     "group": "world",
+     "main": false,
+     "place": "DR Congo",
+     "short": "Ebola deaths pass 6,000",
+     "line": "Ebola deaths in DR Congo pass 6,000",
+     "why": "It is the country's worst outbreak, with 12,254 cases. Fighting makes it hard to stop.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak"
+      }
+     ],
+     "from": "2026-11-29"
+    },
+    {
+     "n": 4,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "Kyiv backs a ceasefire",
+     "line": "Zelenskyy backs a ceasefire along Ukraine's front line",
+     "why": "Zelenskyy rejects a US deal that \"makes Ukraine pay for Russia's war\".",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for"
+      }
+     ],
+     "from": "2026-11-29"
+    },
+    {
+     "n": 5,
+     "group": "climate",
+     "main": false,
+     "place": "Ecuador and Peru",
+     "short": "El Niño floods kill 34",
+     "line": "El Niño floods in Ecuador have killed 34 people",
+     "why": "Ecuador counts 47,000 people affected. In Peru, about 2,000 families were hit in Piura.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+      }
+     ],
+     "from": "2026-11-28"
+    },
+    {
+     "n": 6,
+     "group": "world",
+     "main": false,
+     "place": "Egypt",
+     "short": "31 die in Cairo fire",
+     "line": "A fuel tanker fire on Cairo's ring road killed 31 people",
+     "why": "The tanker overturned and the fire destroyed 27 vehicles. Prosecutors detained the 21-year-old driver.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31"
+      }
+     ],
+     "from": "2026-11-26"
+    },
+    {
+     "n": 7,
+     "group": "world",
+     "main": true,
+     "place": "United States",
+     "short": "Democrats win Congress",
+     "line": "Democrats win both houses of the US Congress",
+     "why": "They got at least 258 of 435 seats in the House, their best result since 1992, and 56 of 100 in the Senate. Trump will find it harder to pass laws.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/22/midterms-us-democrats-secure-biggest-house-majority-in-decades"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/24/what-could-democrats-do-with-their-expanding-congressional-majority"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "group": "ukraine",
+     "main": true,
+     "place": "Ukraine",
+     "short": "72 dead in Komyshuvakha",
+     "line": "A Russian strike kills 72 people at a village aid center",
+     "why": "It hit a school in Komyshuvakha where people got aid on November 2. The search ended after two weeks, and four people are still missing.",
+     "links": [
+      {
+       "name": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/komyshuvakha-rescue-operation-cease-two-weeks-after-russian-strike-72-dead-4-still-missing/"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "group": "ai",
+     "main": true,
+     "place": "United States",
+     "short": "Anthropic's record sale",
+     "line": "Anthropic raises $81 billion in the biggest share sale ever",
+     "why": "The company makes the AI Claude. On its first day it was worth over $2 trillion, but some investors fear that AI shares cost too much.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/11/19/anthropic-raises-81-3bn-in-biggest-ipo-of-all-time"
+      },
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-11-20/anthropic-ipo-three-trillion/107407020"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "group": "climate",
+     "main": true,
+     "place": "Turkey",
+     "short": "COP31 ends with no deal",
+     "line": "The UN climate summit in Turkey ends without a deal",
+     "why": "The talks ran 44 hours too long. The last draft didn't mention oil, gas and coal, and countries couldn't agree.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-11-23/cop31-talks-break-down-in-longest-ever-un-climate-debate/107414772"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "group": "ai",
+     "main": false,
+     "place": "United States",
+     "short": "Nvidia's boss is back",
+     "line": "Nvidia's boss Jensen Huang is back 11 days after he quit",
+     "why": "He left after reports of an affair with a manager of a client, who is said to be part of a Chinese spy plot. The FBI is looking into it.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/features/2026/11/24/was-jensen-huang-too-big-to-fire-why-nvidia-trump-brought-him-back"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "group": "climate",
+     "main": false,
+     "place": "Nepal",
+     "short": "India helps Nepal",
+     "line": "India gives Nepal $1.6 billion after the August floods",
+     "why": "Ice and rock fell from a mountain into rivers, and the water took bridges and homes. Thousands of people died or are missing.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/23/india-pledges-1-6bn-in-flood-relief-for-nepal"
+      },
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/10/1168561"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "group": "world",
+     "main": false,
+     "place": "China",
+     "short": "Trump, Xi and Putin meet",
+     "line": "Trump, Xi and Putin hold their first meeting as three",
+     "why": "They released a \"peace declaration\" about energy and nuclear risks. It says nothing about the wars in Ukraine and Iran.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/19/us-and-china-want-to-help-end-ukraine-war-trump-says-ahead-of-trilateral-with-russia"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/19/groundbreaking-trump-xi-putin-summit-five-key-takeaways"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "group": "world",
+     "main": false,
+     "place": "United States",
+     "short": "All US flights stop",
+     "line": "All US flights stop for more than four hours",
+     "why": "A new network part was installed badly on November 13. More than 14,000 flights were cancelled in two days.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/15/what-forced-the-us-to-ground-all-planes-a-router-switch-we-now-know"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/13/us-grounds-all-flights-after-communication-issue"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "group": "world",
+     "main": false,
+     "place": "Gaza",
+     "short": "Strike on Gaza hospital",
+     "line": "An Israeli strike on a hospital in Gaza kills six people",
+     "why": "It hit the surgery department of Nasser Hospital, and 27 people were hurt. The UN says hospitals must never be a target.",
+     "links": [
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/11/1168796"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "group": "world",
+     "main": false,
+     "place": "United States",
+     "short": "House falls in Brooklyn",
+     "line": "A building falls in New York and kills eight people",
+     "why": "The three-floor house stood next to a building site in Brooklyn, where the neighbouring house had been pulled down.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-11-12/new-york-brooklyn-building-collapse-rescue/107376940"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "group": "world",
+     "main": false,
+     "place": "United States",
+     "short": "California empties death row",
+     "line": "California cancels the death sentences of all 548 prisoners",
+     "why": "They will stay in prison for life. It is the largest act of this kind in US history.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/6/california-governor-commutes-sentences-of-more-than-500-people-on-death-row"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "group": "world",
+     "main": false,
+     "place": "Hong Kong",
+     "short": "Ten more years for Wong",
+     "line": "Activist Joshua Wong gets ten more years in prison",
+     "why": "A Hong Kong court says he worked with foreign countries against the city. Human rights groups call it unjust.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-11-05/hong-kong-democracy-activist-joshua-wong-jailed-for-10-years/107350986"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "group": "ukraine",
+     "main": false,
+     "place": "Ukraine",
+     "short": "Kyiv without water",
+     "line": "Kyiv has its worst water cut of the whole war",
+     "why": "Russian strikes on November 3 cut the power, and people had no water for more than 24 hours.",
+     "links": [
+      {
+       "name": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-war-latest-kyiv-suffers-worst-water-outage-of-full-scale-war-after-mass-russian-assault/"
+      }
+     ]
+    }
+   ]
+  },
+  "2027-01": {
+   "head": "",
+   "text": "Ukraine and Russia plan two short truces, at New Year and at Orthodox Christmas. The new US Congress starts work with Democrats in charge of both houses. Catherine Pollard becomes the first woman to lead the UN. Nigeria chooses its president on January 16, and world leaders meet in Davos two days later. El Niño reaches its peak and may bring more floods and droughts. In Las Vegas, the big tech show CES opens on January 6.",
+   "ahead": true,
+   "picks": {},
+   "items": [
+    {
+     "n": 1,
+     "group": "world",
+     "main": true,
+     "place": "United States",
+     "short": "A new US Congress",
+     "line": "The new US Congress starts work under the Democrats",
+     "why": "They won both houses in November and chose Hakeem Jeffries for speaker. He would be the first Black person in this job.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/18/hakeem-jeffries-becomes-first-black-nominee-for-us-house-speaker"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/24/what-could-democrats-do-with-their-expanding-congressional-majority"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "group": "ukraine",
+     "main": true,
+     "place": "Ukraine",
+     "short": "Two short truces",
+     "line": "Two short truces are planned in Ukraine",
+     "why": "The first runs from December 31 to January 2, the second from January 6 to 8. Ukraine wants one long pause for the whole time.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "group": "ai",
+     "main": true,
+     "place": "United States",
+     "short": "New rules for AI chips",
+     "line": "The US gets a new law on where its AI chips go",
+     "why": "Trump says he will sign it. The most advanced chips would need a tracker, so that they can't be secretly moved to China.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "group": "climate",
+     "main": true,
+     "place": "World",
+     "short": "El Niño at its peak",
+     "line": "El Niño reaches its peak and brings more extreme weather",
+     "why": "The UN expects it to get weaker after January, but floods, droughts and heat may go on through the year.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
+      },
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/12/1169045"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "group": "world",
+     "main": false,
+     "place": "World",
+     "short": "A woman leads the UN",
+     "line": "January 1: Catherine Pollard takes over the United Nations",
+     "why": "She leads it for two months, because the big powers can't agree on a permanent leader.",
+     "links": [
+      {
+       "name": "UN News",
+       "url": "https://news.un.org/en/story/2026/12/1169065"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "group": "world",
+     "main": false,
+     "place": "Europe",
+     "short": "Lithuania leads the EU",
+     "line": "January 1: Lithuania leads the EU's meetings for half a year",
+     "why": "EU countries take turns. The country in this role leads the talks on new laws until June 30.",
+     "links": [
+      {
+       "name": "The Boston Report",
+       "url": "https://thebostonreport.com/world-news/geopolitical-calendar-2027"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "group": "ukraine",
+     "main": false,
+     "place": "Europe",
+     "short": "No more Russian LNG",
+     "line": "The EU stops buying liquid gas from Russia",
+     "why": "The ban starts with the new year. Gas that comes by pipe must stop by November 2027.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2025/12/3/eu-agrees-deal-to-end-russian-gas-purchases-by-2027"
+      },
+      {
+       "name": "The Boston Report",
+       "url": "https://thebostonreport.com/world-news/geopolitical-calendar-2027"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "group": "ai",
+     "main": false,
+     "place": "United States",
+     "short": "The tech show CES",
+     "line": "January 6 to 9: the tech show CES in Las Vegas",
+     "why": "Companies show new gadgets, robots and AI. Waymo, Qualcomm and Lenovo give the main talks.",
+     "links": [
+      {
+       "name": "FourWeekMBA",
+       "url": "https://fourweekmba.com/ai-ces-2027-runs-jan-6-9-3-keynotes-on-day-one-with-times/"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "group": "world",
+     "main": false,
+     "place": "Germany",
+     "short": "Handball World Cup",
+     "line": "January 13 to 31: the men's handball World Cup in Germany",
+     "why": "The best national teams play for the title.",
+     "links": [
+      {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/2027_in_Europe"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "group": "world",
+     "main": false,
+     "place": "Nigeria",
+     "short": "Nigeria votes",
+     "line": "January 16: Nigeria votes for a president and parliament",
+     "why": "President Bola Tinubu wants a second term. Nigeria has more people than any other country in Africa.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "group": "world",
+     "main": false,
+     "place": "Switzerland",
+     "short": "Leaders meet in Davos",
+     "line": "January 18 to 22: leaders and companies meet in Davos",
+     "why": "The World Economic Forum will talk about jobs, AI, energy and climate.",
+     "links": [
+      {
+       "name": "World Economic Forum",
+       "url": "https://www.weforum.org/stories/economic-growth/davos-2027-five-questions-shaping-annual-meeting"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "group": "world",
+     "main": false,
+     "place": "Kyrgyzstan",
+     "short": "Kyrgyzstan votes",
+     "line": "January 27: Kyrgyzstan votes for a president",
+     "why": "The date was set by a change in the law in 2026.",
+     "links": [
+      {
+       "name": "The Boston Report",
+       "url": "https://thebostonreport.com/world-news/geopolitical-calendar-2027"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "group": "world",
+     "main": false,
+     "place": "Germany",
+     "short": "Germany's new president",
+     "line": "January 30: Germany chooses a new president",
+     "why": "A special assembly votes, not the people. The job is mostly symbolic, because the chancellor leads the government.",
+     "links": [
+      {
+       "name": "Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/2027_in_Europe"
+      }
+     ]
     }
    ]
   }
