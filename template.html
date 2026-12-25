@@ -144,7 +144,7 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 #air.low::before{top:12vmax}#air.low::after{top:20vmax}
 @keyframes drift{to{transform:translate(22vmax,9vmax) scale(1.15)}}
 #art{position:absolute;inset:0;width:100%;height:100%;transition:opacity .22s}
-[data-light] #art{filter:invert(1) hue-rotate(180deg)}
+[data-light]:not([data-own]) #art{filter:invert(1) hue-rotate(180deg)}
 /* Behind the logo and the running line once the page is scrolled: the same sky, so that the text passes under it. */
 [data-look] #lid{display:block;position:fixed;inset:0 0 auto;z-index:1;opacity:0;pointer-events:none;background:linear-gradient(var(--a),var(--b) 50%,var(--c)) 0 0/100% 100vh no-repeat;-webkit-mask-image:linear-gradient(#000 calc(100% - 14px),#0000);mask-image:linear-gradient(#000 calc(100% - 14px),#0000);transition:opacity .15s}
 [data-look] #lid.on{opacity:1}
@@ -171,7 +171,7 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 <button id="newer" type="button" aria-label="Month after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
 </header><div id="grid" class="day"></div>
 <div id="scale" role="group" aria-label="Show"><button id="by-day" type="button" aria-pressed="true">Days</button><button id="by-month" type="button" aria-pressed="false">Months</button></div></dialog>
-</main><script src="looks.js"></script><script src="sky.js"></script><script>
+</main><script src="posters.js"></script><script src="looks.js"></script><script src="sky.js"></script><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}

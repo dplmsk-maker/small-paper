@@ -9,6 +9,7 @@ Website: https://small-paper.com/
 - `build.py`: makes the home page (`index.html`), a folder for each month with the pages of its days inside, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
   It also makes `about/` (the words are at the top of `build.py`) and `404.html`, the page for unknown addresses.
 - `looks.js`: the library of moving backgrounds, each with a mood and when to use it. `sky.js` puts the one of the day behind the text. `looks` in `news.json` says which day has which; a day without one gets a neutral one.
+- `posters.js`: the poster art. On the site it gives the special looks, in posts for social media it is the picture.
 - `cards.py`: draws the preview image of each day (shown when a link is shared) and the icons, with the font in `fonts/`. Run it before `build.py`. It needs Pillow (`pip install pillow`).
 
 Don't edit `index.html` or the folders of days and months by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.

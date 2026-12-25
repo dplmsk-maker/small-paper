@@ -220,7 +220,7 @@ def main():
             ('<title>Small Paper</title>\n<meta name="robots" content="noindex">\n', meta),
             ('<a id="about" href="about/">', f'<a id="about" href="{way}about/">'),
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
-            *((f'<script src="{x}">', f'<script src="{way}{x}?v={crc32((HERE / x).read_bytes()):08x}">') for x in ("looks.js", "sky.js")),
+            *((f'<script src="{x}">', f'<script src="{way}{x}?v={crc32((HERE / x).read_bytes()):08x}">') for x in ("posters.js", "looks.js", "sky.js")),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<a id="swap" hidden></a>', '<a id="swap" href="{}{}/" data-day="{}">{}</a>'.format(way, folder(link[0]), link[0], link[1]) if (link := other(day)) else '<a id="swap" hidden></a>'),

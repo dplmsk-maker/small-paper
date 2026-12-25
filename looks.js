@@ -1,5 +1,5 @@
 // The library of looks for Small Paper. A look = a mood, when to use it, a sky (a, b, c from top to bottom, glow = two slow lights) and a drawing.
-// art = how strong the drawing is behind the text (1 if not given).
+// art = how strong the drawing is behind the text (1 if not given), artPhone = the same on a phone, if it is different there.
 // draw(g, W, H, t, e): g is a canvas context, t the time in seconds. Everything depends only on t, so nothing is stored between frames.
 const LOOKS=[
  {id:"storm",mood:"negative",name:"Storm",when:"Big attacks, crises, real storms",sky:["#10161e","#1b2531","#242d39","#33455b"],draw:storm},
@@ -27,6 +27,15 @@ const LOOKS=[
  {id:"petals",mood:"positive",name:"Petals",when:"Spring, culture, peace",sky:["#3a2334","#2e1f30","#221a28","#5f364d"],draw:petals},
  {id:"rising",mood:"positive",name:"Rising",when:"Markets and economy grow",sky:["#10281f","#122a24","#143329","#1f5a44"],draw:(g,W,H,t,e)=>bars(g,W,H,t,e,1)},
 ];
+// Special looks for special days: the poster art of posters.js, the same as in the posts for social media. Behind the text it stands low on the page, on a dark sky in the colour of the poster.
+const shade=(hex,light)=>{const v=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255),hi=Math.max(...v),lo=Math.min(...v);return "#"+v.map(x=>{const u=hi>lo?(x-lo)/(hi-lo)*2-1:0;return Math.round(255*light*(1+u*Math.min(.5,(hi-lo)*.9))).toString(16).padStart(2,"0")}).join("")};
+if(typeof POSTERS!=="undefined")for(const p of POSTERS)if(p.mood==="special"){
+ const sky=[.13,.17,.21,.27].map(l=>shade(p.bg,l)),paint=Object.assign(Object.create(p),{bg:sky[1],ink:"#cfc9bb",fg:p.fg==="#121212"?p.bg:p.fg}),day=Object.assign(Object.create(p),{bg:"#ffffff",ink:"#121212"}); // day: the poster's own colours, for a light page
+ const wide=["fire","boat","dark","money","health","sport","quake"].includes(p.id.slice(7)); // these fill the width of the page; the others stand on the right on a computer, beside the short lines of the day
+ LOOKS.push({id:p.id,mood:"special",name:p.name,when:p.when,sky,low:1,art:wide?.22:.36,artPhone:.2,draw(g,W,H,t,e){
+  const big=W>1100,h=H*(big&&!wide?.52:.5),w=wide?W:Math.min(W,h*1.5),k=w/1080,x=big&&!wide?Math.min(W/2+500,W)-w:(W-w)/2;
+  g.save();g.translate(x,H-h);g.beginPath();g.rect(-W,0,W*3,h);g.clip();g.scale(k,k);(e.light?day:paint).draw(g,1080,h/k,t,e);g.restore()}});
+}
 // The daily update names a look for a day. A day without one gets a random neutral look: always the same one for that date, and never the one from the day before.
 const NEUTRAL=LOOKS.filter(l=>l.mood==="neutral");
 const lookOf=(day,set)=>{const known=LOOKS.find(l=>l.id===set[day]);if(known)return known;const n=Math.round(Date.parse(day)/864e5),old=new Date((n-1)*864e5).toISOString().slice(0,10),i=n*7919%NEUTRAL.length;return set[old]===NEUTRAL[i].id?NEUTRAL[(i+1)%NEUTRAL.length]:NEUTRAL[i]};
