@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 SITE = "https://small-paper.com/"  # the only place with the address: change it here when the site moves
 HERE = Path(__file__).parent
 MAIN = [("world", "World"), ("ukraine", "Ukraine"), ("ai", "AI"), ("climate", "Climate")]
-LIMIT = 450  # the longest paragraph of a day, in characters; the same number is in template.html
+LIMIT = 400  # the longest paragraph of a day, in characters; the same number is in template.html
 HOME_TITLE = "World news today in simple words | Small Paper"
 HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated four times a day."
 ABOUT_TITLE = "About Small Paper: world news in simple words"
