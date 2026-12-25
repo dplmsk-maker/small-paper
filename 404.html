@@ -40,6 +40,9 @@ html:has(dialog[open]){overflow:hidden}
 #mail header{align-items:center;padding:0}
 #mail h2{margin:0;font-size:19px;font-weight:600}
 #mail p{margin:6px 0 0;color:var(--dim);font-size:16px}
+#form form{display:flex;gap:8px;margin:16px 0 8px}
+#form input,#form button{min-height:44px;border:1px solid var(--line);border-radius:22px;font:400 16px Inter,system-ui,sans-serif}
+#form input{flex:1;padding:0 16px;background:none;color:inherit}#form button{padding:0 18px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
 #shut{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 /* The page with all numbers, stats/. */
@@ -109,7 +112,7 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .more .line{color:var(--ink)}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;text-underline-offset:3px}
 .plain>p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
-.plain>.when{font-size:15px}.plain a{color:inherit;text-underline-offset:3px}
+.plain>.when{font-size:15px}.plain p a{color:inherit;text-underline-offset:3px}.plain .back{margin:-6px 0 14px;font-size:16px}.back a{display:inline-block;padding:10px 0}
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]:not(#tick){display:none!important}#tick[hidden]{visibility:hidden} /* the running line keeps its place while it loads */
 :focus-visible{outline:2px solid #326891;outline-offset:3px}

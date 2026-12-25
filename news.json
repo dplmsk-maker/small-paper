@@ -1,23 +1,23 @@
 {
  "stats": {
   "checked": "2026-12-25",
-  "at": "2026-12-25T16:27:00Z",
+  "at": "2026-12-25T17:46:00Z",
   "items": [
    {
     "group": "Crypto",
-    "value": "$49,402",
+    "value": "$49,327",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
     "move": "down",
-    "was": "$50,084"
+    "was": "$49,402"
    },
    {
     "group": "Crypto",
-    "value": "$1,575",
+    "value": "$1,568",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
     "move": "down",
-    "was": "$1,595"
+    "was": "$1,575"
    },
    {
     "group": "Crypto",
@@ -285,9 +285,9 @@
   "2026-11-28": "2026-12-25T15:45:00Z",
   "2026-11-27": "2026-12-25T15:45:00Z",
   "2026-11-26": "2026-12-25T15:45:00Z",
-  "2026-12-26": "2026-12-25T15:45:00Z",
+  "2026-12-26": "2026-12-25T17:46:00Z",
   "2026-12": "2026-12-25T16:16:00Z",
-  "2027-01": "2026-12-25T16:27:00Z",
+  "2027-01": "2026-12-25T17:46:00Z",
   "2026-11": "2026-12-25T16:27:00Z",
   "2026-10": "2026-12-25T16:27:00Z"
  },
@@ -4383,6 +4383,19 @@
  "tomorrow": {
   "day": "2026-12-26",
   "text": "The Christmas truce in Ukraine runs out at midnight, so fighting may start again, although Zelenskyy wants a longer pause. Talks go on about swapping 700 prisoners each. Serbia has a quiet day before it votes for a president on Sunday. Trump can sign the law on AI chips any day. Storms may hit Sydney and Canberra. And it is a big day for football and cricket.",
+  "picks": {
+   "video": {
+    "short": "SpaceX rocket launch, live",
+    "title": "A SpaceX rocket launch from California, expected at 19:18 UTC with live video",
+    "url": "https://starport.im/launches/falcon-9-block-5-starlink-group-15-21--3cdb9dee"
+   },
+   "release": {
+    "short": "Forbidden Fruits, film",
+    "title": "Forbidden Fruits, a horror comedy with Lili Reinhart, expected on Hulu in the US",
+    "by": "Hulu",
+    "url": "https://www.laughingplace.com/entertainment/foribidden-fruits-streaming-hulu/"
+   }
+  },
   "items": [
    {
     "n": 1,
@@ -5835,7 +5848,25 @@
    "head": "",
    "text": "Ukraine and Russia plan two short truces, at New Year and at Orthodox Christmas. The new US Congress starts work under the Democrats. Catherine Pollard becomes the first woman to lead the UN. Nigeria chooses its president on January 16, and world leaders meet in Davos two days later. El Niño reaches its peak and may bring floods and droughts. The big tech show CES opens on January 6.",
    "ahead": true,
-   "picks": {},
+   "picks": {
+    "video": {
+     "short": "Blood and Bone, trailer",
+     "title": "Children of Blood and Bone, trailer. The film is expected on January 15",
+     "by": "Paramount Pictures",
+     "url": "https://www.youtube.com/watch?v=HnWvg90lQt8"
+    },
+    "music": {
+     "short": "Teddy Swims, new album",
+     "title": "Teddy Swims, Perfect Man. The album Ugly is expected on January 22",
+     "url": "https://www.youtube.com/watch?v=plcTMgR3jDc"
+    },
+    "release": {
+     "short": "Metroid Ravenous, game",
+     "title": "Metroid Ravenous, a game for Nintendo Switch 2, expected on January 28",
+     "by": "Nintendo",
+     "url": "https://www.nintendo.com/store/products/metroid-ravenous-switch-2/"
+    }
+   },
    "items": [
     {
      "n": 1,

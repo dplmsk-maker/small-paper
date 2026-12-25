@@ -63,6 +63,9 @@ html:has(dialog[open]){overflow:hidden}
 #mail header{align-items:center;padding:0}
 #mail h2{margin:0;font-size:19px;font-weight:600}
 #mail p{margin:6px 0 0;color:var(--dim);font-size:16px}
+#form form{display:flex;gap:8px;margin:16px 0 8px}
+#form input,#form button{min-height:44px;border:1px solid var(--line);border-radius:22px;font:400 16px Inter,system-ui,sans-serif}
+#form input{flex:1;padding:0 16px;background:none;color:inherit}#form button{padding:0 18px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
 #shut{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 /* The page with all numbers, stats/. */
@@ -132,7 +135,7 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .more .line{color:var(--ink)}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;text-underline-offset:3px}
 .plain>p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
-.plain>.when{font-size:15px}.plain a{color:inherit;text-underline-offset:3px}
+.plain>.when{font-size:15px}.plain p a{color:inherit;text-underline-offset:3px}.plain .back{margin:-6px 0 14px;font-size:16px}.back a{display:inline-block;padding:10px 0}
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]:not(#tick){display:none!important}#tick[hidden]{visibility:hidden} /* the running line keeps its place while it loads */
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
@@ -371,6 +374,20 @@ const showStats=x=>{
   for(const i of[...mixed,...mixed]){const e=el("span",i.label[0].toUpperCase()+i.label.slice(1)+" ");e.append(el("b",i.value));if(i.move)e.append(move(i));run.append(e)}
   $("line").replaceChildren(run);$("tick").hidden=false};
 $("join").addEventListener("click",()=>$("mail").showModal());
+// The email field appears only when FORM has the number of a form at kit.com. Without it an address would be lost.
+const FORM="";
+if(FORM){
+  const f=el("form"),i=el("input"),b=el("button","Subscribe"),note=el("p","One email every morning. Unsubscribe any time. Kit stores your address.");
+  f.method="post";f.action=`https://app.kit.com/forms/${FORM}/subscriptions`;Object.assign(i,{type:"email",name:"email_address",required:true,placeholder:"Your email",autocomplete:"email"});i.setAttribute("aria-label","Your email");
+  note.setAttribute("role","status");f.append(i,b);$("form").replaceChildren(f,note);
+  f.addEventListener("submit",async e=>{
+    e.preventDefault();b.disabled=true;
+    try{
+      const r=await fetch(f.action,{method:"POST",headers:{Accept:"application/json","Content-Type":"application/json"},body:JSON.stringify({email_address:i.value})}),j=await r.json();
+      if(j.status==="quarantined"&&/^https:\/\//.test(j.url))location.href=j.url; // Kit wants to check that this is a person
+      else if(j.status==="success"){f.remove();note.textContent="Check your inbox and confirm."}
+      else throw new Error(j.status)}
+    catch{b.disabled=false;f.submit()}})} // the form opens Kit's own page
 $("shut").addEventListener("click",()=>$("mail").close());
 for(const d of[$("mail"),$("cal")])d.addEventListener("click",e=>{if(e.target===d){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
 // The calendar shows the days of one month or the months of one year. What has no page can't be chosen.
