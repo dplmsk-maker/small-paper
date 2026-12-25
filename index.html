@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Small Paper</title>
-<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, newest day on top. Tap a line for a plain explanation and links to the sources; older days are tucked away under Older news. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
+<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, newest day on top. Tap a line for a plain explanation and links to the sources; older days are tucked away under Older news. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with a one-paragraph overview and four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
 <meta name="description" content="The main world news, one short and simple line each.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
@@ -20,7 +20,8 @@ h1{font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0
 #stats b{display:block;color:var(--ink);font-weight:500;font-size:15px;font-variant-numeric:tabular-nums}
 #stats a:hover b{text-decoration:underline;text-underline-offset:3px}
 h2{font-size:17px;line-height:1.4;font-weight:600;margin:36px 0 8px}
-.top{border-block:1px solid var(--line);padding:6px 0;margin-bottom:6px}
+.sum{margin:0 0 16px;font-size:16px;line-height:1.55}
+.top{border-block:1px solid var(--line);padding:6px 0}
 .top summary b,.top details[open] summary b{font-weight:600}
 summary{display:grid;grid-template-columns:136px minmax(0,1fr);gap:0 12px;align-items:baseline;padding:7px 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
@@ -28,6 +29,14 @@ summary span{color:var(--dim);font-size:14px}
 summary b{font-weight:400;font-size:17px;line-height:1.45;overflow-wrap:anywhere}
 details[open] summary b{font-weight:500}
 summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.rest{display:grid;grid-template-columns:136px minmax(0,1fr);gap:0 12px;padding-top:6px}
+.rest h3{margin:0;padding:9px 0;color:var(--dim);font-size:14px;line-height:1.6;font-weight:400}
+.rest details+details{border-top:1px solid var(--line)}
+.rest summary{display:block;padding:9px 0}
+.rest summary b{display:block;font-size:16px}
+.rest .more{padding-left:0}
+.all{border:0;border-top:1px solid var(--line);width:100%;min-height:44px;padding:0;background:none;color:var(--dim);font:500 14px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
+.all:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .more{padding:0 0 6px 148px;color:var(--dim);font-size:15px}
 .more p{margin:0}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;font-size:14px;text-underline-offset:3px}
@@ -36,7 +45,7 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
-@media(max-width:600px){#stats div{grid-template-columns:repeat(2,minmax(0,1fr))}#stats h3{grid-column:1/-1;padding-bottom:0}#stats a,#stats p{padding:4px 0 6px}summary{grid-template-columns:88px minmax(0,1fr);padding:9px 0}summary b{font-size:16px}.more{padding-left:100px}.top summary{grid-template-columns:minmax(0,1fr)}.top .more{padding-left:0}}
+@media(max-width:600px){#stats div{grid-template-columns:repeat(2,minmax(0,1fr))}#stats h3{grid-column:1/-1;padding-bottom:0}#stats a,#stats p{padding:4px 0 6px}summary,.rest{grid-template-columns:minmax(0,1fr)}summary{padding:9px 0}summary b{font-size:16px}.more{padding-left:0}.rest h3{padding-bottom:0}}
 </style></head><body><main>
 <h1>Small Paper</h1>
 <div class="bar"><span id="today"></span><span id="when" role="status"></span></div>
@@ -48,9 +57,10 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 </main><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, why, links:[{name,url}]}
+// Days: {"2026-12-25":"<one paragraph about the whole day>"}
 // Stats: {checked:"2026-12-25", items:[{group:"World"|"War in Ukraine", value, label, url}]}
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
-const OPEN_DAYS=2,MAX=1000; // newest days shown at once; the rest sit behind "Older news"
+const OPEN_DAYS=2,MAX=1000,FIRST=6; // newest days shown at once; the rest sit behind "Older news". Each day lists its FIRST other stories, the rest sit behind "Show more"
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
 const long=d=>d.toLocaleDateString("en",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
@@ -66,21 +76,31 @@ const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(
   .sort((a,b)=>b.day.localeCompare(a.day)||b.at.localeCompare(a.at)||a.n-b.n);
 const story=(x,label)=>{
   const d=el("details"),s=el("summary"),m=el("div");m.className="more";d.dataset.id=x.day+x.line;
-  s.append(el("span",label||x.place),el("b",x.line));if(x.why)m.append(el("p",x.why));
+  if(label)s.append(el("span",label));s.append(el("b",x.line));if(x.why)m.append(el("p",x.why));
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
+const full=new Set; // days whose whole list is shown
 const section=([k,list])=>{const s=el("section");s.append(el("h2",dayName(k)));
+  if(str(days?.[k])){const p=el("p",str(days[k]));p.className="sum";s.append(p)}
   const top=el("div"),used=new Set;top.className="top";
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);top.append(story(x,name))}}
   if(used.size)s.append(top);
-  s.append(...list.filter(x=>!used.has(x)).map(x=>story(x)));
+  const rest=list.filter(x=>!used.has(x)).map(x=>story(x));
+  if(rest.length){
+    const box=el("div"),items=el("div"),extra=rest.length>FIRST+1?rest.slice(FIRST):[];box.className="rest";
+    items.append(...rest);
+    if(extra.length){
+      const b=el("button");b.type="button";b.className="all";
+      const set=o=>{extra.forEach(d=>d.hidden=!o);b.textContent=o?"Show less":`Show ${extra.length} more`;b.setAttribute("aria-expanded",o);o?full.add(k):full.delete(k)};
+      b.addEventListener("click",()=>set(!full.has(k)));set(full.has(k));items.append(b)}
+    box.append(el("h3",used.size?"Other news":"News"),items);s.append(box)}
   return s};
-let last="",stories=[];
+let last="",stories=[],days={};
 const head=()=>{$("today").textContent=long(new Date());$("when").textContent=last?ago(last):""};
 const show=raw=>{
-  stories=clean(raw);const days=new Map;
-  for(const x of stories)days.set(x.day,[...(days.get(x.day)||[]),x]);
-  const all=[...days],open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
+  stories=clean(raw);const byDay=new Map;
+  for(const x of stories)byDay.set(x.day,[...(byDay.get(x.day)||[]),x]);
+  const all=[...byDay],open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
   last=stories.reduce((a,x)=>x.at>a?x.at:a,"");
   $("recent").replaceChildren(...all.slice(0,OPEN_DAYS).map(section));
   $("archive").replaceChildren(...all.slice(OPEN_DAYS).map(section));
@@ -113,9 +133,10 @@ setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;show
     if(!db){clearTimeout(t);return fail()}
     db.collection("stories").orderBy("day","desc").limit(MAX).onSnapshot(
       q=>{if(q.metadata?.fromCache&&!q.docs.length)return;clearTimeout(t);show(q.docs.map(d=>d.data()))},()=>{clearTimeout(t);fail()});
+    db.doc("stats/days").onSnapshot(d=>{if(d.exists){days=d.data().days;if(stories.length)show(stories)}},()=>{});
     db.doc("stats/latest").onSnapshot(d=>{if(d.exists)showStats(d.data())},()=>{});
   }else{
-    const r=await fetch("news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();show(j.stories);showStats(j.stats);
+    const r=await fetch("news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();days=j.days;show(j.stories);showStats(j.stats);
   }
 })().catch(fail);
 }

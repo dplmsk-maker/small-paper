@@ -46,6 +46,10 @@
    }
   ]
  },
+ "days": {
+  "2026-12-25": "It is a tense Christmas Day. The holiday truce in Ukraine is mostly holding, but it ends tonight, and many homes have no heating or face power cuts. Iran says oil ships hit sea mines in the Strait of Hormuz, and the US denies it. Sudan says fighters crossed from Ethiopia to attack its army, and floods in South America are forcing many people from their homes. In Rome, the Pope said people must matter more than money and AI.",
+  "2026-12-24": "Christmas Eve brought more bad news than good. A landslide in Peru and a bomb at a funeral in Pakistan killed many people, and Russia and Ukraine blamed each other for breaking their truce. The US moved to keep its best AI chips from China, but said the trade deal between them will last until July. The UN warned that 2027 could be even hotter than 2026. There was some good news too: Kenya's Ebola outbreak is over, and people came back to Bethlehem for Christmas."
+ },
  "stories": [
   {
    "day": "2026-12-25",
@@ -317,7 +321,7 @@
    "n": 11,
    "group": "ukraine",
    "place": "Ukraine",
-   "line": "Three people are charged over money to protect power sites",
+   "line": "Ukraine charges three over money to protect power sites",
    "why": "Investigators say they planned to steal money meant to shield power sites near Kyiv from attacks. A court has not decided yet.",
    "links": [
     {
