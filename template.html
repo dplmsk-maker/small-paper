@@ -278,7 +278,7 @@ $("view").addEventListener("click",e=>{
   document.documentElement.removeAttribute("data-static"); // hold() locks the page again when nothing is unfolded
   requestAnimationFrame(()=>{
     now.getAnimations({subtree:true}).forEach(a=>a.effect.target!==now&&a.cancel());
-    scrollBy(0,Math.min(row.getBoundingClientRect().bottom-end,top(s)-Math.max(0,$("top").getBoundingClientRect().bottom)-10));hold();
+    scrollBy(0,Math.min(row.getBoundingClientRect().bottom-end,top(s)-Math.max(0,$("top").getBoundingClientRect().bottom)-10));hold();globalThis.tuckText?.();
     if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
     const text=row.open?s.nextElementSibling:null,from=was.get(s)-top(s);
     for(const x of parts()){

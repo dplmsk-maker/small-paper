@@ -49,9 +49,13 @@ globalThis.wearLook=(day,looks)=>{
 // The page has no solid colour any more, so text that slides under the logo or behind the lines of the day is faded out here.
 const tuck=()=>{
   lid.style.height=Math.max(0,top.getBoundingClientRect().bottom+14)+"px";lid.className=scrollY>3?"on":"";
+  // On an iPhone the page also shows above the logo, behind the floating address bar. So the text itself ends halfway up the header.
+  const box=top.getBoundingClientRect(),end=Math.max(0,(box.top+box.bottom)/2);
+  for(const e of document.querySelectorAll("#view,.plain"))e.style.clipPath=`inset(${Math.round(end-e.getBoundingClientRect().top)}px -100vw -100vh)`;
   for(const s of view.querySelectorAll(".sum")){
     const block=s.parentNode.querySelector(".block"),box=s.getBoundingClientRect(),slide=new DOMMatrix(getComputedStyle(s).transform).m42,cut=block?block.getBoundingClientRect().top-box.top+slide:1e4; // slide: the paragraph may still be on its way up or down
     s.style.webkitMaskImage=s.style.maskImage=cut<box.height-1?`linear-gradient(#000 ${cut-24}px,#0000 ${cut}px)`:""}};
+globalThis.tuckText=tuck;
 const loop=ms=>{if(still.matches)return;if(ms-last>31){last=ms;paint()}requestAnimationFrame(loop)}; // about 30 pictures a second; it rests while the page is hidden
 addEventListener("scroll",tuck,{passive:true});addEventListener("resize",()=>{size();tuck()});view.addEventListener("toggle",tuck,true);
 new MutationObserver(tuck).observe(view,{childList:true});document.fonts?.ready.then(tuck);
