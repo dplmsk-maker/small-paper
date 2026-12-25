@@ -13,14 +13,15 @@ from zoneinfo import ZoneInfo
 
 SITE = "https://dplmsk-maker.github.io/small-paper/"  # the only place with the address: change it here when the site moves
 HERE = Path(__file__).parent
-MAIN = [("world", "Main in the world"), ("ukraine", "Main in Ukraine"), ("ai", "Main on AI"), ("climate", "Main on Climate")]
+MAIN = [("world", "World"), ("ukraine", "Ukraine"), ("ai", "AI"), ("climate", "Climate")]
+LIMIT = 300  # the longest paragraph of a day, in characters; the same number is in template.html
 HOME_TITLE = "World news today in simple words | Small Paper"
 HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day."
 START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
 
 
 def story(x, label=""):
-    tag = "h2" if label else "h3"
+    tag = "h3" if label else "h4"
     head = f"<{tag}>" + (f"<span>{label}</span> " if label else "") + f"<b>{escape(x.get('short') or x['line'])}</b></{tag}>"
     more = f'<p class="line">{escape(x["line"])}</p>' if x.get("short") else ""
     more += f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
@@ -35,7 +36,14 @@ def section(day, stories, text, picks, ahead, at):
     """One day. at: when it last changed. picks: its video, music and release. ahead: the day has no news yet, only what is expected."""
     when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
     out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
-    out += f'<p class="sum">{escape(text)}</p>' if text else ""
+    out += f'<p class="sum">{escape(cut(text, LIMIT))}</p>' if text else ""
+    out += '<h2 class="part">Main of the day</h2>'
+    rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
+                   + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
+                   for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]
+                   if (x := picks.get(kind)) and x["url"].startswith("https://"))
+    if rows:
+        out += f'<div class="picks">{rows}</div>'
     for group, name in MAIN:
         x = next((x for x in stories if x["main"] and x["group"] == group), None)
         if x:
@@ -43,15 +51,9 @@ def section(day, stories, text, picks, ahead, at):
             out += story(x, name)
     rest = [x for x in stories if x not in used]
     if rest:
-        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h2><span>{"Also expected" if ahead else "Other news" if used else "News"}</span> '
-                f'<b>{len(rest)}{"" if ahead else " story" if len(rest) == 1 else " stories"}</b></h2></summary><div>'
+        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h3><span>{"Also" if ahead else "Other news" if used else "News"}</span> '
+                f'<b>{len(rest)}{" more" if ahead else " story" if len(rest) == 1 else " stories"}</b></h3></summary><div>'
                 + "".join(map(story, rest)) + "</div></details>")
-    rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
-                   + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
-                   for kind, name in [("video", "Video of the day"), ("music", "Music of the day"), ("release", "Release of the day")]
-                   if (x := picks.get(kind)) and x["url"].startswith("https://"))
-    if rows:
-        out += f'<div class="picks">{rows}</div>'
     return f"<section>{out}</section>"
 
 
@@ -60,14 +62,14 @@ def long_date(day, weekday=False):
     return f"{d:%A}, " * weekday + f"{d.day} {d:%B %Y}"
 
 
-def cut(text, size=155):
-    """The first whole sentences that fit into a search result."""
+def cut(text, size):
+    """The first whole sentences that fit into this many characters."""
     out = ""
-    for part in re.split(r"(?<=[.!?]) ", text):
-        if len(out) + len(part) >= size:
+    for part in re.findall(r".+?[.!?](?= |$)", text) or [text]:
+        if out and len(out) + 1 + len(part.strip()) > size:
             break
-        out += part + " "
-    return out.strip() or text[:size]
+        out += (" " if out else "") + part.strip()
+    return out
 
 
 def image(day=""):
@@ -117,7 +119,7 @@ def main():
         way = "./" if home else "../"
         words = news.get("seo", {}).get(day, {})
         title = ("What to expect on " if day == ahead else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
-        about = words.get("text") or cut(texts.get(day) or days[day][0]["line"])
+        about = words.get("text") or cut(texts.get(day) or days[day][0]["line"], 155)
         url = f"{SITE}{day}/"
         if home:
             title, about, url = HOME_TITLE, HOME_TEXT, SITE
