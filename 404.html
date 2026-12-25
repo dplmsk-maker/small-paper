@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Page not found | Small Paper</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#121212,#ededed);--dim:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e8e8e8,#2c2c2c);--text:18px;--rows:16.5px;--edge:clamp(20px,3vw,34px)} /* --text: the size of the description; --rows: of the lines under it; --edge: the space above the logo */
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,dialog,dialog *{touch-action:pan-x pan-y} /* no zoom from taps or pinching on phones */
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:0 clamp(20px,4vw,32px) 24px;overflow-x:clip;touch-action:pan-y}
+/* The logo and the running line stay at the top (on a computer also the day), and the page passes under them. */
+html{scroll-padding-top:235px}
+#top{position:sticky;top:0;z-index:2;padding-top:var(--edge);background:var(--bg)}
+#top::after{content:"";position:absolute;inset:100% 0 auto;height:14px;background:linear-gradient(var(--bg),#0000);pointer-events:none}
+.logo,#title{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0;white-space:nowrap}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:26px}
+.logo a{color:inherit;text-decoration:none}
+.links{display:flex;margin:-10px -12px -10px 0}
+#stats,#about{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:var(--dim);font:400 16px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+@media(hover:hover){#stats:hover,#about:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}}
+#tick{display:flex;align-items:center;width:100%;height:44px;padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
+#tick b,#board b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+#line{flex:1;overflow:hidden;white-space:nowrap}
+#line div{display:inline-flex;animation:run var(--time) linear infinite}
+#line span{padding-right:30px}
+@keyframes run{to{transform:translateX(-50%)}}
+#tick:focus-visible #line div{animation-play-state:paused}
+@media(hover:hover){#tick:hover{color:var(--ink)}#tick:hover #line div{animation-play-state:paused}}
+@media(prefers-reduced-motion:reduce){#line div{animation:none}}
+#board{width:min(820px,100% - 32px);max-width:none;max-height:min(86vh,900px);padding:20px 28px 28px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+#board::backdrop{background:#0008}
+html:has(dialog[open]){overflow:hidden}
+#board header{align-items:center;padding:0}
+#asof{margin:0;color:var(--dim);font-size:14.5px}
+#shut{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#all{columns:2;column-gap:44px}
+#all section{break-inside:avoid;padding-top:18px}
+#all h3{margin:0 0 4px;font-size:16px;font-weight:600}
+#all a,#all p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
+#all b{flex:none}
+.move{display:inline-block;width:1em;margin-left:.15em;font-style:normal;font-weight:500;text-align:center}
+#line .move{color:var(--ink)}
+#all span::first-letter{text-transform:uppercase}
+@media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
+#days{display:flex;align-items:center;justify-content:center;gap:4px;padding:30px 0 4px;background:var(--bg)}
+#days p,#month{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
+#days p{display:flex;flex-direction:column;align-items:center}
+#swap{display:block;padding:0 14px 8px;margin-top:-4px;color:var(--dim);font-size:15px;font-weight:400;text-underline-offset:3px}
+@media(hover:hover){#swap:hover{color:var(--ink)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#days>button,#cal header button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
+#pick{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:none;color:inherit;font:inherit;cursor:pointer}
+@media(hover:hover){#days button:hover,#cal header button:hover{background:var(--line)}}
+#days [aria-disabled=true],#cal header [aria-disabled=true]{opacity:.2;cursor:default;background:none}
+#cal{width:min(352px,100% - 32px);max-width:none;margin:var(--top,20vh) auto auto;padding:12px 16px 16px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+#cal::backdrop{background:#0004}
+#cal header{align-items:center;padding:0 0 4px}
+#month{font-size:17px}
+#grid{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;align-content:start;min-height:294px;font-size:16px;font-variant-numeric:tabular-nums}
+#grid>*{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--dim);font:inherit;text-decoration:none}
+#grid i{height:30px;font-size:13px;font-style:normal}
+#grid s{opacity:.45;text-decoration:none}
+#grid a,#grid button{color:var(--ink);font-weight:500;cursor:pointer}
+@media(hover:hover){#grid a:hover,#grid button:hover{background:var(--line)}}
+#grid.month{grid-template-columns:repeat(3,1fr);align-content:center;gap:12px 0}
+#grid.month>*{width:100%;border-radius:22px}
+#scale{display:flex;gap:4px;margin-top:10px;padding:3px;border-radius:22px;background:var(--line)}
+#scale button{flex:1;min-height:38px;border:0;border-radius:19px;background:none;color:var(--dim);font:500 15px Inter,system-ui,sans-serif;cursor:pointer}
+#scale [aria-pressed=true]{background:var(--bg);color:var(--ink)}
+#grid [aria-current]{background:var(--ink)!important;color:var(--bg)}
+#view{position:relative;margin-top:14px}
+#view.moving{overflow-y:clip}
+#view .out{position:absolute;inset:0 0 auto}
+.sum{margin:0 0 34px;font-size:var(--text);line-height:1.55}
+h1{margin:0 0 6px;font-size:22px;line-height:1.35;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+.when{margin:0 0 8px;line-height:1.3;color:var(--dim);font-size:15px}
+summary{display:grid;line-height:1.45;grid-template-columns:108px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:10px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary h3,summary h4{display:contents;font:inherit}
+summary span{color:var(--dim);white-space:nowrap}
+summary b{font-weight:400;line-height:1.45;overflow-wrap:anywhere}
+.block{font-size:var(--rows)}
+.block>details{border-top:1px solid var(--line)}
+.pick>summary b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.block>details>summary::after{content:"+";color:var(--dim);line-height:1}
+.block>details[open]>summary::after{content:"\2013"}
+@media(hover:hover){summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+.rest>div{margin-left:120px;padding-bottom:8px}
+.rest div summary{grid-template-columns:minmax(0,1fr) auto}
+.rest div summary::after{content:"+";color:var(--dim);line-height:1}
+.rest div [open]>summary::after{content:"\2013"}
+.rest div details{border-top:1px solid var(--line)}
+.rest .more{padding-left:0}
+.more{padding-left:0}
+.all{border:0;border-top:1px solid var(--line);width:100%;min-height:44px;padding:0;background:none;color:var(--dim);font:500 16px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
+.all:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.more{padding:0 0 8px 120px;color:var(--dim)}
+.more p{margin:0}
+.more .line{color:var(--ink)}
+.more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;text-underline-offset:3px}
+.plain p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
+#msg{margin:40px 0;color:var(--dim)}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #326891;outline-offset:3px}
+@media(max-width:920px){.rest>div{margin-left:0}}
+/* On a phone everything is a little smaller, so that a whole day fits on one screen. */
+@media(max-width:600px){:root{--text:15.5px;--rows:14.5px;--edge:16px}html{scroll-padding:116px 0 82px}main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+header{padding-bottom:18px}.logo,#title{font-size:22px}#stats,#about{font-size:15px;padding:0 10px}.links{margin-right:-10px}.when{margin-bottom:6px;font-size:13.5px}h1{margin-bottom:4px;font-size:min(18px,4.65vw)}
+#tick{height:42px;font-size:14.5px}
+#days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+/* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
+#view{flex:1;display:flex;margin-top:24px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}#days p{font-size:17px}#pick{min-height:32px}#swap{margin:0;padding:0 14px 7px;font-size:14px}
+.sum{margin-bottom:auto;padding-bottom:16px;line-height:1.5}
+/* A paragraph that is too long runs behind the lines, which stay at the bottom, and comes out when the page is scrolled. With a line unfolded everything stands in its normal place. */
+.block{padding-top:10px;background:var(--bg)}.block:not(:has(details[open])){position:sticky;bottom:calc(64px + env(safe-area-inset-bottom))}.block:not(:has(details[open]))::before{content:"";position:absolute;inset:-24px 0 100%;background:linear-gradient(#0000,var(--bg));pointer-events:none}
+summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
+.more{padding-left:0}
+#cal{width:100%;margin:auto 0 0;padding:12px 12px calc(16px + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:18px 18px 0 0}#grid{min-height:300px}
+#board{width:100%;height:100%;max-height:none;margin:0;padding:10px 20px 28px;border:0;border-radius:0}#all{columns:1}}
+/* On a low screen the lines stand a little closer, so that the day still fits. */
+@media(max-width:600px) and (max-height:710px){:root{--text:15px;--rows:14px}.sum{padding-bottom:12px}summary{padding:5px 0}}
+@media(min-width:601px) and (max-height:800px){main{padding-bottom:8px}#days{padding:20px 0 0}.sum{margin-bottom:18px}summary{padding:4px 0}}
+@media(max-height:480px){#top{position:static}html{scroll-padding-top:0}}
+</style><link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head><body><main>
+<div id="top"><header><p class="logo"><a href="/">Small Paper</a></p><div class="links"><a id="about" href="/about/">About</a></div></header></div>
+<div id="view"><section class="plain"><h1>This page does not exist</h1><p>The address may be wrong, or the day has no news here.</p><p><a href="/" style="color:inherit;text-underline-offset:3px">Read today's news</a></p></section></div>
+</main></body></html>

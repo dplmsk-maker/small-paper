@@ -7,6 +7,7 @@ Website: https://small-paper.com/
 - `template.html`: the design and the code of the page. Change this one.
 - `news.json`: the news, the video, music and release of each day, what is expected tomorrow, and the numbers in the running line.
 - `build.py`: makes the home page (`index.html`), a folder for each month with the pages of its days inside, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
+  It also makes `about/` (the words are at the top of `build.py`) and `404.html`, the page for unknown addresses.
 - `cards.py`: draws the preview image of each day (shown when a link is shared) and the icons, with the font in `fonts/`. Run it before `build.py`. It needs Pillow (`pip install pillow`).
 
 Don't edit `index.html` or the folders of days and months by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.

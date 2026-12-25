@@ -18,6 +18,11 @@ MAIN = [("world", "World"), ("ukraine", "Ukraine"), ("ai", "AI"), ("climate", "C
 LIMIT = 450  # the longest paragraph of a day, in characters; the same number is in template.html
 HOME_TITLE = "World news today in simple words | Small Paper"
 HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day."
+ABOUT_TITLE = "About Small Paper: world news in simple words"
+ABOUT_TEXT = "Small Paper tells the main world news in simple words, twice a day. How the site works, who writes the stories and where the facts come from."
+ABOUT = ["Small Paper tells the main world news in simple words. Each day has one short paragraph and a few stories about the world, Ukraine, AI and climate, with a video, a song and something new to watch or play.",
+         "The news is updated twice a day, in the morning and in the evening, Madrid time.",
+         "AI collects and writes the stories from published articles. Every story links to its sources, so you can read more and check the facts. AI can make mistakes."]
 START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
 
 
@@ -119,7 +124,7 @@ def schema(day, title, head, about, url, published, modified, soon, month):
         graph = [
             {"@type": "Article" if soon or is_month(day) else "NewsArticle", "@id": url + "#article", "headline": head or title, "description": about, "image": [image(day)],
              "datePublished": published, "dateModified": modified, "inLanguage": "en", "isAccessibleForFree": True, "mainEntityOfPage": url,
-             "author": {"@type": "Organization", "name": "Small Paper", "url": SITE}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
+             "author": {"@type": "Organization", "name": "Small Paper", "url": SITE + "about/"}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Small Paper", "item": SITE},
                 *([] if is_month(day) or not month else [{"@type": "ListItem", "position": 2, "name": long_date(day[:7]), "item": f"{SITE}{folder(day[:7])}/"}]),
@@ -127,6 +132,16 @@ def schema(day, title, head, about, url, published, modified, soon, month):
             website, maker]
     text = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
     return f'<script type="application/ld+json">{text}</script>\n'
+
+
+def plain(template, title, meta, head, rows, way):
+    """A page without news: the look comes from template.html, the script stays out."""
+    top = template[:template.index("</head>")]
+    top = re.sub(r'<meta name="(claude:search|robots|description)".*?>\n', "", top).replace("<title>Small Paper</title>\n", f"<title>{escape(title)}</title>\n{meta}")
+    icons = f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n'
+    return (f'{top}{icons}</head><body><main>\n<div id="top"><header><p class="logo"><a href="{way}">Small Paper</a></p>'
+            f'<div class="links"><a id="about" href="{way}about/">About</a></div></header></div>\n'
+            f'<div id="view"><section class="plain"><h1>{escape(head)}</h1>{"".join(f"<p>{x}</p>" for x in rows)}</section></div>\n</main></body></html>\n')
 
 
 def moved(old, url):
@@ -202,7 +217,8 @@ def main():
         html = template
         for old, new in [
             ('<html lang="en">', f'<html lang="en" data-root="{way}"' + ("" if home else f' data-day="{day}" data-home="{escape(HOME_TITLE)}"') + ">"),
-            ("<title>Small Paper</title>\n", meta),
+            ('<title>Small Paper</title>\n<meta name="robots" content="noindex">\n', meta),
+            ('<a id="about" href="about/">', f'<a id="about" href="{way}about/">'),
             ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
@@ -225,10 +241,24 @@ def main():
     for year in {d[:4] for d in order}:  # /2026/ opens the newest month of that year
         k = next((k for k in months if k <= now and k.startswith(year)), next(d for d in order if d.startswith(year)))
         moved(year, f"{SITE}{folder(k)}/")
+    url = SITE + "about/"
+    graph = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "AboutPage", "@id": url, "url": url, "name": ABOUT_TITLE, "description": ABOUT_TEXT, "inLanguage": "en", "isPartOf": {"@id": SITE + "#website"}},
+        {"@type": "WebSite", "@id": SITE + "#website", "name": "Small Paper", "url": SITE, "publisher": {"@id": SITE + "#organization"}},
+        {"@type": "Organization", "@id": SITE + "#organization", "name": "Small Paper", "url": SITE, "logo": SITE + "icon-512.png"}]})
+    meta = (f'<meta name="description" content="{escape(ABOUT_TEXT)}">\n<link rel="canonical" href="{url}">\n<meta name="robots" content="index,follow">\n'
+            + "".join(f'<meta property="og:{k}" content="{escape(v)}">\n' for k, v in [("site_name", "Small Paper"), ("type", "website"), ("title", ABOUT_TITLE),
+                      ("description", ABOUT_TEXT), ("url", url), ("image", image())])
+            + f'<meta name="twitter:card" content="summary_large_image">\n<script type="application/ld+json">{graph}</script>\n')
+    (HERE / "about").mkdir(exist_ok=True)
+    (HERE / "about" / "index.html").write_text(plain(template, ABOUT_TITLE, meta, "About Small Paper", [escape(x) for x in ABOUT], "../"))
+    # GitHub Pages shows 404.html for every unknown address, at any depth, so its links start at the root.
+    (HERE / "404.html").write_text(plain(template, "Page not found | Small Paper", '<meta name="robots" content="noindex">\n', "This page does not exist",
+                                         ['The address may be wrong, or the day has no news here.', '<a href="/" style="color:inherit;text-underline-offset:3px">Read today\'s news</a>'], "/"))
     urls = [(SITE, changed[newest])] + [(f"{SITE}{folder(d)}/", changed[d]) for d in [*order, *months]]
     (HERE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc><lastmod>{at}</lastmod></url>\n" for u, at in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{u}</loc><lastmod>{at}</lastmod></url>\n" for u, at in urls) + f"<url><loc>{url}</loc></url>\n" + "</urlset>\n")
     (HERE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
     (HERE / "site.webmanifest").write_text(json.dumps({
         "name": "Small Paper", "short_name": "Small Paper", "description": HOME_TEXT, "lang": "en", "start_url": "./", "display": "browser",
