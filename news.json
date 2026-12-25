@@ -1,23 +1,23 @@
 {
  "stats": {
   "checked": "2026-12-25",
-  "at": "2026-12-25T17:46:00Z",
+  "at": "2026-12-25T18:45:00Z",
   "items": [
    {
     "group": "Crypto",
-    "value": "$49,327",
+    "value": "$49,432",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "down",
-    "was": "$49,402"
+    "move": "up",
+    "was": "$49,327"
    },
    {
     "group": "Crypto",
-    "value": "$1,568",
+    "value": "$1,576",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "down",
-    "was": "$1,575"
+    "move": "up",
+    "was": "$1,568"
    },
    {
     "group": "Crypto",
@@ -220,10 +220,10 @@
   "2026-12-22": "UN picks a stand-in leader",
   "2026-12-23": "Russia hits Ukraine before the truce",
   "2026-12-24": "Landslide in Peru kills at least 64",
-  "2026-12-25": "Ukraine's Christmas truce mostly holds"
+  "2026-12-25": "Attacks shake Ukraine's truce"
  },
  "days": {
-  "2026-12-25": "A tense Christmas. Ukraine's truce mostly holds, but it ends tonight. The two sides discuss swapping 700 prisoners each, while 2,100 buildings in Kyiv have no heating. Iran says oil ships hit mines in the Strait of Hormuz; the US denies it. El Niño floods force more than 200,000 people in Paraguay from home. The Pope puts people before money and AI.",
+  "2026-12-25": "A sad Christmas. In Nigeria, 19 people die in a crush at a charity event. Ukraine's truce ends tonight, and drones hurt three people near Kherson. Finland says it probably shot down a Russian missile. Iran says oil ships hit mines; the US denies it. El Niño floods force 200,000 people in Paraguay from home. The Pope puts people before money and AI.",
   "2026-12-24": "A hard day. Russia and Ukraine blame each other for breaking their truce. A landslide in Peru kills at least 64 people, and a bomb in Pakistan 27. Trump says he will sign a law to keep AI chips from China. Hackers use AI against 51 US offices. The UN warns that 2027 could be hotter than 2026. Good news: a woman will lead the UN for the first time.",
   "2026-12-23": "A hard day before the truce. Russia fires 76 missiles and over 240 drones at Ukraine and kills 17 people. In Nigeria, gunmen kill 24 people and take 40 more. El Niño floods hit four countries: 34 miners are trapped and over 200,000 people have left home. Pakistan and Afghanistan trade strikes. A report says Nvidia chips were found in Iranian drones.",
   "2026-12-22": "A day of slow progress. After 11 failed votes, the UN picks Catherine Pollard of Guyana as a stand-in leader. Ukraine says it took back 100 sq km in the east. The US Congress votes to limit AI chips for China. Pacific islands run short of water. A bus crash near Dubai kills 12 workers. In Egypt, a tomb linked to the family of Ramses II is found.",
@@ -255,7 +255,7 @@
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules."
  },
  "updated": {
-  "2026-12-25": "2026-12-25T18:19:00Z",
+  "2026-12-25": "2026-12-25T18:45:00Z",
   "2026-12-24": "2026-12-25T18:19:00Z",
   "2026-12-23": "2026-12-25T18:19:00Z",
   "2026-12-22": "2026-12-25T18:19:00Z",
@@ -285,8 +285,8 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-25T18:19:00Z",
-  "2026-12": "2026-12-25T18:19:00Z",
+  "2026-12-26": "2026-12-25T18:45:00Z",
+  "2026-12": "2026-12-25T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z"
@@ -294,24 +294,122 @@
  "stories": [
   {
    "day": "2026-12-25",
+   "at": "2026-12-25T18:45:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "19 die in Nigeria crush",
+   "line": "A crush at a charity event in Nigeria killed 19 people",
+   "why": "People in Calabar had heard that rice would be given out for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T18:45:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Finland: it was a missile",
+   "line": "Finland says it probably shot down a Russian missile",
+   "why": "It flew over Finland for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at his country, but Russia's ambassador has to explain.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T18:45:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Japan's record army budget",
+   "line": "Japan plans its biggest defence budget ever",
+   "why": "It is worth about 77 billion euros, almost 50% more than this year. Japan worries about China's ships in the Pacific.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T18:45:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Air strike on a Yemen port",
+   "line": "An air strike hit a fuel port in Yemen and killed two",
+   "why": "The Houthis, who control the port, say this and blame Saudi Arabia, which has not answered. Near the city of Taiz more than 4,000 families fled in one day.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T18:45:00Z",
+   "n": 5,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "Hackers hit Korea's customs",
+   "line": "Hackers may have data of 860,000 travellers to South Korea",
+   "why": "Names, birth dates and parts of passport numbers may be out. The customs service suspects that the attackers used AI, but has not said why.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T18:45:00Z",
+   "n": 6,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "China warns about chip law",
+   "line": "China warns the US that a law on AI chips will cause chaos",
+   "why": "It says the law would hurt companies and supplies around the world. Trump has promised to sign it.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
    "at": "2026-12-25T11:14:00Z",
    "n": 1,
    "place": "Ukraine",
-   "line": "The Christmas truce is mostly holding despite some attacks",
-   "why": "The 48-hour pause ends tonight. Ukraine wants to make it longer, but Russia says this was never discussed.",
+   "line": "The Christmas truce in Ukraine ends tonight after attacks",
+   "why": "Ukrainian officials say Russian drones hurt three people near Kherson during the pause. Ukraine wants to make it longer, but Russia says this was never discussed.",
    "links": [
     {
-     "name": "TheJournal.ie",
-     "url": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/"
-    },
-    {
-     "name": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/"
     }
    ],
    "group": "ukraine",
    "main": true,
-   "short": "Truce mostly holding"
+   "short": "Truce shaken by attacks"
   },
   {
    "day": "2026-12-25",
@@ -592,7 +690,7 @@
    "at": "2026-12-25T11:43:00Z",
    "n": 5,
    "group": "world",
-   "main": true,
+   "main": false,
    "place": "Iran",
    "line": "Iran says oil ships hit sea mines, but the US denies it",
    "why": "It happened in the Strait of Hormuz, a narrow sea route for oil. Iran and the US are at war, and nobody has confirmed how many ships were hit.",
@@ -4472,7 +4570,7 @@
  },
  "tomorrow": {
   "day": "2026-12-26",
-  "text": "The Christmas truce in Ukraine runs out at midnight, so fighting may start again, though Zelenskyy wants more time. Talks go on about swapping 700 prisoners each. Serbia has a quiet day before it votes for a president on Sunday. Trump can sign the law on AI chips any day. Storms may hit Sydney and Canberra. And it is a big day for football and cricket.",
+  "text": "The Christmas truce in Ukraine is over, so fighting may start again. Zelenskyy wants more time. Talks go on about swapping 700 prisoners each. Serbia has a quiet day before it votes for a president on Sunday. Trump can sign the law on AI chips any day. Storms may hit Sydney. And it is a big day for football and cricket.",
   "picks": {
    "video": {
     "short": "SpaceX rocket launch, live",
@@ -4748,8 +4846,8 @@
    "text": "A landslide in Peru kills at least 64 people, both sides say the Ukraine truce is broken, and a woman will lead the UN. The day in simple words."
   },
   "2026-12-25": {
-   "topics": "Ukraine truce, El Niño floods",
-   "text": "Ukraine's Christmas truce mostly holds, Iran says ships hit mines near Hormuz, and El Niño floods hit Paraguay. The day's news in simple words."
+   "topics": "Nigeria crush, Ukraine truce",
+   "text": "A crush in Nigeria kills 19, attacks shake Ukraine's Christmas truce, and Finland says it probably shot down a Russian missile. The day in simple words."
   },
   "2026-12-26": {
    "topics": "Ukraine truce ends, storms, sport",
@@ -4823,6 +4921,38 @@
      "n": 2,
      "group": "world",
      "main": false,
+     "place": "",
+     "short": "Crush in Nigeria kills 19",
+     "line": "A crush at a charity event in Nigeria killed 19 people",
+     "why": "People in Calabar had heard that rice would be given out for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
+      }
+     ],
+     "from": "2026-12-25"
+    },
+    {
+     "n": 3,
+     "group": "ukraine",
+     "main": false,
+     "place": "",
+     "short": "Finland: it was a missile",
+     "line": "Finland says it probably shot down a Russian missile",
+     "why": "It flew over Finland for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at his country, but Russia's ambassador has to explain.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      }
+     ],
+     "from": "2026-12-25"
+    },
+    {
+     "n": 4,
+     "group": "world",
+     "main": false,
      "place": "Peru",
      "short": "Peru landslide: 64 dead",
      "line": "A landslide in Peru has killed at least 64 people",
@@ -4840,7 +4970,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 3,
+     "n": 5,
      "group": "world",
      "main": false,
      "place": "United Nations",
@@ -4856,7 +4986,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 4,
+     "n": 6,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -4876,7 +5006,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 5,
+     "n": 7,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -4892,7 +5022,7 @@
      "from": "2026-12-22"
     },
     {
-     "n": 6,
+     "n": 8,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -4908,7 +5038,7 @@
      "from": "2026-12-21"
     },
     {
-     "n": 7,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "Sudan",
@@ -4924,7 +5054,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 8,
+     "n": 10,
      "group": "world",
      "main": false,
      "place": "India",
@@ -4940,7 +5070,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 9,
+     "n": 11,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -4956,7 +5086,7 @@
      "from": "2026-12-18"
     },
     {
-     "n": 10,
+     "n": 12,
      "group": "ukraine",
      "main": false,
      "place": "Belgium",
@@ -4972,7 +5102,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 11,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "Philippines",
@@ -4988,7 +5118,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 12,
+     "n": 14,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -5004,7 +5134,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 13,
+     "n": 15,
      "group": "ukraine",
      "main": true,
      "place": "Russia",
@@ -5020,7 +5150,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 14,
+     "n": 16,
      "group": "world",
      "main": false,
      "place": "China",
@@ -5036,7 +5166,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 15,
+     "n": 17,
      "group": "world",
      "main": false,
      "place": "Serbia",
@@ -5052,7 +5182,7 @@
      "from": "2026-12-12"
     },
     {
-     "n": 16,
+     "n": 18,
      "group": "world",
      "main": true,
      "place": "Israel",
@@ -5068,7 +5198,7 @@
      "from": "2026-12-11"
     },
     {
-     "n": 17,
+     "n": 19,
      "group": "world",
      "main": false,
      "place": "DR Congo",
@@ -5084,7 +5214,7 @@
      "from": "2026-12-10"
     },
     {
-     "n": 18,
+     "n": 20,
      "group": "climate",
      "main": false,
      "place": "World",
@@ -5100,7 +5230,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 19,
+     "n": 21,
      "group": "world",
      "main": false,
      "place": "Saudi Arabia",
@@ -5116,7 +5246,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 20,
+     "n": 22,
      "group": "world",
      "main": false,
      "place": "United Kingdom",
@@ -5132,7 +5262,7 @@
      "from": "2026-12-08"
     },
     {
-     "n": 21,
+     "n": 23,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -5148,7 +5278,7 @@
      "from": "2026-12-07"
     },
     {
-     "n": 22,
+     "n": 24,
      "group": "world",
      "main": false,
      "place": "Indonesia",
@@ -5164,7 +5294,7 @@
      "from": "2026-12-04"
     },
     {
-     "n": 23,
+     "n": 25,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -5180,7 +5310,7 @@
      "from": "2026-12-03"
     },
     {
-     "n": 24,
+     "n": 26,
      "group": "world",
      "main": false,
      "place": "United States",
@@ -5196,7 +5326,7 @@
      "from": "2026-12-02"
     },
     {
-     "n": 25,
+     "n": 27,
      "group": "world",
      "main": false,
      "place": "Mauritania",
@@ -6220,12 +6350,12 @@
   "2026-12-26": {
    "short": "Will the truce be longer?",
    "q": "Will the Christmas truce in Ukraine be made longer?",
-   "a": "Nobody knows yet. The 48-hour pause runs out at midnight. Zelenskyy wants a longer one, while Russia says this was never discussed. The next pause is planned for December 31. Talks about swapping 700 prisoners on each side also go on, but no date is set."
+   "a": "Nobody knows yet. The 48-hour pause runs out late on December 25. Zelenskyy wants a longer one, while Russia says this was never discussed. The next pause is planned for December 31. Talks about swapping 700 prisoners on each side also go on, but no date is set."
   },
   "2026-12-25": {
-   "short": "Is the Ukraine truce holding?",
-   "q": "Is the Christmas truce in Ukraine holding?",
-   "a": "Mostly, yes. The 48-hour pause has seen some attacks, and each side blames the other. It ends tonight. Ukraine wants to make it longer, but Russia says this was never discussed. Two more short pauses are planned, for New Year and Orthodox Christmas, and the two sides are still talking about swapping 700 prisoners each."
+   "short": "Did the Ukraine truce hold?",
+   "q": "Did the Christmas truce in Ukraine hold?",
+   "a": "Only partly. The 48-hour pause ends tonight, and both sides have blamed each other for breaking it. On Christmas Day Russian drones hurt three people near Kherson, Ukrainian officials say. Ukraine wants to make the truce longer, but Russia says this was never discussed. Two more short pauses are planned, for New Year and Orthodox Christmas."
   },
   "2026-12-24": {
    "short": "Who is Catherine Pollard?",
