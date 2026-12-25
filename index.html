@@ -3,16 +3,16 @@
 <title>Small Paper</title>
 <meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A running line of numbers on top, like on TV, opens a view with all numbers by topic: crypto, economy, AI, climate, the war in Ukraine and people. Each day opens with a one-paragraph overview and four very short lines that unfold: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
 <meta name="description" content="The main world news, one short and simple line each.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#121212,#ededed);--dim:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e8e8e8,#2c2c2c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
-main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 64px}
+main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 32px}
 h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
-header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:12px}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:22px}
 h1{white-space:nowrap}
 #when{color:var(--dim);font-size:16px;text-align:right}
 #tick{display:flex;align-items:center;gap:12px;width:100%;height:44px;padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
@@ -38,7 +38,7 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #all b{flex:none}
 #all span::first-letter{text-transform:uppercase}
 @media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
-#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:10px 0 4px;padding:4px 0;background:var(--bg)}
+#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:26px 0 16px;padding:4px 0;background:var(--bg)}
 h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
 @media(hover:hover){#days button:hover{background:var(--line)}}
@@ -46,7 +46,7 @@ h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-
 #view{position:relative}
 #view.moving{overflow:clip}
 #view .out{position:absolute;inset:0 0 auto}
-.sum{margin:0 0 16px;font-size:18px;line-height:1.55}
+.sum{margin:0 0 30px;font-size:18px;line-height:1.55}
 summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:9px 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary span{color:var(--dim);font-size:16px}
@@ -57,7 +57,9 @@ summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere
 .main>summary b{font-weight:600}
 @media(hover:hover){summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
 .rest>div{margin-left:164px;padding-bottom:8px}
-.rest div summary{display:block}
+.rest div summary{grid-template-columns:minmax(0,1fr) auto}
+.rest div summary::after{content:"+";color:var(--dim);line-height:1}
+.rest div [open]>summary::after{content:"\2013"}
 .rest div details{border-top:1px solid var(--line)}
 .rest div details[open] summary b{font-weight:500}
 .rest .more{padding-left:0}
@@ -73,11 +75,12 @@ summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
-@media(max-width:600px){main{padding-top:14px}
-header{padding-bottom:8px}h1{font-size:22px}#when{font-size:14px}
+@media(max-width:600px){main{padding-top:18px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+header{padding-bottom:14px}h1{font-size:22px}#when{font-size:14px}
 #tick{height:40px;font-size:14.5px}
-#days{margin:4px 0 0;padding:2px 0}h2{font-size:17px}
-.sum{margin-bottom:12px;font-size:15px;line-height:1.5}
+#days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+#view{margin-top:20px}h2{font-size:17px}
+.sum{margin-bottom:20px;font-size:15px;line-height:1.5}
 summary{grid-template-columns:122px minmax(0,1fr) auto;gap:0 8px;padding:8px 0}
 summary span{font-size:14px}summary b{font-size:15.5px}
 .more{padding-left:0;font-size:15px}.more a{font-size:15px}
@@ -99,7 +102,7 @@ summary span{font-size:14px}summary b{font-size:15.5px}
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
-// short: the main stories in a few words, for the folded view.
+// short: the story in a few words. The page shows it until the reader opens the story.
 // Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url}]}. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
 const MAX=1000; // stories loaded
@@ -117,8 +120,9 @@ const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(
   .sort((a,b)=>b.day.localeCompare(a.day)||b.at.localeCompare(a.at)||a.n-b.n);
 const story=(x,label)=>{
   const d=el("details"),s=el("summary"),m=el("div");m.className="more";d.dataset.id=x.day+x.line;
-  if(label){d.className="main";s.append(el("span",label));if(x.short){const p=el("p",x.line);p.className="line";m.append(p)}}
-  s.append(el("b",label&&x.short||x.line));if(x.why)m.append(el("p",x.why));
+  if(label){d.className="main";s.append(el("span",label))}
+  if(x.short){const p=el("p",x.line);p.className="line";m.append(p)}
+  s.append(el("b",x.short||x.line));if(x.why)m.append(el("p",x.why));
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
 const section=([k,list])=>{const s=el("section"),used=new Set;
