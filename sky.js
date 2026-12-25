@@ -1,12 +1,13 @@
 // The moving background of the page. It takes the look of a day from looks.js, colours the page and draws on a canvas behind the text.
 // template.html calls wearLook(day, looks) for every day it shows. Without this file the page simply stays white or black.
 {
+const MELT=3200; // how long one background takes to melt into the next, in milliseconds
 const STRENGTH=.6; // how much of a look's own colour is in the page: 0 is plain black or white, 1 is the full colour
-const WARM=["fire","sunrise","sunset","field","lanterns","heat"]; // looks where grey text needs to be a little lighter
+const WARM=["fire","sunrise","sunset","field","lanterns","heat","sand","amber","peach","joy","spring"]; // looks where grey text needs to be a little lighter
 const root=document.documentElement,part=(tag,id)=>Object.assign(document.createElement(tag),{id});
 const still=matchMedia("(prefers-reduced-motion:reduce)"),dark=matchMedia("(prefers-color-scheme:dark)");
-const sky=part("div","sky"),air=part("div","air"),canvas=part("canvas","art"),lid=part("div","lid"),g=canvas.getContext("2d");
-sky.setAttribute("aria-hidden","true");sky.append(air,canvas);document.body.prepend(sky,lid);
+const sky=part("div","sky"),air=part("div","air"),lid=part("div","lid");
+sky.setAttribute("aria-hidden","true");sky.append(air);root.style.setProperty("--melt",MELT+"ms");document.body.prepend(sky,lid);
 const top=document.getElementById("top"),bar=document.getElementById("days"),view=document.getElementById("view");
 const isDark=()=>root.dataset.theme?root.dataset.theme==="dark":dark.matches;
 // On a light page the same colours are turned over: dark becomes light, the hue stays.
@@ -16,27 +17,35 @@ const colour=hex=>{
   const turned=rgb.map(v=>255-v),grey=2*(.213*turned[0]+.715*turned[1]+.072*turned[2]);
   return turned.map(v=>Math.max(0,Math.min(255,grey-v)))};
 const css=hex=>`rgb(${colour(hex).map(Math.round)})`;
-let look=null,W=0,H=0,last=0,wait=0;
+let look=null,layers=[],W=0,H=0,last=0; // every look has a canvas of its own; while one melts into the next, both are drawn
 const now=()=>still.matches?41.1:performance.now()/1000+40; // a still picture for those who asked for less motion
 const paint=()=>{
-  if(!look)return;
-  const wide=W>1100,ease=x=>{const u=Math.max(0,Math.min(1,(Math.abs(x-W/2)-400)/170));return .16+.84*u*u*(3-2*u)};
-  g.clearRect(0,0,W,H);
-  look.draw(g,W,W>600?H:H-bar.offsetHeight,now(),{still:still.matches,calm:x=>wide?(Math.abs(x-W/2)<470?.6:1):.5,side:x=>wide?ease(x):.2})};
+  const wide=W>1100,ease=x=>{const u=Math.max(0,Math.min(1,(Math.abs(x-W/2)-400)/170));return .16+.84*u*u*(3-2*u)},calm=x=>wide?(Math.abs(x-W/2)<470?.6:1):.5,side=x=>wide?ease(x):.2;
+  layers=layers.filter(l=>l.look===look||performance.now()<l.end||l.canvas.remove());
+  for(const{look:l,g}of layers){g.clearRect(0,0,W,H);l.draw(g,W,W>600?H:H-bar.offsetHeight,now(),{still:still.matches,light:!!l.own&&!isDark(),calm,side})}};
+const fit=({canvas,g})=>{const r=Math.min(devicePixelRatio||1,1.75);canvas.width=W*r;canvas.height=H*r;g.setTransform(r,0,0,r,0,0)};
 const size=()=>{
   if(innerWidth===W&&Math.abs(innerHeight-H)<130)return; // the bars of a phone's browser come and go while scrolling: the picture only stretches a little
-  const r=Math.min(devicePixelRatio||1,1.75);W=innerWidth;H=innerHeight;canvas.width=W*r;canvas.height=H*r;g.setTransform(r,0,0,r,0,0);paint()};
+  W=innerWidth;H=innerHeight;layers.forEach(fit);paint()};
+const paper=c=>["--a","--b","--c","--glow"].forEach((name,i)=>root.style.setProperty(name,c[i]));
 const dress=()=>{
   if(!look)return;
-  const c=look.sky.map(css);["--a","--b","--c","--glow"].forEach((name,i)=>root.style.setProperty(name,c[i]));
+  const c=look.sky.map(css);paper(c);
   document.querySelectorAll("meta[name=theme-color]").forEach(m=>m.content=c[0]);
   root.dataset.look=look.id;root.toggleAttribute("data-light",!isDark());root.toggleAttribute("data-warm",WARM.includes(look.id));air.className=look.low?"low":"";
-  canvas.style.opacity=look.art||1;canvas.style.filter=look.own?"none":"";paint()};
+  for(const l of layers){l.canvas.style.opacity=l.look===look?look.art||1:0;l.canvas.style.filter=l.look.own?"none":""}
+  paint()};
 globalThis.wearLook=(day,looks)=>{
-  const next=lookOf(day,looks||{});clearTimeout(wait);
-  if(next===look)return dress();
-  if(!look){look=next;return dress()}
-  canvas.style.opacity=0;wait=setTimeout(()=>{look=next;dress()},220)};
+  const next=lookOf(day,looks||{});if(next===look)return dress();
+  if(!look){root.style.transition="none";paper(Array(4).fill(isDark()?"#121212":"#ffffff"));root.dataset.look=next.id} // the first look grows out of the plain page
+  for(const l of layers)if(l.look===look)l.end=performance.now()+MELT;
+  look=next;
+  if(!layers.some(l=>l.look===next)){ // else the reader came back while it was still melting away: it returns from there
+    const canvas=document.createElement("canvas"),l={look:next,canvas,g:canvas.getContext("2d"),end:0};
+    canvas.className="art";canvas.style.opacity=0;sky.append(canvas);fit(l);layers.push(l);
+    if(layers.length>4)layers.shift().canvas.remove()}
+  sky.offsetWidth;getComputedStyle(root).getPropertyValue("--a");root.style.transition=""; // the browser must see the start before the end
+  dress()};
 // The page has no solid colour any more, so text that slides under the logo or behind the lines of the day is faded out here.
 const tuck=()=>{
   lid.style.height=Math.max(0,top.getBoundingClientRect().bottom+14)+"px";lid.className=scrollY>3?"on":"";
