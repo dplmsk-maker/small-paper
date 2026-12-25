@@ -27,8 +27,15 @@ def story(x, label=""):
             f'<summary>{head}</summary><div class="more">{more}</div></details>')
 
 
-def section(day, stories, text):
+def section(day, stories, text, picks, ahead):
+    """One day. picks: its video and music. ahead: the day has no news yet, only what is expected."""
     out, used = f'<p class="sum">{escape(text)}</p>' if text else "", []
+    rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
+                   + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
+                   for kind, name in [("video", "Video of the day"), ("music", "Music of the day")]
+                   if (x := picks.get(kind)) and x["url"].startswith("https://"))
+    if rows:
+        out += f'<div class="picks">{rows}</div>'
     for group, name in MAIN:
         x = next((x for x in stories if x["main"] and x["group"] == group), None)
         if x:
@@ -36,8 +43,8 @@ def section(day, stories, text):
             out += story(x, name)
     rest = [x for x in stories if x not in used]
     if rest:
-        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><span>{"Other news" if used else "News"}</span>'
-                f'<b>{len(rest)} {"story" if len(rest) == 1 else "stories"}</b></summary><div>'
+        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><span>{"Also expected" if ahead else "Other news" if used else "News"}</span>'
+                f'<b>{len(rest)}{"" if ahead else " story" if len(rest) == 1 else " stories"}</b></summary><div>'
                 + "".join(map(story, rest)) + "</div></details>")
     return f"<section>{out}</section>"
 
@@ -64,12 +71,19 @@ def main():
     for x in sorted(sorted(news["stories"], key=lambda x: x["n"]), key=lambda x: (x["day"], x["at"]), reverse=True):
         days.setdefault(x["day"], []).append(x)
     # A reversed stable sort keeps equal items in their old order, so n still counts up inside one update.
+    newest, ahead, soon = next(iter(days)), "", news.get("tomorrow") or {}
+    if soon.get("items") and soon["day"] > newest:
+        ahead = soon["day"]
+        texts = {**texts, ahead: soon["text"]}
+        days = {ahead: [{**x, "day": ahead, "at": news["stats"]["at"]} for x in sorted(soon["items"], key=lambda x: x["n"])], **days}
     order = list(days)
 
     def page(day, home):
         way = "./" if home else "../"
         lead = next((x for x in days[day] if x["main"] and x["group"] == "world"), None)
         title = HOME_TITLE if home else f"News {long_date(day)}" + (f": {lead['short']}" if lead and lead.get("short") else "") + " | Small Paper"
+        if day == ahead:
+            title = f"What to expect on {long_date(day)} | Small Paper"
         about = HOME_TEXT if home else cut(texts.get(day) or days[day][0]["line"])
         url = SITE if home else f"{SITE}{day}/"
         at = order.index(day)
@@ -90,22 +104,23 @@ def main():
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
             ('<div id="grid"></div>', f'<div id="grid">{every}</div>'),
-            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], texts.get(day, ""))}</div>'),
+            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], texts.get(day, ""), news.get("picks", {}).get(day, {}), day == ahead)}</div>'),
         ]:
             assert html.count(old) == 1, f"template.html must have this exactly once: {old}"
             html = html.replace(old, new)
         html = re.sub(r'<meta name="claude:search".*?>\n', "", html)
         return html.replace('<meta name="description" content="The main world news, one short and simple line each.">\n', "")
 
-    (HERE / "index.html").write_text(page(order[0], True))
+    (HERE / "index.html").write_text(page(newest, True))
     for day in order:
         (HERE / day).mkdir(exist_ok=True)
         (HERE / day / "index.html").write_text(page(day, False))
-    urls = [(SITE, days[order[0]])] + [(f"{SITE}{d}/", days[d]) for d in order]
+    urls = [(SITE, days[newest])] + [(f"{SITE}{d}/", days[d]) for d in order]
     (HERE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"<url><loc>{u}</loc><lastmod>{max(x['at'] for x in a)[:10]}</lastmod></url>\n" for u, a in urls) + "</urlset>\n")
-    print(f"{len(order)} days, {len(news['stories'])} stories")
+    print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {len(news.get('picks', {}))} days with video and music, "
+          + (f"expected: {ahead}" if ahead else "nothing expected"))
 
 
 if __name__ == "__main__":

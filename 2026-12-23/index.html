@@ -18,7 +18,7 @@
 *{box-sizing:border-box;min-width:0}
 html,dialog,dialog *{touch-action:pan-x pan-y} /* no zoom from taps or pinching on phones */
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
-main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 32px;overflow-x:clip;touch-action:pan-y}
+main{max-width:960px;margin:auto;padding:clamp(20px,3vw,34px) clamp(20px,4vw,32px) 24px;overflow-x:clip;touch-action:pan-y}
 h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:22px}
 h1{white-space:nowrap}h1 a{color:inherit;text-decoration:none}
@@ -44,6 +44,8 @@ svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #all h3{margin:0 0 4px;font-size:16px;font-weight:600}
 #all a,#all p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
 #all b{flex:none}
+.move{display:inline-block;width:1em;margin-left:.15em;font-style:normal;font-weight:500;text-align:center}
+#line .move{color:var(--ink)}
 #all span::first-letter{text-transform:uppercase}
 @media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
 #days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:26px 0 16px;padding:4px 0;background:var(--bg)}
@@ -67,6 +69,13 @@ h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-
 #view.moving{overflow-y:clip}
 #view .out{position:absolute;inset:0 0 auto}
 .sum{margin:0 0 30px;font-size:18px;line-height:1.55}
+.sum:has(+.picks){margin-bottom:14px}
+.picks{margin:0 0 26px;font-size:16px}
+.picks p{display:grid;grid-template-columns:152px minmax(0,1fr);gap:0 12px;margin:0}
+.picks a,.picks span{padding:3px 0}
+.picks a{overflow:hidden;color:inherit;white-space:nowrap;text-overflow:ellipsis;text-decoration-color:var(--dim);text-decoration-thickness:1px;text-underline-offset:3px}
+.picks span{color:var(--dim)}
+@media(hover:hover){.picks a:hover{text-decoration-color:currentColor}}
 summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:9px 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary{scroll-margin-top:72px}
@@ -96,14 +105,15 @@ summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
-@media(max-width:600px){main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-top:18px;padding-bottom:calc(58px + env(safe-area-inset-bottom))}
+@media(max-width:600px){main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-top:14px;padding-bottom:calc(56px + env(safe-area-inset-bottom))}
 header{padding-bottom:14px}h1{font-size:22px}#when{font-size:14px}
 #tick{height:40px;font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 /* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
 #view{flex:1;display:flex;margin-top:20px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}h2{font-size:17px}
 .sum{margin-bottom:auto;padding-bottom:20px;font-size:15px;line-height:1.5}
-summary{grid-template-columns:122px minmax(0,1fr) auto;gap:0 8px;padding:8px 0}
+.sum:has(+.picks){margin-bottom:8px;padding:0}.picks{margin-bottom:auto;padding-bottom:10px;font-size:14.5px}.picks p{grid-template-columns:122px minmax(0,1fr);gap:0 8px}.picks span{font-size:14px}
+summary{grid-template-columns:122px minmax(0,1fr) auto;gap:0 8px;padding:7px 0}
 summary span{font-size:14px}summary b{font-size:15.5px}
 .more{padding-left:0;font-size:15px}.more a{font-size:15px}
 #cal{width:100%;margin:auto 0 0;padding:12px 12px calc(16px + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:18px 18px 0 0}#grid{min-height:300px}
@@ -124,14 +134,16 @@ summary span{font-size:14px}summary b{font-size:15.5px}
 <button id="older" type="button" aria-label="Month before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
 <h2 id="month" aria-live="polite">All days</h2>
 <button id="newer" type="button" aria-label="Month after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
-</header><div id="grid"><a href="../2026-12-25/" aria-label="25 December 2026">25</a><a href="../2026-12-24/" aria-label="24 December 2026">24</a><a href="../2026-12-23/" aria-label="23 December 2026">23</a><a href="../2026-12-22/" aria-label="22 December 2026">22</a><a href="../2026-12-21/" aria-label="21 December 2026">21</a><a href="../2026-12-20/" aria-label="20 December 2026">20</a><a href="../2026-12-19/" aria-label="19 December 2026">19</a><a href="../2026-12-18/" aria-label="18 December 2026">18</a><a href="../2026-12-17/" aria-label="17 December 2026">17</a><a href="../2026-12-16/" aria-label="16 December 2026">16</a><a href="../2026-12-15/" aria-label="15 December 2026">15</a><a href="../2026-12-14/" aria-label="14 December 2026">14</a><a href="../2026-12-13/" aria-label="13 December 2026">13</a><a href="../2026-12-12/" aria-label="12 December 2026">12</a><a href="../2026-12-11/" aria-label="11 December 2026">11</a><a href="../2026-12-10/" aria-label="10 December 2026">10</a><a href="../2026-12-09/" aria-label="9 December 2026">9</a><a href="../2026-12-08/" aria-label="8 December 2026">8</a><a href="../2026-12-07/" aria-label="7 December 2026">7</a><a href="../2026-12-06/" aria-label="6 December 2026">6</a><a href="../2026-12-05/" aria-label="5 December 2026">5</a><a href="../2026-12-04/" aria-label="4 December 2026">4</a><a href="../2026-12-03/" aria-label="3 December 2026">3</a><a href="../2026-12-02/" aria-label="2 December 2026">2</a><a href="../2026-12-01/" aria-label="1 December 2026">1</a><a href="../2026-11-30/" aria-label="30 November 2026">30</a><a href="../2026-11-29/" aria-label="29 November 2026">29</a><a href="../2026-11-28/" aria-label="28 November 2026">28</a><a href="../2026-11-27/" aria-label="27 November 2026">27</a><a href="../2026-11-26/" aria-label="26 November 2026">26</a></div></dialog>
-<div id="view" data-day="2026-12-23"><section><p class="sum">A hard day before the truce. Russia fires 76 missiles and over 240 drones at Ukraine and kills 17 people, hours before both sides should stop. In northern Nigeria, gunmen kill 24 people and take more than 40. El Niño floods hit Bolivia, Paraguay, Peru and Brazil: 34 miners are trapped and over 200,000 people have left home. Pakistan and Afghanistan strike each other again. A report says Nvidia chips were found in Iranian drones.</p><details class="main" data-id="2026-12-23Gunmen in northern Nigeria killed 24 people" name="2026-12-23"><summary><span>Main in the world</span><b>24 killed in Nigeria</b></summary><div class="more"><p class="line">Gunmen in northern Nigeria killed 24 people</p><p>They also took more than 40 people. Elections are coming.</p><a href="https://kelo.com/2026/12/22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks/" target="_blank" rel="noopener">KELO</a></div></details><details class="main" data-id="2026-12-23Russia killed 17 people in Ukraine a day before a truce" name="2026-12-23"><summary><span>Main in Ukraine</span><b>17 die before the truce</b></summary><div class="more"><p class="line">Russia killed 17 people in Ukraine a day before a truce</p><p>Kyiv and Zaporizhzhia were hit. Russia used 76 missiles and over 240 drones.</p><a href="https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say" target="_blank" rel="noopener">Euronews</a></div></details><details class="main" data-id="2026-12-23Nvidia chips were found in Iranian drones, a report says" name="2026-12-23"><summary><span>Main on AI</span><b>Nvidia in Iran&#x27;s drones</b></summary><div class="more"><p class="line">Nvidia chips were found in Iranian drones, a report says</p><p>The drones attacked US forces, The New York Times writes. Sales to Iran are banned.</p><a href="https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/" target="_blank" rel="noopener">The National</a></div></details><details class="main" data-id="2026-12-23El Niño floods hit four countries in South America" name="2026-12-23"><summary><span>Main on Climate</span><b>Four countries flooded</b></summary><div class="more"><p class="line">El Niño floods hit four countries in South America</p><p>In Bolivia, 34 miners are trapped. In Paraguay, over 200,000 people had to leave home.</p><a href="https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays" target="_blank" rel="noopener">Al Jazeera</a></div></details><details class="rest" data-id="2026-12-23rest" name="2026-12-23"><summary><span>Other news</span><b>1 story</b></summary><div><details data-id="2026-12-23Pakistan and Afghanistan strike each other again" name="2026-12-23rest"><summary><b>Pakistan, Afghanistan clash</b></summary><div class="more"><p class="line">Pakistan and Afghanistan strike each other again</p><p>Kabul says 12 people died, mostly women and children. Pakistan says it killed 19 fighters.</p><a href="https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike" target="_blank" rel="noopener">Al Jazeera</a></div></details></div></details></section></div>
+</header><div id="grid"><a href="../2026-12-26/" aria-label="26 December 2026">26</a><a href="../2026-12-25/" aria-label="25 December 2026">25</a><a href="../2026-12-24/" aria-label="24 December 2026">24</a><a href="../2026-12-23/" aria-label="23 December 2026">23</a><a href="../2026-12-22/" aria-label="22 December 2026">22</a><a href="../2026-12-21/" aria-label="21 December 2026">21</a><a href="../2026-12-20/" aria-label="20 December 2026">20</a><a href="../2026-12-19/" aria-label="19 December 2026">19</a><a href="../2026-12-18/" aria-label="18 December 2026">18</a><a href="../2026-12-17/" aria-label="17 December 2026">17</a><a href="../2026-12-16/" aria-label="16 December 2026">16</a><a href="../2026-12-15/" aria-label="15 December 2026">15</a><a href="../2026-12-14/" aria-label="14 December 2026">14</a><a href="../2026-12-13/" aria-label="13 December 2026">13</a><a href="../2026-12-12/" aria-label="12 December 2026">12</a><a href="../2026-12-11/" aria-label="11 December 2026">11</a><a href="../2026-12-10/" aria-label="10 December 2026">10</a><a href="../2026-12-09/" aria-label="9 December 2026">9</a><a href="../2026-12-08/" aria-label="8 December 2026">8</a><a href="../2026-12-07/" aria-label="7 December 2026">7</a><a href="../2026-12-06/" aria-label="6 December 2026">6</a><a href="../2026-12-05/" aria-label="5 December 2026">5</a><a href="../2026-12-04/" aria-label="4 December 2026">4</a><a href="../2026-12-03/" aria-label="3 December 2026">3</a><a href="../2026-12-02/" aria-label="2 December 2026">2</a><a href="../2026-12-01/" aria-label="1 December 2026">1</a><a href="../2026-11-30/" aria-label="30 November 2026">30</a><a href="../2026-11-29/" aria-label="29 November 2026">29</a><a href="../2026-11-28/" aria-label="28 November 2026">28</a><a href="../2026-11-27/" aria-label="27 November 2026">27</a><a href="../2026-11-26/" aria-label="26 November 2026">26</a></div></dialog>
+<div id="view" data-day="2026-12-23"><section><p class="sum">A hard day before the truce. Russia fires 76 missiles and over 240 drones at Ukraine and kills 17 people, hours before both sides should stop. In northern Nigeria, gunmen kill 24 people and take more than 40. El Niño floods hit Bolivia, Paraguay, Peru and Brazil: 34 miners are trapped and over 200,000 people have left home. Pakistan and Afghanistan strike each other again. A report says Nvidia chips were found in Iranian drones.</p><div class="picks"><p><span>Video of the day</span><a href="https://www.youtube.com/watch?v=PI7tgMwrpqc" target="_blank" rel="noopener" title="AFP">Miners saved in Bolivia</a></p><p><span>Music of the day</span><a href="https://www.youtube.com/watch?v=uSjq7x67kzM" target="_blank" rel="noopener">Driving Home for Christmas, Chris Rea</a></p></div><details class="main" data-id="2026-12-23Gunmen in northern Nigeria killed 24 people" name="2026-12-23"><summary><span>Main in the world</span><b>24 killed in Nigeria</b></summary><div class="more"><p class="line">Gunmen in northern Nigeria killed 24 people</p><p>They also took more than 40 people. Elections are coming.</p><a href="https://kelo.com/2026/12/22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks/" target="_blank" rel="noopener">KELO</a></div></details><details class="main" data-id="2026-12-23Russia killed 17 people in Ukraine a day before a truce" name="2026-12-23"><summary><span>Main in Ukraine</span><b>17 die before the truce</b></summary><div class="more"><p class="line">Russia killed 17 people in Ukraine a day before a truce</p><p>Kyiv and Zaporizhzhia were hit. Russia used 76 missiles and over 240 drones.</p><a href="https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say" target="_blank" rel="noopener">Euronews</a></div></details><details class="main" data-id="2026-12-23Nvidia chips were found in Iranian drones, a report says" name="2026-12-23"><summary><span>Main on AI</span><b>Nvidia in Iran&#x27;s drones</b></summary><div class="more"><p class="line">Nvidia chips were found in Iranian drones, a report says</p><p>The drones attacked US forces, The New York Times writes. Sales to Iran are banned.</p><a href="https://www.thenationalnews.com/news/gulf/2026/12/23/nvidia-chips-found-in-iranian-drones-used-to-attack-us-forces/" target="_blank" rel="noopener">The National</a></div></details><details class="main" data-id="2026-12-23El Niño floods hit four countries in South America" name="2026-12-23"><summary><span>Main on Climate</span><b>Four countries flooded</b></summary><div class="more"><p class="line">El Niño floods hit four countries in South America</p><p>In Bolivia, 34 miners are trapped. In Paraguay, over 200,000 people had to leave home.</p><a href="https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays" target="_blank" rel="noopener">Al Jazeera</a></div></details><details class="rest" data-id="2026-12-23rest" name="2026-12-23"><summary><span>Other news</span><b>1 story</b></summary><div><details data-id="2026-12-23Pakistan and Afghanistan strike each other again" name="2026-12-23rest"><summary><b>Pakistan, Afghanistan clash</b></summary><div class="more"><p class="line">Pakistan and Afghanistan strike each other again</p><p>Kabul says 12 people died, mostly women and children. Pakistan says it killed 19 fighters.</p><a href="https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike" target="_blank" rel="noopener">Al Jazeera</a></div></details></div></details></section></div>
 </main><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
+// Picks: {"2026-12-25":{video:{title,by,url}, music:{title,url}}}, two links under the paragraph.
+// Tomorrow: {day:"2026-12-26", text:"<paragraph>", items:[stories without day and at]}, what is expected. It is the page after today until that day has news of its own.
 // short: the story in a few words. The page shows it until the reader opens the story.
-// Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url}]}. An item with auto:"war-day" gets its value from warDay().
+// Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url, move:"up"|"down", was}]}. move: compared with the previous value, was; left out when there is none or it is the same. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
 const MAX=1000; // stories loaded
 // On the public site build.py makes one page per day from this file. It sets data-root (the way to the home page) and data-day.
@@ -140,8 +152,8 @@ const {root:way,day:first=""}=document.documentElement.dataset,root=way?new URL(
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
 const key=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
-const dayName=k=>{const n=new Date(),y=new Date(n.getFullYear(),n.getMonth(),n.getDate()-1),[a,b,c]=k.split("-").map(Number),d=new Date(a,b-1,c);
-  const name=k===key(n)?"Today":k===key(y)?"Yesterday":d.toLocaleDateString("en-GB",{weekday:"long"});
+const dayName=k=>{const n=new Date(),near=i=>key(new Date(n.getFullYear(),n.getMonth(),n.getDate()+i)),[a,b,c]=k.split("-").map(Number),d=new Date(a,b-1,c);
+  const name=k===key(n)?"Today":k===near(-1)?"Yesterday":k===near(1)?"Tomorrow":d.toLocaleDateString("en-GB",{weekday:"long"});
   return name+", "+c+" "+d.toLocaleDateString("en-GB",{month:"short"})+(a===n.getFullYear()?"":" "+a)};
 const date=(k,o)=>new Date(k+"T12:00").toLocaleDateString("en-GB",o);
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));
@@ -158,15 +170,21 @@ const story=(x,label)=>{
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
 const section=([k,list])=>{const s=el("section"),used=new Set;
-  if(str(days?.[k])){const p=el("p",str(days[k]));p.className="sum";s.append(p)}
+  const text=str(k===ahead?tomorrow.text:days?.[k]);if(text){const p=el("p",text);p.className="sum";s.append(p)}
+  const box=el("div");box.className="picks";
+  for(const[kind,name]of[["video","Video of the day"],["music","Music of the day"]]){
+    const x=picks?.[k]?.[kind];if(!str(x?.title)||!/^https:\/\//.test(x.url))continue;
+    const p=el("p"),a=el("a",str(x.title));a.href=x.url;a.target="_blank";a.rel="noopener";if(str(x.by))a.title=str(x.by);p.append(el("span",name),a);box.append(p)}
+  if(box.children.length)s.append(box);
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);s.append(story(x,name))}}
   const rest=list.filter(x=>!used.has(x)).map(x=>story(x));
   if(rest.length){
     const d=el("details"),h=el("summary"),items=el("div");d.className="rest";d.dataset.id=k+"rest";d.setAttribute("name",k);
-    h.append(el("span",used.size?"Other news":"News"),el("b",rest.length+(rest.length===1?" story":" stories")));items.append(...rest);d.append(h,items);s.append(d)}
+    h.append(el("span",k===ahead?"Also expected":used.size?"Other news":"News"),el("b",rest.length+(k===ahead?"":rest.length===1?" story":" stories")));items.append(...rest);d.append(h,items);s.append(d)}
   return s};
-let want=first; // the day to stay on; empty: always the newest
-let last="",stories=[],days={},list=[],at=0; // list: [day, its stories], newest first; at: the day on screen
+let want=first; // the day to stay on; empty: always the newest day with news
+let last="",stories=[],days={},picks={},tomorrow=null,ahead="",list=[],at=0; // list: [day, its stories], newest first; at: the day on screen; ahead: the day that is only expected, always first in the list
+const newest=()=>ahead?1:0; // the place of the newest day with news
 const head=()=>{$("when").textContent=last?ago(last):""};
 // When a long row above folds, the row just opened must not slide out of sight.
 $("view").addEventListener("click",e=>{
@@ -179,7 +197,10 @@ const label=()=>{
 const show=raw=>{
   stories=clean(raw);const byDay=new Map;
   for(const x of stories)byDay.set(x.day,[...(byDay.get(x.day)||[]),x]);
-  list=[...byDay];at=Math.max(0,list.findIndex(([k])=>k===want));
+  list=[...byDay];ahead="";
+  const next=list.length&&tomorrow?.day>list[0][0]?clean((tomorrow.items||[]).map(x=>({...x,day:tomorrow.day}))):[];
+  if(next.length){ahead=tomorrow.day;list.unshift([ahead,next])}
+  at=list.findIndex(([k])=>k===want);if(at<0)at=list.length?newest():0;
   const open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
   last=stories.reduce((a,x)=>x.at>a?x.at:a,"");
   peek=drag=null;$("view").className="";$("view").replaceChildren(...list.slice(at,at+1).map(section));
@@ -195,12 +216,13 @@ const width=()=>$("view").clientWidth+GAP,current=()=>$("view").querySelector("s
 const address=()=>{
   const [k,a]=list[at],main=a.find(x=>x.main&&x.group==="world");
   history.pushState(null,"",root+k+"/");title(k,main)};
-const title=(k,main)=>{document.title="News "+date(k,{day:"numeric",month:"long",year:"numeric"})+(main?.short?": "+main.short:"")+" | Small Paper"};
+const title=(k,main)=>{const d=date(k,{day:"numeric",month:"long",year:"numeric"});
+  document.title=(k===ahead?"What to expect on "+d:"News "+d+(main?.short?": "+main.short:""))+" | Small Paper"};
 // Slides to another day: the day before (1), the day after (-1) or any other, from dx pixels if a swipe already moved it.
 const go=(by,dx=0,push=true)=>{
   if(!by||!list[at+by])return;
   const step=Math.sign(by),v=$("view"),was=current(),now=peek?.step===by?peek.node:section(list[at+by]);
-  at+=by;want=at?list[at][0]:"";peek=null;label();if(root&&push)address();
+  at+=by;want=at===newest()?"":list[at][0];peek=null;label();if(root&&push)address();
   if(v.getBoundingClientRect().top<0)scrollTo(0,$("tick").getBoundingClientRect().bottom+scrollY);
   now.className="";now.inert=false;now.style.transform="";
   if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.className="";return v.replaceChildren(now)}
@@ -223,16 +245,17 @@ const settle=dx=>{
 // The full invasion began on 24 February 2022, which counts as day 1. The date is taken in Kyiv.
 const warDay=()=>Math.round((Date.parse(new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Kyiv"}))-Date.parse("2022-02-24"))/864e5)+1;
 let stats=null;
+const move=i=>{const a=el("i",{up:"↑",down:"↓"}[i.move]);a.className="move";if(a.textContent){a.setAttribute("role","img");a.setAttribute("aria-label",i.move);if(i.was)a.title="Before: "+i.was}return a};
 const showStats=x=>{
   if(x)stats=x;
-  const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({group:str(i.group)||"Other",value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
+  const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({group:str(i.group)||"Other",value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),move:i.move,was:str(i.was),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
   const groups=new Map;for(const i of items)groups.set(i.group,[...(groups.get(i.group)||[]),i]);
   $("all").replaceChildren(...[...groups].map(([g,a])=>{const s=el("section");s.append(el("h3",g),...a.map(i=>{
-    const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}e.append(el("span",i.label),el("b",i.value));return e}));return s}));
+    const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}const b=el("b",i.value);b.append(move(i));e.append(el("span",i.label),b);return e}));return s}));
   // The running line takes one number from each topic in turn. It holds everything twice, so the loop has no gap.
   const mixed=[],lists=[...groups.values()];for(let n=0;mixed.length<items.length;n++)for(const a of lists)if(a[n])mixed.push(a[n]);
   const run=el("div");run.style.setProperty("--time",items.length*4+"s");
-  for(const i of[...mixed,...mixed]){const e=el("span",i.label[0].toUpperCase()+i.label.slice(1)+" ");e.append(el("b",i.value));run.append(e)}
+  for(const i of[...mixed,...mixed]){const e=el("span",i.label[0].toUpperCase()+i.label.slice(1)+" ");e.append(el("b",i.value));if(i.move)e.append(move(i));run.append(e)}
   $("line").replaceChildren(run);$("tick").hidden=false};
 $("tick").addEventListener("click",()=>{$("asof").textContent=stats?.at?ago(stats.at):"";$("board").showModal()});
 $("shut").addEventListener("click",()=>$("board").close());
@@ -262,7 +285,7 @@ $("grid").addEventListener("click",e=>{
   const to=list.findIndex(([k])=>k===c.dataset.day);if(to<0)return; // not loaded: the link opens the page of that day
   e.preventDefault();$("cal").close();go(to-at)});
 if(root)addEventListener("popstate",()=>{
-  const k=location.href.slice(root.length).match(/^\d{4}-\d\d-\d\d/)?.[0]||"",to=k?list.findIndex(([d])=>d===k):0;
+  const k=location.href.slice(root.length).match(/^\d{4}-\d\d-\d\d/)?.[0]||"",to=k?list.findIndex(([d])=>d===k):newest();
   if(to<0||!list.length)return location.reload();
   document.querySelectorAll("dialog[open]").forEach(d=>d.close());go(to-at,0,false);
   if(k)title(k,list[to][1].find(x=>x.main&&x.group==="world"));else document.title=first?"Small Paper":home});
@@ -296,9 +319,11 @@ setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;show
     db.collection("stories").orderBy("day","desc").limit(MAX).onSnapshot(
       q=>{if(q.metadata?.fromCache&&!q.docs.length)return;clearTimeout(t);show(q.docs.map(d=>d.data()))},()=>{clearTimeout(t);fail()});
     db.doc("stats/days").onSnapshot(d=>{if(d.exists){days=d.data().days;if(stories.length)show(stories)}},()=>{});
+    db.doc("stats/picks").onSnapshot(d=>{if(d.exists){picks=d.data().picks;if(stories.length)show(stories)}},()=>{});
+    db.doc("stats/tomorrow").onSnapshot(d=>{if(d.exists){tomorrow=d.data();if(stories.length)show(stories)}},()=>{});
     db.doc("stats/latest").onSnapshot(d=>{if(d.exists)showStats(d.data())},()=>{});
   }else{
-    const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();days=j.days;show(j.stories);showStats(j.stats);
+    const r=await fetch(root+"news.json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);const j=await r.json();days=j.days;picks=j.picks||{};tomorrow=j.tomorrow;show(j.stories);showStats(j.stats);
   }
 })().catch(fail);
 }

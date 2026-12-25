@@ -7,49 +7,61 @@
     "group": "Crypto",
     "value": "$50,084",
     "label": "bitcoin",
-    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
+    "move": "up"
    },
    {
     "group": "Crypto",
     "value": "$1,595",
     "label": "ether",
-    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
+    "move": "up"
    },
    {
     "group": "Crypto",
     "value": "$62",
     "label": "solana",
-    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day",
+    "move": "up"
    },
    {
     "group": "Crypto",
     "value": "$1.8 trillion",
     "label": "all crypto together",
-    "url": "https://coincodex.com/article/97518/daily-market-update-for-december-25-2026"
+    "url": "https://coincodex.com/article/97518/daily-market-update-for-december-25-2026",
+    "move": "up"
    },
    {
     "group": "Crypto",
     "value": "15 of 100",
     "label": "fear and greed index",
-    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
+    "move": "up",
+    "was": "13 of 100"
    },
    {
     "group": "Economy",
     "value": "7,431",
     "label": "S&P 500, US stocks",
-    "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026",
+    "move": "up",
+    "was": "7,378"
    },
    {
     "group": "Economy",
     "value": "$91",
     "label": "barrel of oil",
-    "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+    "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026",
+    "move": "up",
+    "was": "$90.65"
    },
    {
     "group": "Economy",
     "value": "$3,637",
     "label": "ounce of gold",
-    "url": "https://fortune.com/article/current-price-of-gold-12-24-2026/"
+    "url": "https://fortune.com/article/current-price-of-gold-12-24-2026/",
+    "move": "up",
+    "was": "$3,581"
    },
    {
     "group": "Economy",
@@ -61,7 +73,9 @@
     "group": "Economy",
     "value": "₴44.95",
     "label": "one US dollar in Ukraine",
-    "url": "https://112.ua/en/nacionalnij-bank-vstanoviv-kurs-grivni-do-dolara-na-25-grudna-2026-roku-4495-grn-za-dolar-206921"
+    "url": "https://112.ua/en/nacionalnij-bank-vstanoviv-kurs-grivni-do-dolara-na-25-grudna-2026-roku-4495-grn-za-dolar-206921",
+    "move": "down",
+    "was": "₴44.98"
    },
    {
     "group": "Economy",
@@ -73,13 +87,16 @@
     "group": "Economy",
     "value": "3.2%",
     "label": "world economic growth, 2026",
-    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are"
+    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are",
+    "move": "up"
    },
    {
     "group": "AI",
     "value": "1.2 billion",
     "label": "people use ChatGPT weekly",
-    "url": "https://news.aibase.com/news/32683"
+    "url": "https://news.aibase.com/news/32683",
+    "move": "up",
+    "was": "1 billion"
    },
    {
     "group": "AI",
@@ -91,42 +108,54 @@
     "group": "AI",
     "value": "$3.4 trillion",
     "label": "value of Nvidia, AI chips",
-    "url": "https://companiesmarketcap.com/nvidia/marketcap/"
+    "url": "https://companiesmarketcap.com/nvidia/marketcap/",
+    "move": "up",
+    "was": "$3.38 trillion"
    },
    {
     "group": "Climate",
     "value": "+2.05°C",
     "label": "November heat vs 1850–1900",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "move": "up",
+    "was": "+1.75°C in October"
    },
    {
     "group": "Climate",
     "value": "429 ppm",
     "label": "CO₂ in the air",
-    "url": "https://gml.noaa.gov/ccgg/trends/"
+    "url": "https://gml.noaa.gov/ccgg/trends/",
+    "move": "up",
+    "was": "426 ppm a year ago"
    },
    {
     "group": "Climate",
     "value": "20.9°C",
     "label": "sea surface, November record",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "move": "down",
+    "was": "20.95°C in October"
    },
    {
     "group": "Climate",
     "value": "−10%",
     "label": "Arctic sea ice vs normal",
-    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+    "move": "down",
+    "was": "−9% in October"
    },
    {
     "group": "War in Ukraine",
     "auto": "war-day",
-    "label": "days of full war in Ukraine"
+    "label": "days of full war in Ukraine",
+    "move": "up"
    },
    {
     "group": "War in Ukraine",
     "value": "About 19%",
     "label": "Ukraine held by Russia",
-    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
+    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026",
+    "move": "down"
    },
    {
     "group": "War in Ukraine",
@@ -138,24 +167,28 @@
     "group": "War in Ukraine",
     "value": "1.7 million",
     "label": "Russian losses, Ukraine says",
-    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/"
+    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
+    "move": "up"
    },
    {
     "group": "People",
     "value": "8.33 billion",
     "label": "people in the world",
-    "url": "https://atlasfigures.com/population/world/"
+    "url": "https://atlasfigures.com/population/world/",
+    "move": "up"
    },
    {
     "group": "People",
     "value": "118 million",
     "label": "people forced to leave home",
-    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf"
+    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf",
+    "move": "up",
+    "was": "117.9 million"
    }
   ]
  },
  "days": {
-  "2026-12-25": "A tense Christmas Day. Ukraine's truce mostly holds, but it ends tonight. The two sides discuss swapping 700 prisoners each, while 2,100 buildings in Kyiv have no heating and most of the country faces power cuts. Iran says oil ships hit mines in the Strait of Hormuz; the US denies it. Sudan says fighters came from Ethiopia to attack its army. El Niño floods force more than 200,000 people in Paraguay to leave home. In Rome, the Pope puts people before money and AI. Bangladesh's ex-leader plans to return despite a death sentence.",
+  "2026-12-25": "A tense Christmas Day. Ukraine's truce mostly holds, but it ends tonight. The two sides discuss swapping 700 prisoners each, while 2,100 buildings in Kyiv have no heating and most of the country faces power cuts. Iran says oil ships hit mines in the Strait of Hormuz; the US denies it. El Niño floods force more than 200,000 people in Paraguay to leave home. In Rome, the Pope puts people before money and AI. Bangladesh's ex-leader plans to return despite a death sentence.",
   "2026-12-24": "A hard Christmas Eve. Russia and Ukraine blame each other for breaking their truce. A landslide in Peru kills at least 64 people, and a bomb at a funeral in Pakistan at least 27. Trump says he will sign a law to keep AI chips from China, but the US-China trade deal lasts until July. Hackers use AI to attack 51 US government bodies. The UN warns that 2027 could be hotter than 2026. Some good news: Kenya says its Ebola outbreak is over, a woman will lead the UN for the first time, and thousands come to Bethlehem.",
   "2026-12-23": "A hard day before the truce. Russia fires 76 missiles and over 240 drones at Ukraine and kills 17 people, hours before both sides should stop. In northern Nigeria, gunmen kill 24 people and take more than 40. El Niño floods hit Bolivia, Paraguay, Peru and Brazil: 34 miners are trapped and over 200,000 people have left home. Pakistan and Afghanistan strike each other again. A report says Nvidia chips were found in Iranian drones.",
   "2026-12-22": "A day of slow progress. After 11 failed votes, the UN picks Catherine Pollard of Guyana as a stand-in leader for two months. Ukraine says it took back 100 square kilometres in the east. The US Congress votes to limit AI chips for China. Pacific islands run short of water, and Australia and New Zealand send help. A bus crash near Dubai kills 12 workers. In Egypt, archaeologists find a tomb linked to the family of Ramses II.",
@@ -3702,5 +3735,482 @@
     }
    ]
   }
- ]
+ ],
+ "picks": {
+  "2026-11-26": {
+   "video": {
+    "title": "Fire on Australia's Flinders Island",
+    "url": "https://www.youtube.com/watch?v=bsDoz68F-fQ",
+    "by": "ABC News (Australia)"
+   },
+   "music": {
+    "title": "Enta Omri, Umm Kulthum",
+    "url": "https://www.youtube.com/watch?v=9AsgCIQii0s"
+   }
+  },
+  "2026-11-27": {
+   "video": {
+    "title": "Storm hits US on Thanksgiving",
+    "url": "https://www.youtube.com/watch?v=mCJWsgv73A8",
+    "by": "CNN"
+   },
+   "music": {
+    "title": "Sodade, Cesária Évora",
+    "url": "https://www.youtube.com/watch?v=ku_WZoTtT8Q"
+   }
+  },
+  "2026-11-28": {
+   "video": {
+    "title": "Floods in Machala, Ecuador",
+    "url": "https://www.youtube.com/watch?v=R9vfvrRPO_s",
+    "by": "CNBC-TV18"
+   },
+   "music": {
+    "title": "Nuestro juramento, Julio Jaramillo",
+    "url": "https://www.youtube.com/watch?v=N0X0a8resSU"
+   }
+  },
+  "2026-11-29": {
+   "video": {
+    "title": "Rare turtle nests in California",
+    "url": "https://www.youtube.com/watch?v=iUKK6D2iiRI",
+    "by": "ABC7"
+   },
+   "music": {
+    "title": "Happy Together, The Turtles",
+    "url": "https://www.youtube.com/watch?v=pSw8an1u3rc"
+   }
+  },
+  "2026-11-30": {
+   "video": {
+    "title": "Duterte's trial, first day",
+    "url": "https://www.youtube.com/watch?v=P-DGPY9JmSI",
+    "by": "Philippine STAR"
+   },
+   "music": {
+    "title": "The Air That I Breathe, The Hollies",
+    "url": "https://www.youtube.com/watch?v=S27uehI9FBo"
+   }
+  },
+  "2026-12-01": {
+   "video": {
+    "title": "New Ebola vaccine is tested",
+    "url": "https://www.youtube.com/watch?v=jhK-WTUajYY",
+    "by": "FRANCE 24"
+   },
+   "music": {
+    "title": "Show Me the Way, Papa Wemba",
+    "url": "https://www.youtube.com/watch?v=aCgw8J7p890"
+   }
+  },
+  "2026-12-02": {
+   "video": {
+    "title": "The life of Warren Buffett",
+    "url": "https://www.youtube.com/watch?v=ikQ8n6XBrv8",
+    "by": "WSJ News"
+   },
+   "music": {
+    "title": "My Way, Frank Sinatra",
+    "url": "https://www.youtube.com/watch?v=qQzdAsjWGPg"
+   }
+  },
+  "2026-12-03": {
+   "video": {
+    "title": "The strongest El Niño ever",
+    "url": "https://www.youtube.com/watch?v=uk4ySEryzYA",
+    "by": "WION"
+   },
+   "music": {
+    "title": "We Are the World, USA for Africa",
+    "url": "https://www.youtube.com/watch?v=9AjkUyX0rVw"
+   }
+  },
+  "2026-12-04": {
+   "video": {
+    "title": "A Chinese AI on Chinese chips",
+    "url": "https://www.youtube.com/watch?v=HpBXxafkUi4",
+    "by": "CNBC"
+   },
+   "music": {
+    "title": "Heat Wave, Martha and the Vandellas",
+    "url": "https://www.youtube.com/watch?v=eJy5sgc7TeU"
+   }
+  },
+  "2026-12-05": {
+   "video": {
+    "title": "138 times \"I do not recall\"",
+    "url": "https://www.youtube.com/watch?v=MGRGRYk68LI",
+    "by": "NewsNation"
+   },
+   "music": {
+    "title": "I Don't Remember, Peter Gabriel",
+    "url": "https://www.youtube.com/watch?v=9k_ZRyws8Uc"
+   }
+  },
+  "2026-12-06": {
+   "video": {
+    "title": "Tankers on fire near Hormuz",
+    "url": "https://www.youtube.com/watch?v=mESomL7jmec",
+    "by": "Al Jazeera English"
+   },
+   "music": {
+    "title": "I Wish I Knew How It Would Feel to Be Free, Nina Simone",
+    "url": "https://www.youtube.com/watch?v=inNBpizpZkE"
+   }
+  },
+  "2026-12-07": {
+   "video": {
+    "title": "UK missiles for Ukraine",
+    "url": "https://www.youtube.com/watch?v=R_0mBOyml50",
+    "by": "Associated Press"
+   },
+   "music": {
+    "title": "Pate Pate, Te Vaka",
+    "url": "https://www.youtube.com/watch?v=Sn8RQsqfDvY"
+   }
+  },
+  "2026-12-08": {
+   "video": {
+    "title": "UK: when the teen ban starts",
+    "url": "https://www.youtube.com/watch?v=iZbzgkA9Geo",
+    "by": "Sky News"
+   },
+   "music": {
+    "title": "Water No Get Enemy, Fela Kuti",
+    "url": "https://www.youtube.com/watch?v=kisTH3SFegc"
+   }
+  },
+  "2026-12-09": {
+   "video": {
+    "title": "Riyadh's famous tower is hit",
+    "url": "https://www.youtube.com/watch?v=oNzfCXkk25s",
+    "by": "The Economic Times"
+   },
+   "music": {
+    "title": "Neria, Oliver Mtukudzi",
+    "url": "https://www.youtube.com/watch?v=WgBRuNfzpTA"
+   }
+  },
+  "2026-12-10": {
+   "video": {
+    "title": "Why Nvidia's boss gets $1",
+    "url": "https://www.youtube.com/watch?v=P7YituoG-18",
+    "by": "BBC News"
+   },
+   "music": {
+    "title": "Give Peace a Chance, Plastic Ono Band",
+    "url": "https://www.youtube.com/watch?v=C3_0GqPvr4U"
+   }
+  },
+  "2026-12-11": {
+   "video": {
+    "title": "Israel's new prime minister",
+    "url": "https://www.youtube.com/watch?v=PajXXRf6Kho",
+    "by": "FRANCE 24"
+   },
+   "music": {
+    "title": "Changes, David Bowie",
+    "url": "https://www.youtube.com/watch?v=4BgF7Y3q-as"
+   }
+  },
+  "2026-12-12": {
+   "video": {
+    "title": "Ten fishermen saved (Portuguese)",
+    "url": "https://www.youtube.com/watch?v=RA8fbfcSk6o",
+    "by": "Balanço Geral Itajaí"
+   },
+   "music": {
+    "title": "Message in a Bottle, The Police",
+    "url": "https://www.youtube.com/watch?v=MbXWrmQW-OE"
+   }
+  },
+  "2026-12-13": {
+   "video": {
+    "title": "G20 leaders arrive in Florida",
+    "url": "https://www.youtube.com/watch?v=VZSEkjPBssA",
+    "by": "USA TODAY"
+   },
+   "music": {
+    "title": "Gracias a la vida, Mercedes Sosa",
+    "url": "https://www.youtube.com/watch?v=C-WgW_4ilv0"
+   }
+  },
+  "2026-12-14": {
+   "video": {
+    "title": "Somali Airlines flies again",
+    "url": "https://www.youtube.com/watch?v=ndVhWFnQu2M",
+    "by": "TRT World"
+   },
+   "music": {
+    "title": "Wavin' Flag, K'naan",
+    "url": "https://www.youtube.com/watch?v=VrurenhpPxE"
+   }
+  },
+  "2026-12-15": {
+   "video": {
+    "title": "One blood test, many cancers",
+    "url": "https://www.youtube.com/watch?v=T2yJadHvlJk",
+    "by": "NBC News"
+   },
+   "music": {
+    "title": "Carol of the Bells, Shchedryk Choir",
+    "url": "https://www.youtube.com/watch?v=UnazMDyud0M"
+   }
+  },
+  "2026-12-16": {
+   "video": {
+    "title": "The biggest prisoner swap",
+    "url": "https://www.youtube.com/watch?v=zd-JBo1x0cY",
+    "by": "Al Jazeera English"
+   },
+   "music": {
+    "title": "Obiymy (Hug Me), Okean Elzy",
+    "url": "https://www.youtube.com/watch?v=--Wokwe4-i0"
+   }
+  },
+  "2026-12-17": {
+   "video": {
+    "title": "Car chase finds stolen chips",
+    "url": "https://www.youtube.com/watch?v=SvRm-D3J2O4",
+    "by": "Associated Press"
+   },
+   "music": {
+    "title": "Ode to Joy, Beethoven",
+    "url": "https://www.youtube.com/watch?v=AUGU3Son8D8"
+   }
+  },
+  "2026-12-18": {
+   "video": {
+    "title": "The shipwreck off Lampedusa",
+    "url": "https://www.youtube.com/watch?v=KXWo_AQMPbA",
+    "by": "FRANCE 24"
+   },
+   "music": {
+    "title": "Bridge Over Troubled Water, Simon & Garfunkel",
+    "url": "https://www.youtube.com/watch?v=4G-YQA_bsOU"
+   }
+  },
+  "2026-12-19": {
+   "video": {
+    "title": "Why an AI expert left Google",
+    "url": "https://www.youtube.com/watch?v=6Z2QPYi04HY",
+    "by": "Mint"
+   },
+   "music": {
+    "title": "El Condor Pasa, Simon & Garfunkel",
+    "url": "https://www.youtube.com/watch?v=i6d3yVq1Xtw"
+   }
+  },
+  "2026-12-20": {
+   "video": {
+    "title": "Divers search an Indian mine",
+    "url": "https://www.youtube.com/watch?v=w4dqxCpT4ng",
+    "by": "CNA"
+   },
+   "music": {
+    "title": "White Wine in the Sun, Tim Minchin",
+    "url": "https://www.youtube.com/watch?v=_CeY0VdhXK8"
+   }
+  },
+  "2026-12-21": {
+   "video": {
+    "title": "The AI that made a \"daughter\"",
+    "url": "https://www.youtube.com/watch?v=_01riw28A5A",
+    "by": "CTV News"
+   },
+   "music": {
+    "title": "How to Make Gravy, Paul Kelly",
+    "url": "https://www.youtube.com/watch?v=iYqIF2XkqKU"
+   }
+  },
+  "2026-12-22": {
+   "video": {
+    "title": "Tomb of Ramses II's family",
+    "url": "https://www.youtube.com/watch?v=IFVzvaH4PRc",
+    "by": "7NEWS Australia"
+   },
+   "music": {
+    "title": "Walk Like an Egyptian, The Bangles",
+    "url": "https://www.youtube.com/watch?v=Cv6tuzHUuuk"
+   }
+  },
+  "2026-12-23": {
+   "video": {
+    "title": "Miners saved in Bolivia",
+    "url": "https://www.youtube.com/watch?v=PI7tgMwrpqc",
+    "by": "AFP"
+   },
+   "music": {
+    "title": "Driving Home for Christmas, Chris Rea",
+    "url": "https://www.youtube.com/watch?v=uSjq7x67kzM"
+   }
+  },
+  "2026-12-24": {
+   "video": {
+    "title": "First woman to lead the UN",
+    "url": "https://www.youtube.com/watch?v=nHGcsCs0xeA",
+    "by": "TRT World"
+   },
+   "music": {
+    "title": "Silent Night, Vienna Boys Choir",
+    "url": "https://www.youtube.com/watch?v=vKvKMgR8H7k"
+   }
+  },
+  "2026-12-25": {
+   "video": {
+    "title": "The Pope's blessing (French)",
+    "url": "https://www.youtube.com/watch?v=qt-kF2hdk-M",
+    "by": "KTO TV"
+   },
+   "music": {
+    "title": "Happy Xmas (War Is Over), John Lennon",
+    "url": "https://www.youtube.com/watch?v=8JhBG5UyYP8"
+   }
+  }
+ },
+ "tomorrow": {
+  "day": "2026-12-26",
+  "text": "What to expect on Saturday. The Christmas truce in Ukraine runs out at midnight, so fighting may start again, although Zelenskyy wants a longer pause. Talks go on about swapping 700 prisoners each. Serbia has a quiet day without campaigning before it votes for a president on Sunday. Trump can sign the law on AI chips any day until January 1. Storms may hit Sydney and Canberra. And it is a big day for sport: seven Premier League matches in England, and cricket Tests in Melbourne and Centurion.",
+  "items": [
+   {
+    "n": 1,
+    "group": "world",
+    "main": true,
+    "place": "",
+    "short": "Serbia votes on Sunday",
+    "line": "Serbia has a day of silence before it votes for a president",
+    "why": "Campaigning is not allowed on Saturday. President Vučić resigned, and his party boycotts Sunday's vote.",
+    "links": [
+     {
+      "name": "Albeu",
+      "url": "https://albeu.com/english/serbia-to-elect-a-new-president-on-sunday-as-three-candidates-compete-and-vucic-calls-for-boycott/1154520/"
+     },
+     {
+      "name": "The Boston Report",
+      "url": "https://thebostonreport.com/trackers/world-events-calendar"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "group": "ukraine",
+    "main": true,
+    "place": "",
+    "short": "The truce runs out",
+    "line": "Fighting in Ukraine may start again after the truce",
+    "why": "The 48-hour pause ends at midnight. Zelenskyy wants to make it longer, but Russia says this was never discussed. The next pause is planned for December 31.",
+    "links": [
+     {
+      "name": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "group": "ai",
+    "main": true,
+    "place": "",
+    "short": "Trump to sign chip law",
+    "line": "Trump may sign the law that limits AI chips for China",
+    "why": "He has until January 1 and says he will sign it. China promises to answer.",
+    "links": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "group": "climate",
+    "main": true,
+    "place": "",
+    "short": "Storm risk in Sydney",
+    "line": "Strong storms and sudden floods are possible in Sydney",
+    "why": "Canberra may get storms too, with up to 25 mm of rain. Around Perth it stays dry, and the fire danger is high.",
+    "links": [
+     {
+      "name": "Aktualita",
+      "url": "https://aktualita.co/en/weather/australia-weather-tomorrow-december-26-2026"
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "group": "ukraine",
+    "main": false,
+    "place": "",
+    "short": "Prisoner swap: talks go on",
+    "line": "Ukraine and Russia still discuss swapping 700 prisoners each",
+    "why": "No date is set yet.",
+    "links": [
+     {
+      "name": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "group": "world",
+    "main": false,
+    "place": "",
+    "short": "Hasina: return set for Monday",
+    "line": "Bangladesh waits for ex-leader Sheikh Hasina on December 28",
+    "why": "Her party says she will cross the border from India by land. A court in Bangladesh sentenced her to death.",
+    "links": [
+     {
+      "name": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/world/sheikh-hasina-s-return-to-bangladesh-announced/story"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "group": "world",
+    "main": false,
+    "place": "",
+    "short": "Football: 7 English matches",
+    "line": "Seven Premier League matches are played on Boxing Day",
+    "why": "The last one is Newcastle against Manchester City, at 20:00 in London.",
+    "links": [
+     {
+      "name": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html"
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "group": "world",
+    "main": false,
+    "place": "",
+    "short": "Cricket: two big Tests start",
+    "line": "Australia plays New Zealand, South Africa plays England",
+    "why": "The matches are in Melbourne and Centurion. Rain is possible in Melbourne.",
+    "links": [
+     {
+      "name": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/cricket/articles/boxing-day-cricket-schedule-2026-074337494.html"
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "group": "world",
+    "main": false,
+    "place": "",
+    "short": "SpaceX plans a launch",
+    "line": "SpaceX plans to launch more Starlink satellites",
+    "why": "The rocket should leave from California at 19:18 UTC. Launch times often change.",
+    "links": [
+     {
+      "name": "Starport",
+      "url": "https://starport.im/launches/december-2026"
+     }
+    ]
+   }
+  ]
+ }
 }
