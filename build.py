@@ -8,13 +8,14 @@ import re
 from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from urllib.parse import urlsplit
 from zlib import crc32
 from zoneinfo import ZoneInfo
 
 SITE = "https://dplmsk-maker.github.io/small-paper/"  # the only place with the address: change it here when the site moves
 HERE = Path(__file__).parent
 MAIN = [("world", "World"), ("ukraine", "Ukraine"), ("ai", "AI"), ("climate", "Climate")]
-LIMIT = 300  # the longest paragraph of a day, in characters; the same number is in template.html
+LIMIT = 450  # the longest paragraph of a day, in characters; the same number is in template.html
 HOME_TITLE = "World news today in simple words | Small Paper"
 HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day."
 START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
@@ -32,18 +33,25 @@ def story(x, label=""):
             f'<summary>{head}</summary><div class="more">{more}</div></details>')
 
 
+def pick(day, kind, name, x):
+    """The video, the music or the release of a day. The link to it is inside the unfolded row."""
+    host = re.sub(r"^www\.", "", urlsplit(x["url"]).hostname)
+    label = ("Listen" if kind == "music" else "Watch") + " on YouTube" if host == "youtube.com" else f"Open {host}"
+    title = escape(x["title"])
+    return (f'<details class="main pick" data-id="{day}{kind}" name="{day}"><summary><h3><span>{name}</span> <b>{title}</b></h3></summary>'
+            '<div class="more">' + (f'<p class="line">{title}</p>' if kind == "music" else "") + (f'<p>From {escape(x["by"])}</p>' if x.get("by") else "")
+            + f'<a href="{escape(x["url"])}" target="_blank" rel="noopener">{label}</a></div></details>')
+
+
 def section(day, stories, text, picks, ahead, at):
     """One day. at: when it last changed. picks: its video, music and release. ahead: the day has no news yet, only what is expected."""
     when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
     out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
     out += f'<p class="sum">{escape(cut(text, LIMIT))}</p>' if text else ""
-    out += '<h2 class="part">Main of the day</h2>'
-    rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
-                   + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
-                   for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]
-                   if (x := picks.get(kind)) and x["url"].startswith("https://"))
-    if rows:
-        out += f'<div class="picks">{rows}</div>'
+    out += '<div class="block"><h2 class="part">Main of the day</h2>'
+    for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]:
+        if (x := picks.get(kind)) and x["url"].startswith("https://"):
+            out += pick(day, kind, name, x)
     for group, name in MAIN:
         x = next((x for x in stories if x["main"] and x["group"] == group), None)
         if x:
@@ -54,7 +62,7 @@ def section(day, stories, text, picks, ahead, at):
         out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h3><span>{"Also" if ahead else "Other news" if used else "News"}</span> '
                 f'<b>{len(rest)}{" more" if ahead else " story" if len(rest) == 1 else " stories"}</b></h3></summary><div>'
                 + "".join(map(story, rest)) + "</div></details>")
-    return f"<section>{out}</section>"
+    return f"<section>{out}</div></section>"
 
 
 def long_date(day, weekday=False):
