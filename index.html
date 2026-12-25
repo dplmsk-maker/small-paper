@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Small Paper</title>
-<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with a one-paragraph overview and four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
+<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A stats board on top shows 16 numbers about people, the economy, AI, climate and the war in Ukraine. Each day opens with a one-paragraph overview and four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
 <meta name="description" content="The main world news, one short and simple line each.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
@@ -14,9 +14,7 @@ main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32p
 h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:12px}
 #when{color:var(--dim);font-size:16px}
-#stats{border-block:1px solid var(--line);padding:6px 0}
-#stats div{display:grid;grid-template-columns:152px repeat(4,minmax(0,1fr));gap:0 12px}
-#stats h3{font-size:16px;line-height:1.4;font-weight:500;margin:0;padding:6px 0}
+#stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;border-block:1px solid var(--line);padding:8px 0}
 #stats a,#stats p{display:block;margin:0;padding:6px 0;color:var(--dim);font-size:14.5px;line-height:1.4;text-decoration:none}
 #stats b{display:block;color:var(--ink);font-weight:500;font-size:17px;font-variant-numeric:tabular-nums}
 #stats a:hover b{text-decoration:underline;text-underline-offset:3px}
@@ -52,9 +50,11 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
+/* On a phone the numbers are four rows that scroll sideways, so the news stays near the top. */
+@media(max-width:600px){#stats{grid-template:repeat(4,auto)/none;grid-auto-flow:column;grid-auto-columns:148px;gap:0 16px;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}}
 /* Labels move above the lines before the longest headlines (60 characters) would need two rows. */
 @media(max-width:920px){summary,.rest{grid-template-columns:minmax(0,1fr)}.more{padding-left:0}.rest h3{padding-bottom:0}}
-@media(max-width:600px){#stats div{grid-template-columns:repeat(2,minmax(0,1fr))}#stats h3{grid-column:1/-1;padding-bottom:0}#stats a,#stats p{padding:4px 0 6px}summary b{font-size:18px}.rest summary b,.sum{font-size:17px}}
+@media(max-width:600px){summary b{font-size:18px}.rest summary b,.sum{font-size:17px}}
 </style></head><body><main>
 <header><h1>Small Paper</h1><span id="when" role="status"></span></header>
 <section id="stats" aria-label="Key numbers" hidden></section>
@@ -69,7 +69,7 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, why, links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
-// Stats: {checked:"2026-12-25", items:[{group:"World"|"War in Ukraine", value, label, url}]}
+// Stats: {checked:"2026-12-25", items:[{value, label, url}]}, shown four in a row. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
 const MAX=1000,FIRST=6; // MAX: stories loaded. FIRST: other stories shown per day, the rest sit behind "Show more"
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
@@ -139,13 +139,8 @@ const warDay=()=>Math.round((Date.parse(new Date().toLocaleDateString("en-CA",{t
 let stats=null;
 const showStats=x=>{
   if(x)stats=x;
-  const items=(Array.isArray(stats?.items)?stats.items:[]).filter(i=>i&&str(i.value)&&str(i.label));if(!items.length)return;
-  const cell=(v,l,url)=>{const e=el(url?"a":"p");if(url){e.href=url;e.target="_blank";e.rel="noopener";e.title="Open the source"}e.append(el("b",v),l);return e};
-  $("stats").replaceChildren(...["World","War in Ukraine"].map(g=>{
-    const d=el("div");d.append(el("h3",g));
-    if(g!=="World")d.append(cell("Day "+warDay().toLocaleString("en"),"of the full war"));
-    for(const i of items.filter(i=>i.group===g).slice(0,g==="World"?4:3))d.append(cell(str(i.value),str(i.label),/^https:\/\//.test(i.url)?i.url:""));
-    return d}));
+  const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
+  $("stats").replaceChildren(...items.map(i=>{const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}e.append(el("b",i.value),i.label);return e}));
   $("stats").hidden=false};
 $("back").addEventListener("click",()=>go(1));$("next").addEventListener("click",()=>go(-1));
 addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});

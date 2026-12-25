@@ -3,43 +3,80 @@
   "checked": "2026-12-25",
   "items": [
    {
-    "group": "World",
     "value": "8.33 billion",
-    "label": "people",
+    "label": "people in the world",
     "url": "https://atlasfigures.com/population/world/"
    },
    {
-    "group": "World",
     "value": "118 million",
-    "label": "forced to leave home",
+    "label": "people forced to leave home",
     "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf"
    },
    {
-    "group": "World",
+    "value": "3.2%",
+    "label": "world economic growth, 2026",
+    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are"
+   },
+   {
+    "value": "3.7%",
+    "label": "price rise in the US in a year",
+    "url": "https://tradingeconomics.com/united-states/inflation-cpi"
+   },
+   {
     "value": "$91",
     "label": "for a barrel of oil",
     "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
    },
    {
-    "group": "World",
+    "value": "$3,637",
+    "label": "for an ounce of gold",
+    "url": "https://fortune.com/article/current-price-of-gold-12-24-2026/"
+   },
+   {
+    "value": "1.2 billion",
+    "label": "people use ChatGPT weekly",
+    "url": "https://news.aibase.com/news/32683"
+   },
+   {
+    "value": "$730 billion",
+    "label": "Big Tech spending, with AI",
+    "url": "https://www.yieldtheory.app/research/hyperscaler-ai-capex-tracker-2026"
+   },
+   {
+    "value": "+2.05°C",
+    "label": "November heat vs 1850–1900",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+   },
+   {
     "value": "429 ppm",
     "label": "of CO₂ in the air",
     "url": "https://gml.noaa.gov/ccgg/trends/"
    },
    {
-    "group": "War in Ukraine",
+    "value": "20.9°C",
+    "label": "sea surface, November record",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+   },
+   {
+    "value": "10% less",
+    "label": "Arctic sea ice than normal",
+    "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+   },
+   {
+    "auto": "war-day",
+    "label": "days of full war in Ukraine"
+   },
+   {
     "value": "About 19%",
     "label": "of Ukraine held by Russia",
     "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
    },
    {
-    "group": "War in Ukraine",
     "value": "Almost 18,000",
-    "label": "civilians killed, UN says",
+    "label": "civilians killed in Ukraine",
     "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
    },
    {
-    "group": "War in Ukraine",
     "value": "1.7 million",
     "label": "Russian losses, Ukraine says",
     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/"
