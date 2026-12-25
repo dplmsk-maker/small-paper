@@ -50,7 +50,7 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine", main:true|false, place, line, why, links:[{name,url}]}
 // Stats: {checked:"2026-12-25", items:[{group:"World"|"War in Ukraine", value, label, url}]}
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"]]; // two lines on top of each day, then all other news
-const OPEN_DAYS=2,MAX=400; // newest days shown at once; the rest sit behind "Older news"
+const OPEN_DAYS=2,MAX=1000; // newest days shown at once; the rest sit behind "Older news"
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
 const long=d=>d.toLocaleDateString("en",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
