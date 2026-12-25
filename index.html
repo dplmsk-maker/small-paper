@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Small Paper</title>
-<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, newest day on top. Tap a line for a plain explanation and links to the sources; older days are tucked away under Older news. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with a one-paragraph overview and four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
+<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A small stats bar on top shows numbers about the world and the war in Ukraine. Each day opens with a one-paragraph overview and four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
 <meta name="description" content="The main world news, one short and simple line each.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
@@ -11,15 +11,24 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
 main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 64px}
-h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0 0 2px}
-.bar{display:flex;flex-wrap:wrap;gap:0 12px;justify-content:space-between;color:var(--dim);font-size:16px;padding-bottom:14px}
+h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:12px}
+#when{color:var(--dim);font-size:16px}
 #stats{border-block:1px solid var(--line);padding:6px 0}
 #stats div{display:grid;grid-template-columns:152px repeat(4,minmax(0,1fr));gap:0 12px}
 #stats h3{font-size:16px;line-height:1.4;font-weight:500;margin:0;padding:6px 0}
 #stats a,#stats p{display:block;margin:0;padding:6px 0;color:var(--dim);font-size:14.5px;line-height:1.4;text-decoration:none}
 #stats b{display:block;color:var(--ink);font-weight:500;font-size:17px;font-variant-numeric:tabular-nums}
 #stats a:hover b{text-decoration:underline;text-underline-offset:3px}
-h2{font-size:19px;line-height:1.4;font-weight:600;margin:42px 0 10px}
+#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:20px 0 10px;padding:4px 0;background:var(--bg)}
+h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
+#days button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
+@media(hover:hover){#days button:hover{background:var(--line)}}
+#days [aria-disabled=true]{opacity:.2;cursor:default;background:none}
+#days svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#view{position:relative}
+#view.moving{overflow:clip}
+#view .out{position:absolute;inset:0 0 auto}
 .sum{margin:0 0 16px;font-size:18px;line-height:1.55}
 .top{border-block:1px solid var(--line);padding:6px 0}
 .top summary b,.top details[open] summary b{font-weight:600}
@@ -40,8 +49,6 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 .more{padding:0 0 8px 164px;color:var(--dim);font-size:17px}
 .more p{margin:0}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;font-size:16px;text-underline-offset:3px}
-#old{display:block;margin:32px 0 0;min-height:44px;padding:0;border:0;background:none;color:var(--dim);font:500 17px Inter,system-ui,sans-serif;cursor:pointer}
-#old:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
@@ -49,27 +56,28 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 @media(max-width:920px){summary,.rest{grid-template-columns:minmax(0,1fr)}.more{padding-left:0}.rest h3{padding-bottom:0}}
 @media(max-width:600px){#stats div{grid-template-columns:repeat(2,minmax(0,1fr))}#stats h3{grid-column:1/-1;padding-bottom:0}#stats a,#stats p{padding:4px 0 6px}summary b{font-size:18px}.rest summary b,.sum{font-size:17px}}
 </style></head><body><main>
-<h1>Small Paper</h1>
-<div class="bar"><span id="today"></span><span id="when" role="status"></span></div>
+<header><h1>Small Paper</h1><span id="when" role="status"></span></header>
 <section id="stats" aria-label="Key numbers" hidden></section>
 <p id="msg">Loading the news…</p>
-<div id="recent"></div>
-<button id="old" type="button" aria-expanded="false" aria-controls="archive" hidden>Older news</button>
-<div id="archive" hidden></div>
+<nav id="days" aria-label="Choose a day" hidden>
+<button id="back" type="button" aria-label="Day before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+<h2 id="day" aria-live="polite"></h2>
+<button id="next" type="button" aria-label="Day after"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</nav>
+<div id="view"></div>
 </main><script>
 {
 // Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, why, links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
 // Stats: {checked:"2026-12-25", items:[{group:"World"|"War in Ukraine", value, label, url}]}
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
-const OPEN_DAYS=2,MAX=1000,FIRST=6; // newest days shown at once; the rest sit behind "Older news". Each day lists its FIRST other stories, the rest sit behind "Show more"
+const MAX=1000,FIRST=6; // MAX: stories loaded. FIRST: other stories shown per day, the rest sit behind "Show more"
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
-const long=d=>d.toLocaleDateString("en",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
 const key=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
-const dayName=k=>{const n=new Date(),y=new Date(n.getFullYear(),n.getMonth(),n.getDate()-1);
-  if(k===key(n))return"Today";if(k===key(y))return"Yesterday";
-  const[a,b,c]=k.split("-").map(Number);return long(new Date(a,b-1,c))};
+const dayName=k=>{const n=new Date(),y=new Date(n.getFullYear(),n.getMonth(),n.getDate()-1),[a,b,c]=k.split("-").map(Number),d=new Date(a,b-1,c);
+  const name=k===key(n)?"Today":k===key(y)?"Yesterday":d.toLocaleDateString("en-GB",{weekday:"long"});
+  return name+", "+c+" "+d.toLocaleDateString("en-GB",{month:"short"})+(a===n.getFullYear()?"":" "+a)};
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));
   return m<2?"Updated just now":m<60?`Updated ${m} minutes ago`:m<120?"Updated 1 hour ago":m<2880?`Updated ${Math.floor(m/60)} hours ago`:`Updated ${Math.floor(m/1440)} days ago`};
 // Stories are shown as text only, never as HTML, and only https links are kept.
@@ -82,7 +90,7 @@ const story=(x,label)=>{
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
 const full=new Set; // days whose whole list is shown
-const section=([k,list])=>{const s=el("section");s.append(el("h2",dayName(k)));
+const section=([k,list])=>{const s=el("section");
   if(str(days?.[k])){const p=el("p",str(days[k]));p.className="sum";s.append(p)}
   const top=el("div"),used=new Set;top.className="top";
   for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);top.append(story(x,name))}}
@@ -97,20 +105,35 @@ const section=([k,list])=>{const s=el("section");s.append(el("h2",dayName(k)));
       b.addEventListener("click",()=>set(!full.has(k)));set(full.has(k));items.append(b)}
     box.append(el("h3",used.size?"Other news":"News"),items);s.append(box)}
   return s};
-let last="",stories=[],days={};
-const head=()=>{$("today").textContent=long(new Date());$("when").textContent=last?ago(last):""};
+let last="",stories=[],days={},list=[],at=0; // list: [day, its stories], newest first; at: the day on screen
+const head=()=>{$("when").textContent=last?ago(last):""};
+const label=()=>{
+  $("days").hidden=!list.length;if(!list.length)return;
+  $("day").textContent=dayName(list[at][0]);
+  $("back").setAttribute("aria-disabled",at>=list.length-1);$("next").setAttribute("aria-disabled",at<=0)};
 const show=raw=>{
+  const day=at>0?list[at]?.[0]:""; // stay on an older day when news arrives; otherwise follow the newest
   stories=clean(raw);const byDay=new Map;
   for(const x of stories)byDay.set(x.day,[...(byDay.get(x.day)||[]),x]);
-  const all=[...byDay],open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
+  list=[...byDay];at=Math.max(0,list.findIndex(([k])=>k===day));
+  const open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
   last=stories.reduce((a,x)=>x.at>a?x.at:a,"");
-  $("recent").replaceChildren(...all.slice(0,OPEN_DAYS).map(section));
-  $("archive").replaceChildren(...all.slice(OPEN_DAYS).map(section));
+  $("view").replaceChildren(...list.slice(at,at+1).map(section));
   document.querySelectorAll("details").forEach(d=>d.open=open.has(d.dataset.id));
-  $("old").hidden=all.length<=OPEN_DAYS;
   $("msg").hidden=!!stories.length;$("msg").textContent="No news yet. The next update will appear here.";
-  head();
+  label();head();
 };
+// Slides to the day before (1) or the day after (-1).
+const go=step=>{
+  if(!list[at+step])return;
+  at+=step;label();
+  const v=$("view"),was=v.lastElementChild,now=section(list[at]);
+  if(v.getBoundingClientRect().top<0)scrollTo(0,$("stats").getBoundingClientRect().bottom+scrollY);
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return v.replaceChildren(now);
+  was.className="out";was.inert=true;v.replaceChildren(was,now);v.className="moving";
+  const move={duration:280,easing:"cubic-bezier(.3,.7,.2,1)"};
+  was.animate({transform:["none",`translateX(${step*100}%)`],opacity:[1,0]},{...move,fill:"forwards"});
+  now.animate({transform:[`translateX(${-step*100}%)`,"none"],opacity:[0,1]},move).onfinish=()=>{if(now.isConnected&&v.lastElementChild===now){was.remove();v.className=""}}};
 // The full invasion began on 24 February 2022, which counts as day 1. The date is taken in Kyiv.
 const warDay=()=>Math.round((Date.parse(new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Kyiv"}))-Date.parse("2022-02-24"))/864e5)+1;
 let stats=null;
@@ -124,7 +147,12 @@ const showStats=x=>{
     for(const i of items.filter(i=>i.group===g).slice(0,g==="World"?4:3))d.append(cell(str(i.value),str(i.label),/^https:\/\//.test(i.url)?i.url:""));
     return d}));
   $("stats").hidden=false};
-$("old").addEventListener("click",()=>{const a=$("archive"),o=a.hidden;a.hidden=!o;$("old").textContent=o?"Hide older news":"Older news";$("old").setAttribute("aria-expanded",o)});
+$("back").addEventListener("click",()=>go(1));$("next").addEventListener("click",()=>go(-1));
+addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});
+// On a phone, a sideways swipe over the news does the same as the arrows.
+let from=null;
+$("view").addEventListener("touchstart",e=>{const t=e.touches[0];from=e.touches.length===1?[t.clientX,t.clientY]:null},{passive:true});
+$("view").addEventListener("touchend",e=>{if(!from)return;const t=e.changedTouches[0],x=t.clientX-from[0],y=t.clientY-from[1];from=null;if(Math.abs(x)>50&&Math.abs(x)>2*Math.abs(y))go(x>0?1:-1)});
 const fail=()=>{if(!stories.length){$("msg").hidden=false;$("msg").textContent="Could not load the news. Please try again later."}};
 head();let shownDay=key(new Date());
 setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;showStats();if(stories.length)show(stories)}},6e4);

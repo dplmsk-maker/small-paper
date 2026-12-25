@@ -1,6 +1,6 @@
 # Small Paper
 
-The main world news, one short and simple line each. Newest day on top. Tap a line for an explanation and its sources. Only the newest two days show; the rest is behind "Older news".
+The main world news, one short and simple line each. The page shows one day at a time, and arrows move between days. Tap a line for an explanation and its sources.
 
 Website: https://dplmsk-maker.github.io/small-paper/
 
