@@ -43,10 +43,11 @@ def pick(day, kind, name, x):
             + f'<a href="{escape(x["url"])}" target="_blank" rel="noopener">{label}</a></div></details>')
 
 
-def section(day, stories, text, picks, ahead, at):
-    """One day. at: when it last changed. picks: its video, music and release. ahead: the day has no news yet, only what is expected."""
+def section(day, stories, head, text, picks, ahead, at):
+    """One day. at: when it last changed. head: the headline, the only h1 of the page. picks: its video, music and release. ahead: the day has no news yet, only what is expected."""
     when = datetime.fromisoformat(at.replace("Z", "+00:00")).astimezone(ZoneInfo("Europe/Madrid"))
     out, used = f'<p class="when" data-at="{at}">Updated {when.day} {when:%B}</p>', []  # the script says how long ago
+    out += f"<h1>{escape(head)}</h1>" if head else ""
     out += f'<p class="sum">{escape(cut(text, LIMIT))}</p>' if text else ""
     out += '<div class="block"><h2 class="sr">Main of the day</h2>'
     for kind, name in [("video", "Video"), ("music", "Music"), ("release", "Release")]:
@@ -86,7 +87,7 @@ def image(day=""):
     return f"{SITE}{path}?v={crc32((HERE / path).read_bytes()):08x}"
 
 
-def schema(day, title, about, url, published, modified, ahead):
+def schema(day, title, head, about, url, published, modified, ahead):
     """What the page is, for search engines (schema.org)."""
     maker = {"@type": "Organization", "@id": SITE + "#organization", "name": "Small Paper", "url": SITE,
              "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png", "width": 512, "height": 512}}
@@ -97,7 +98,7 @@ def schema(day, title, about, url, published, modified, ahead):
                                   "dateModified": modified, "isPartOf": {"@id": website["@id"]}, "primaryImageOfPage": image()}]
     else:
         graph = [
-            {"@type": "Article" if ahead else "NewsArticle", "@id": url + "#article", "headline": title, "description": about, "image": [image(day)],
+            {"@type": "Article" if ahead else "NewsArticle", "@id": url + "#article", "headline": head or title, "description": about, "image": [image(day)],
              "datePublished": published, "dateModified": modified, "inLanguage": "en", "isAccessibleForFree": True, "mainEntityOfPage": url,
              "author": {"@type": "Organization", "name": "Small Paper", "url": SITE}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
             {"@type": "BreadcrumbList", "itemListElement": [
@@ -111,14 +112,14 @@ def schema(day, title, about, url, published, modified, ahead):
 def main():
     template = (HERE / "template.html").read_text()
     news = json.loads((HERE / "news.json").read_text())
-    texts, days = news["days"], {}
+    texts, heads, days = news["days"], news.get("heads", {}), {}
     for x in sorted(sorted(news["stories"], key=lambda x: x["n"]), key=lambda x: (x["day"], x["at"]), reverse=True):
         days.setdefault(x["day"], []).append(x)
     # A reversed stable sort keeps equal items in their old order, so n still counts up inside one update.
     newest, ahead, soon = next(iter(days)), "", news.get("tomorrow") or {}
     if soon.get("items") and soon["day"] > newest:
         ahead = soon["day"]
-        texts = {**texts, ahead: soon["text"]}
+        texts, heads = {**texts, ahead: soon["text"]}, {**heads, ahead: soon.get("head", "")}
         days = {ahead: [{**x, "day": ahead, "at": news["stats"]["at"]} for x in sorted(soon["items"], key=lambda x: x["n"])], **days}
     order = list(days)
     changed = {d: news.get("updated", {}).get(d) or max(x["at"] for x in days[d]) for d in order}
@@ -149,7 +150,7 @@ def main():
         meta += (f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="icon" type="image/png" href="{way}favicon-96.png" sizes="96x96">\n'
                  f'<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n<link rel="manifest" href="{way}site.webmanifest">\n')
         meta += "".join(f'<link rel="{rel}" href="{way}{d}/">\n' for rel, d in links)
-        meta += schema("" if home else day, title, about, url, published, modified, day == ahead)
+        meta += schema("" if home else day, title, heads.get(day), about, url, published, modified, day == ahead)
         # All days as links, for search engines and in case news.json can't be loaded. The script draws the calendar here.
         every = "".join(f'<a href="{way}{d}/" aria-label="{long_date(d)}">{int(d[8:])}</a>' for d in order)
         html = template
@@ -161,7 +162,7 @@ def main():
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
             ('<div id="grid"></div>', f'<div id="grid">{every}</div>'),
-            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], texts.get(day, ""), news.get("picks", {}).get(day, {}), day == ahead, changed[day])}</div>'),
+            ('<div id="view"></div>', f'<div id="view" data-day="{day}">{section(day, days[day], heads.get(day, ""), texts.get(day, ""), news.get("picks", {}).get(day, {}), day == ahead, changed[day])}</div>'),
         ]:
             assert html.count(old) == 1, f"template.html must have this exactly once: {old}"
             html = html.replace(old, new)

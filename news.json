@@ -187,6 +187,38 @@
    }
   ]
  },
+ "heads": {
+  "2026-11-26": "Fuel tanker fire kills 31 in Cairo",
+  "2026-11-27": "Migrant boat found off Canary Islands",
+  "2026-11-28": "El Niño floods kill 34 in Ecuador",
+  "2026-11-29": "Ebola deaths in DR Congo pass 6,000",
+  "2026-11-30": "Duterte goes on trial in The Hague",
+  "2026-12-01": "Russia strikes Kyiv in daylight",
+  "2026-12-02": "Migrant boat sinks off Mauritania",
+  "2026-12-03": "UN: famine is close in Somalia, Sudan",
+  "2026-12-04": "Deadly riots in Indonesia's Papua",
+  "2026-12-05": "Tunnel fire kills 26 in China",
+  "2026-12-06": "Gunmen kill eight hostages in Pakistan",
+  "2026-12-07": "Village attacks kill 98 in Nigeria",
+  "2026-12-08": "UK to ban social media for under-16s",
+  "2026-12-09": "Houthi missiles hit Riyadh tower",
+  "2026-12-10": "WHO calls for Ebola truce in DR Congo",
+  "2026-12-11": "Eisenkot replaces Netanyahu in Israel",
+  "2026-12-12": "Factory blast kills 11 near Belgrade",
+  "2026-12-13": "G20 leaders meet in Miami without Kyiv",
+  "2026-12-14": "48 miners trapped after blast in India",
+  "2026-12-15": "Deadly earthquake hits northwest China",
+  "2026-12-16": "Ukraine's biggest prisoner swap begins",
+  "2026-12-17": "Sara Duterte found guilty by Senate",
+  "2026-12-18": "15 migrants die near Lampedusa",
+  "2026-12-19": "Seven protesters killed in Bangladesh",
+  "2026-12-20": "Drones hit camp and market in Darfur",
+  "2026-12-21": "North Korea to boost its nuclear arms",
+  "2026-12-22": "UN picks a stand-in leader",
+  "2026-12-23": "Russia hits Ukraine before the truce",
+  "2026-12-24": "Landslide in Peru kills at least 64",
+  "2026-12-25": "Ukraine's Christmas truce mostly holds"
+ },
  "days": {
   "2026-12-25": "A tense Christmas Day. Ukraine's truce mostly holds, but it ends tonight. The two sides discuss swapping 700 prisoners each, while 2,100 buildings in Kyiv have no heating and most of the country faces power cuts. Iran says oil ships hit mines in the Strait of Hormuz; the US denies it. El Niño floods force more than 200,000 people in Paraguay to leave home. In Rome, the Pope puts people before money and AI.",
   "2026-12-24": "A hard Christmas Eve. Russia and Ukraine blame each other for breaking their truce. A landslide in Peru kills at least 64 people, and a bomb at a funeral in Pakistan at least 27. Trump says he will sign a law to keep AI chips from China, but the US-China trade deal lasts until July. Hackers use AI to attack 51 US government bodies. The UN warns that 2027 could be hotter than 2026. Good news: a woman will lead the UN for the first time.",
@@ -4343,6 +4375,7 @@
  },
  "tomorrow": {
   "day": "2026-12-26",
+  "head": "Ukraine's Christmas truce runs out",
   "text": "What to expect on Saturday. The Christmas truce in Ukraine runs out at midnight, so fighting may start again, although Zelenskyy wants a longer pause. Talks go on about swapping 700 prisoners each. Serbia has a quiet day without campaigning before it votes for a president on Sunday. Trump can sign the law on AI chips any day until January 1. Storms may hit Sydney and Canberra. And it is a big day for football and cricket.",
   "items": [
    {
