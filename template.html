@@ -25,10 +25,10 @@ html{scroll-padding-top:235px}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:calc(26px*var(--g))}
 .logo a{color:inherit;text-decoration:none}
 .links{display:flex;margin:-10px -12px -10px 0}
-#stats,#about{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:var(--dim);font:400 16px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
-@media(hover:hover){#stats:hover,#about:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}}
-#tick{display:flex;align-items:center;width:100%;height:calc(34px + 10px*var(--g));padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
-#tick b,#board b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+#join,#about{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:var(--dim);font:400 16px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+@media(hover:hover){#join:hover,#about:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}}
+#tick{display:flex;align-items:center;width:100%;height:calc(34px + 10px*var(--g));padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;text-decoration:none}
+#tick b,.nums b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 #line{flex:1;overflow:hidden;white-space:nowrap}
 #line div{display:inline-flex;animation:run var(--time) linear infinite}
 #line span{padding-right:30px}
@@ -36,22 +36,27 @@ header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12p
 #tick:focus-visible #line div{animation-play-state:paused}
 @media(hover:hover){#tick:hover{color:var(--ink)}#tick:hover #line div{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){#line div{animation:none}}
-#board{width:min(820px,100% - 32px);max-width:none;max-height:min(86vh,900px);padding:20px 28px 28px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
-#board::backdrop{background:#0008}
+#mail{width:min(400px,100% - 32px);max-width:none;margin:auto;padding:14px 24px 26px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+#mail::backdrop{background:#0006}
 html:has(dialog[open]){overflow:hidden}
-#board header{align-items:center;padding:0}
-#asof{margin:0;color:var(--dim);font-size:14.5px}
+#mail header{align-items:center;padding:0}
+#mail h2{margin:0;font-size:19px;font-weight:600}
+#mail p{margin:6px 0 0;color:var(--dim);font-size:16px}
+#form form{display:flex;gap:8px;margin:16px 0 8px}
+#form input,#form button{min-height:44px;border:1px solid var(--line);border-radius:22px;font:400 16px Inter,system-ui,sans-serif}
+#form input{flex:1;padding:0 16px;background:none;color:inherit}#form button{padding:0 18px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
 #shut{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#all{columns:2;column-gap:44px}
-#all section{break-inside:avoid;padding-top:18px}
-#all h3{margin:0 0 4px;font-size:16px;font-weight:600}
-#all a,#all p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
-#all b{flex:none}
+/* The page with all numbers, stats/. */
+.nums{columns:2;column-gap:44px}
+.nums section{break-inside:avoid;padding-top:18px}
+.nums h2{margin:0 0 4px;font-size:16px;font-weight:600}
+.nums a,.nums p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
+.nums b{flex:none}
 .move{display:inline-block;width:1em;margin-left:.15em;font-style:normal;font-weight:500;text-align:center}
 #line .move{color:var(--ink)}
-#all span::first-letter{text-transform:uppercase}
-@media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
+.nums span::first-letter{text-transform:uppercase}
+@media(hover:hover){.nums a:hover b{text-decoration:underline;text-underline-offset:3px}}
 #days{display:flex;align-items:center;justify-content:center;gap:4px;padding:calc(30px*var(--g)) 0 calc(4px*var(--g));background:var(--bg)}
 #days p,#month{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days p{display:flex;flex-direction:column;align-items:center}
@@ -108,14 +113,15 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .more p{margin:0}
 .more .line{color:var(--ink)}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;text-underline-offset:3px}
-.plain p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
+.plain>p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
+.plain>.when{font-size:15px}.plain p a{color:inherit;text-underline-offset:3px}.plain .back{margin:-6px 0 14px;font-size:16px}.back a{display:inline-block;padding:10px 0}
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]:not(#tick){display:none!important}#tick[hidden]{visibility:hidden} /* the running line keeps its place while it loads */
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
 @media(max-width:600px){:root{--text:14.5px;--rows:14px;--edge:16px}html{scroll-padding:116px 0 82px}main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
-header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#stats,#about{font-size:15px;padding:0 10px}.links{margin-right:-10px}.when{margin-bottom:calc(6px*var(--g));font-size:13.5px}h1{margin-bottom:calc(4px*var(--g));font-size:min(18px,4.65vw)}
+header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#join,#about{font-size:15px;padding:0 10px}.links{margin-right:-10px}.when{margin-bottom:calc(6px*var(--g));font-size:13.5px}h1{margin-bottom:calc(4px*var(--g));font-size:min(18px,4.65vw)}
 #tick{height:calc(32px + 10px*var(--g));font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 /* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
@@ -126,7 +132,7 @@ header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#stats,#ab
 summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px*(.2 + .8*var(--g))) 0}
 .more{padding-left:0}
 #cal{width:100%;margin:auto 0 0;padding:12px 12px calc(16px + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:18px 18px 0 0}#grid{min-height:300px}
-#board{width:100%;height:100%;max-height:none;margin:0;padding:10px 20px 28px;border:0;border-radius:0}#all{columns:1}}
+.nums{columns:1}}
 @media(max-height:480px){#top{position:static}html{scroll-padding-top:0}}
 /* The background of a day (sky.js, looks.js). a, b, c: the sky from top to bottom; glow: its two slow lights. Without a look the page stays plain. */
 @property --a{syntax:"<color>";inherits:true;initial-value:#121212}@property --b{syntax:"<color>";inherits:true;initial-value:#121212}@property --c{syntax:"<color>";inherits:true;initial-value:#121212}@property --glow{syntax:"<color>";inherits:true;initial-value:#121212}
@@ -152,8 +158,8 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 @media(max-height:480px){[data-look] #lid{display:none}}
 @media print{[data-look] :is(#sky,#lid){display:none}}
 </style></head><body><main>
-<div id="top"><header><p class="logo">Small Paper</p><div class="links"><a id="about" href="about/">About</a><button id="stats" type="button" aria-haspopup="dialog" hidden>Stats</button></div></header>
-<button id="tick" type="button" aria-label="Show all numbers" aria-haspopup="dialog" hidden><span id="line" aria-hidden="true"></span></button>
+<div id="top"><header><p class="logo">Small Paper</p><div class="links"><a id="about" href="about/">About</a><button id="join" type="button" aria-haspopup="dialog">Subscribe</button></div></header>
+<a id="tick" href="stats/" aria-label="All numbers" hidden><span id="line" aria-hidden="true"></span></a>
 <nav id="days" aria-label="Choose a day" hidden>
 <button id="back" type="button" aria-label="Day before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
 <p><button id="pick" type="button" aria-haspopup="dialog" title="Open the calendar"><span class="sr">World news, </span><span id="day" aria-live="polite"></span></button><a id="swap" hidden></a></p>
@@ -162,8 +168,10 @@ summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px
 </div>
 <p id="msg">Loading the news…</p>
 <div id="view"></div>
-<dialog id="board" aria-labelledby="title"><header><h2 id="title">All numbers</h2><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
-<p id="asof"></p><div id="all"></div></dialog>
+<dialog id="mail" aria-labelledby="mail-title"><header><h2 id="mail-title">Subscribe</h2><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+<p>One short email a day: what happened yesterday, and what to expect today and tomorrow.</p>
+<div id="form"><p>It starts soon. The form to sign up will be here.</p></div>
+<p>Instagram and Threads are coming too.</p></dialog>
 <dialog id="cal" aria-labelledby="month"><header>
 <button id="older" type="button" aria-label="Month before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
 <h2 id="month" aria-live="polite">All pages</h2>
@@ -295,7 +303,7 @@ let peek=null,drag=null; // peek: the neighbour day shown during a swipe; drag: 
 const width=()=>$("view").clientWidth+GAP,current=()=>$("view").querySelector("section:not(.out)");
 // The address and the title of the day on screen, so that it can be shared and the browser's back button works.
 // Short links such as "../" would point elsewhere when the address changes, so they are made full first.
-document.querySelectorAll("link[href^='.'],.logo a,#about").forEach(e=>e.href=e.href);
+document.querySelectorAll("link[href^='.'],.logo a,#about,#tick").forEach(e=>e.href=e.href);
 const canon=document.querySelector("link[rel=canonical]"),site=canon?.href.replace(/\d{4}\/[\d\/]+$/,"");
 const address=()=>{const k=list[at][0];history.pushState(null,"",root+path(k));title(k)};
 // Without a day it is the home page. build.py writes the same titles into the pages.
@@ -339,16 +347,28 @@ const showStats=x=>{
   if(x)stats=x;
   const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({group:str(i.group)||"Other",value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),move:i.move,was:str(i.was),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
   const groups=new Map;for(const i of items)groups.set(i.group,[...(groups.get(i.group)||[]),i]);
-  $("all").replaceChildren(...[...groups].map(([g,a])=>{const s=el("section");s.append(el("h3",g),...a.map(i=>{
-    const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}const b=el("b",i.value);b.append(move(i));e.append(el("span",i.label),b);return e}));return s}));
   // The running line takes one number from each topic in turn. It holds everything twice, so the loop has no gap.
   const mixed=[],lists=[...groups.values()];for(let n=0;mixed.length<items.length;n++)for(const a of lists)if(a[n])mixed.push(a[n]);
   const run=el("div");run.style.setProperty("--time",items.length*4+"s");
   for(const i of[...mixed,...mixed]){const e=el("span",i.label[0].toUpperCase()+i.label.slice(1)+" ");e.append(el("b",i.value));if(i.move)e.append(move(i));run.append(e)}
-  $("line").replaceChildren(run);$("tick").hidden=$("stats").hidden=false};
-for(const b of[$("stats"),$("tick")])b.addEventListener("click",()=>{$("asof").textContent=stats?.at?ago(stats.at):"";$("board").showModal()});
-$("shut").addEventListener("click",()=>$("board").close());
-for(const d of[$("board"),$("cal")])d.addEventListener("click",e=>{if(e.target===d){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
+  $("line").replaceChildren(run);$("tick").hidden=false};
+$("join").addEventListener("click",()=>$("mail").showModal());
+// The email field appears only when FORM has the number of a form at kit.com. Without it an address would be lost.
+const FORM="";
+if(FORM){
+  const f=el("form"),i=el("input"),b=el("button","Subscribe"),note=el("p","One email every morning. Unsubscribe any time. Kit stores your address.");
+  f.method="post";f.action=`https://app.kit.com/forms/${FORM}/subscriptions`;Object.assign(i,{type:"email",name:"email_address",required:true,placeholder:"Your email",autocomplete:"email"});i.setAttribute("aria-label","Your email");
+  note.setAttribute("role","status");f.append(i,b);$("form").replaceChildren(f,note);
+  f.addEventListener("submit",async e=>{
+    e.preventDefault();b.disabled=true;
+    try{
+      const r=await fetch(f.action,{method:"POST",headers:{Accept:"application/json","Content-Type":"application/json"},body:JSON.stringify({email_address:i.value})}),j=await r.json();
+      if(j.status==="quarantined"&&/^https:\/\//.test(j.url))location.href=j.url; // Kit wants to check that this is a person
+      else if(j.status==="success"){f.remove();note.textContent="Check your inbox and confirm."}
+      else throw new Error(j.status)}
+    catch{b.disabled=false;f.submit()}})} // the form opens Kit's own page
+$("shut").addEventListener("click",()=>$("mail").close());
+for(const d of[$("mail"),$("cal")])d.addEventListener("click",e=>{if(e.target===d){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
 // The calendar shows the days of one month or the months of one year. What has no page can't be chosen.
 let scale="day",month=""; // month: the month on show, or the year ("2026") when scale is "month"
 const cell=(k,text,name)=>{

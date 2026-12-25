@@ -33,10 +33,10 @@ html{scroll-padding-top:235px}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:calc(26px*var(--g))}
 .logo a{color:inherit;text-decoration:none}
 .links{display:flex;margin:-10px -12px -10px 0}
-#stats,#about{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:var(--dim);font:400 16px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
-@media(hover:hover){#stats:hover,#about:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}}
-#tick{display:flex;align-items:center;width:100%;height:calc(34px + 10px*var(--g));padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
-#tick b,#board b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+#join,#about{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:var(--dim);font:400 16px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+@media(hover:hover){#join:hover,#about:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}}
+#tick{display:flex;align-items:center;width:100%;height:calc(34px + 10px*var(--g));padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;text-decoration:none}
+#tick b,.nums b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
 #line{flex:1;overflow:hidden;white-space:nowrap}
 #line div{display:inline-flex;animation:run var(--time) linear infinite}
 #line span{padding-right:30px}
@@ -44,22 +44,24 @@ header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12p
 #tick:focus-visible #line div{animation-play-state:paused}
 @media(hover:hover){#tick:hover{color:var(--ink)}#tick:hover #line div{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){#line div{animation:none}}
-#board{width:min(820px,100% - 32px);max-width:none;max-height:min(86vh,900px);padding:20px 28px 28px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
-#board::backdrop{background:#0008}
+#mail{width:min(400px,100% - 32px);max-width:none;margin:auto;padding:14px 24px 26px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+#mail::backdrop{background:#0006}
 html:has(dialog[open]){overflow:hidden}
-#board header{align-items:center;padding:0}
-#asof{margin:0;color:var(--dim);font-size:14.5px}
+#mail header{align-items:center;padding:0}
+#mail h2{margin:0;font-size:19px;font-weight:600}
+#mail p{margin:6px 0 0;color:var(--dim);font-size:16px}
 #shut{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#all{columns:2;column-gap:44px}
-#all section{break-inside:avoid;padding-top:18px}
-#all h3{margin:0 0 4px;font-size:16px;font-weight:600}
-#all a,#all p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
-#all b{flex:none}
+/* The page with all numbers, stats/. */
+.nums{columns:2;column-gap:44px}
+.nums section{break-inside:avoid;padding-top:18px}
+.nums h2{margin:0 0 4px;font-size:16px;font-weight:600}
+.nums a,.nums p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
+.nums b{flex:none}
 .move{display:inline-block;width:1em;margin-left:.15em;font-style:normal;font-weight:500;text-align:center}
 #line .move{color:var(--ink)}
-#all span::first-letter{text-transform:uppercase}
-@media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
+.nums span::first-letter{text-transform:uppercase}
+@media(hover:hover){.nums a:hover b{text-decoration:underline;text-underline-offset:3px}}
 #days{display:flex;align-items:center;justify-content:center;gap:4px;padding:calc(30px*var(--g)) 0 calc(4px*var(--g));background:var(--bg)}
 #days p,#month{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days p{display:flex;flex-direction:column;align-items:center}
@@ -116,14 +118,15 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 .more p{margin:0}
 .more .line{color:var(--ink)}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;text-underline-offset:3px}
-.plain p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
+.plain>p{margin:0 0 16px;font-size:var(--text);line-height:1.6}
+.plain>.when{font-size:15px}.plain a{color:inherit;text-underline-offset:3px}
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]:not(#tick){display:none!important}#tick[hidden]{visibility:hidden} /* the running line keeps its place while it loads */
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
 @media(max-width:600px){:root{--text:14.5px;--rows:14px;--edge:16px}html{scroll-padding:116px 0 82px}main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
-header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#stats,#about{font-size:15px;padding:0 10px}.links{margin-right:-10px}.when{margin-bottom:calc(6px*var(--g));font-size:13.5px}h1{margin-bottom:calc(4px*var(--g));font-size:min(18px,4.65vw)}
+header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#join,#about{font-size:15px;padding:0 10px}.links{margin-right:-10px}.when{margin-bottom:calc(6px*var(--g));font-size:13.5px}h1{margin-bottom:calc(4px*var(--g));font-size:min(18px,4.65vw)}
 #tick{height:calc(32px + 10px*var(--g));font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 /* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
@@ -134,7 +137,7 @@ header{padding-bottom:calc(18px*var(--g))}.logo,#title{font-size:22px}#stats,#ab
 summary{grid-template-columns:88px minmax(0,1fr) auto;gap:0 8px;padding:calc(7px*(.2 + .8*var(--g))) 0}
 .more{padding-left:0}
 #cal{width:100%;margin:auto 0 0;padding:12px 12px calc(16px + env(safe-area-inset-bottom));border-width:1px 0 0;border-radius:18px 18px 0 0}#grid{min-height:300px}
-#board{width:100%;height:100%;max-height:none;margin:0;padding:10px 20px 28px;border:0;border-radius:0}#all{columns:1}}
+.nums{columns:1}}
 @media(max-height:480px){#top{position:static}html{scroll-padding-top:0}}
 /* The background of a day (sky.js, looks.js). a, b, c: the sky from top to bottom; glow: its two slow lights. Without a look the page stays plain. */
 @property --a{syntax:"<color>";inherits:true;initial-value:#121212}@property --b{syntax:"<color>";inherits:true;initial-value:#121212}@property --c{syntax:"<color>";inherits:true;initial-value:#121212}@property --glow{syntax:"<color>";inherits:true;initial-value:#121212}
