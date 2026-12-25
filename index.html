@@ -10,7 +10,7 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 Inter,system-ui,sans-serif}
-main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 32px}
+main{max-width:960px;margin:auto;padding:clamp(20px,4vw,44px) clamp(20px,4vw,32px) 32px;overflow-x:clip;touch-action:pan-y pinch-zoom}
 h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0}
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:22px}
 h1{white-space:nowrap}
@@ -44,7 +44,7 @@ h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-
 @media(hover:hover){#days button:hover{background:var(--line)}}
 #days [aria-disabled=true]{opacity:.2;cursor:default;background:none}
 #view{position:relative}
-#view.moving{overflow:clip}
+#view.moving{overflow-y:clip}
 #view .out{position:absolute;inset:0 0 auto}
 .sum{margin:0 0 30px;font-size:18px;line-height:1.55}
 summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:9px 0;cursor:pointer;list-style:none}
@@ -75,12 +75,13 @@ summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
 @media(max-width:920px){.rest>div{margin-left:0}}
 /* On a phone everything is a little smaller, so that a whole day fits on one screen. */
-@media(max-width:600px){main{padding-top:18px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+@media(max-width:600px){main{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding-top:18px;padding-bottom:calc(58px + env(safe-area-inset-bottom))}
 header{padding-bottom:14px}h1{font-size:22px}#when{font-size:14px}
 #tick{height:40px;font-size:14.5px}
 #days{position:fixed;inset:auto 0 0;margin:0;padding:4px 0 calc(4px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
-#view{margin-top:20px}h2{font-size:17px}
-.sum{margin-bottom:20px;font-size:15px;line-height:1.5}
+/* The paragraph stays on top of the day, the lines sit at the bottom, above the day selector. */
+#view{flex:1;display:flex;margin-top:20px}#view section{flex:1;display:flex;flex-direction:column}#view .out{bottom:0}h2{font-size:17px}
+.sum{margin-bottom:auto;padding-bottom:20px;font-size:15px;line-height:1.5}
 summary{grid-template-columns:122px minmax(0,1fr) auto;gap:0 8px;padding:8px 0}
 summary span{font-size:14px}summary b{font-size:15.5px}
 .more{padding-left:0;font-size:15px}.more a{font-size:15px}
@@ -146,22 +147,39 @@ const show=raw=>{
   list=[...byDay];at=Math.max(0,list.findIndex(([k])=>k===day));
   const open=new Set([...document.querySelectorAll("details[open]")].map(d=>d.dataset.id));
   last=stories.reduce((a,x)=>x.at>a?x.at:a,"");
-  $("view").replaceChildren(...list.slice(at,at+1).map(section));
+  peek=drag=null;$("view").className="";$("view").replaceChildren(...list.slice(at,at+1).map(section));
   document.querySelectorAll("details").forEach(d=>d.open=open.has(d.dataset.id));
   $("msg").hidden=!!stories.length;$("msg").textContent="No news yet. The next update will appear here.";
   label();head();
 };
-// Slides to the day before (1) or the day after (-1).
-const go=step=>{
+// Days sit side by side: older ones to the left. GAP is the space between two of them while they move.
+const GAP=40,MOVE={duration:280,easing:"cubic-bezier(.3,.7,.2,1)"};
+let peek=null,drag=null; // peek: the neighbour day shown during a swipe; drag: the swipe itself
+const width=()=>$("view").clientWidth+GAP,current=()=>$("view").querySelector("section:not(.out)");
+// Slides to the day before (1) or the day after (-1), from dx pixels if a swipe already moved it.
+const go=(step,dx=0)=>{
   if(!list[at+step])return;
-  at+=step;label();
-  const v=$("view"),was=v.lastElementChild,now=section(list[at]);
+  const v=$("view"),was=current(),now=peek?.step===step?peek.node:section(list[at+step]);
+  at+=step;peek=null;label();
   if(v.getBoundingClientRect().top<0)scrollTo(0,$("tick").getBoundingClientRect().bottom+scrollY);
-  if(matchMedia("(prefers-reduced-motion:reduce)").matches)return v.replaceChildren(now);
+  now.className="";now.inert=false;now.style.transform="";
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.className="";return v.replaceChildren(now)}
   was.className="out";was.inert=true;v.replaceChildren(was,now);v.className="moving";
-  const move={duration:280,easing:"cubic-bezier(.3,.7,.2,1)"};
-  was.animate({transform:["none",`translateX(${step*100}%)`],opacity:[1,0]},{...move,fill:"forwards"});
-  now.animate({transform:[`translateX(${-step*100}%)`,"none"],opacity:[0,1]},move).onfinish=()=>{if(now.isConnected&&v.lastElementChild===now){was.remove();v.className=""}}};
+  was.animate({transform:[`translateX(${dx}px)`,`translateX(${step*width()}px)`]},{...MOVE,fill:"forwards"});
+  now.animate({transform:[`translateX(${dx-step*width()}px)`,"none"]},MOVE).onfinish=()=>{if(was.isConnected){was.remove();if(!peek)v.className=""}}};
+const follow=dx=>{
+  const v=$("view"),step=dx>0?1:-1;
+  if(peek?.step!==step){
+    peek?.node.remove();peek=null;
+    if(list[at+step]){const node=section(list[at+step]);node.className="out";node.inert=true;v.append(node);peek={step,node}}}
+  if(!peek)dx/=4; // no more days on this side: move only a little
+  v.className="moving";current().style.transform=`translateX(${dx}px)`;
+  if(peek)peek.node.style.transform=`translateX(${dx-step*width()}px)`;
+  return dx};
+const settle=dx=>{
+  const v=$("view"),now=current(),p=peek;peek=null;now.style.transform="";
+  now.animate({transform:[`translateX(${dx}px)`,"none"]},MOVE).onfinish=()=>{p?.node.remove();if(!peek)v.className=""};
+  if(p){p.node.style.transform="";p.node.animate({transform:[`translateX(${dx-p.step*width()}px)`,`translateX(${-p.step*width()}px)`]},{...MOVE,fill:"forwards"})}};
 // The full invasion began on 24 February 2022, which counts as day 1. The date is taken in Kyiv.
 const warDay=()=>Math.round((Date.parse(new Date().toLocaleDateString("en-CA",{timeZone:"Europe/Kyiv"}))-Date.parse("2022-02-24"))/864e5)+1;
 let stats=null;
@@ -181,10 +199,21 @@ $("shut").addEventListener("click",()=>$("board").close());
 $("board").addEventListener("click",e=>{if(e.target===$("board")){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
 $("back").addEventListener("click",()=>go(1));$("next").addEventListener("click",()=>go(-1));
 addEventListener("keydown",e=>{if($("board").open||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});
-// On a phone, a sideways swipe over the news does the same as the arrows.
-let from=null;
-$("view").addEventListener("touchstart",e=>{const t=e.touches[0];from=e.touches.length===1?[t.clientX,t.clientY]:null},{passive:true});
-$("view").addEventListener("touchend",e=>{if(!from)return;const t=e.changedTouches[0],x=t.clientX-from[0],y=t.clientY-from[1];from=null;if(Math.abs(x)>50&&Math.abs(x)>2*Math.abs(y))go(x>0?1:-1)});
+// On a touch screen the day follows the finger, anywhere on the page, and changes when it moved far or fast enough.
+const page=document.querySelector("main");
+page.addEventListener("touchstart",e=>{
+  if(drag?.on){settle(drag.dx);drag=null}
+  const t=e.touches[0];drag=e.touches.length===1&&list.length&&!$("board").open?{x:t.clientX,y:t.clientY,time:e.timeStamp,dx:0,on:false}:null},{passive:true});
+page.addEventListener("touchmove",e=>{
+  if(!drag)return;const t=e.touches[0],x=t.clientX-drag.x,y=t.clientY-drag.y;
+  if(!drag.on){if(Math.abs(x)<10&&Math.abs(y)<10)return;if(Math.abs(y)>=Math.abs(x)){drag=null;return}
+    drag.on=true;const v=$("view");v.querySelectorAll(".out").forEach(n=>n.remove());v.getAnimations({subtree:true}).forEach(a=>a.cancel())}
+  drag.moved=x;drag.dx=follow(x)},{passive:true});
+const drop=ok=>e=>{
+  const d=drag;drag=null;if(!d?.on)return;
+  const x=Math.abs(d.moved),far=x>width()/4||x>30&&x/(e.timeStamp-d.time)>.4;
+  if(ok&&far&&peek)go(peek.step,d.dx);else settle(d.dx)};
+page.addEventListener("touchend",drop(true));page.addEventListener("touchcancel",drop(false));
 const fail=()=>{if(!stories.length){$("msg").hidden=false;$("msg").textContent="Could not load the news. Please try again later."}};
 head();let shownDay=key(new Date());
 setInterval(()=>{head();const k=key(new Date());if(k!==shownDay){shownDay=k;showStats();if(stories.length)show(stories)}},6e4);
