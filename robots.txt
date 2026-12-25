@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dplmsk-maker.github.io/small-paper/sitemap.xml
+Sitemap: https://small-paper.com/sitemap.xml

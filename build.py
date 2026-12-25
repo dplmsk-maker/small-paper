@@ -12,7 +12,7 @@ from urllib.parse import urlsplit
 from zlib import crc32
 from zoneinfo import ZoneInfo
 
-SITE = "https://dplmsk-maker.github.io/small-paper/"  # the only place with the address: change it here when the site moves
+SITE = "https://small-paper.com/"  # the only place with the address: change it here when the site moves
 HERE = Path(__file__).parent
 MAIN = [("world", "World"), ("ukraine", "Ukraine"), ("ai", "AI"), ("climate", "Climate")]
 LIMIT = 450  # the longest paragraph of a day, in characters; the same number is in template.html
@@ -37,9 +37,9 @@ def pick(day, kind, name, x):
     """The video, the music or the release of a day. The link to it is inside the unfolded row."""
     host = re.sub(r"^www\.", "", urlsplit(x["url"]).hostname)
     label = ("Listen" if kind == "music" else "Watch") + " on YouTube" if host == "youtube.com" else f"Open {host}"
-    title = escape(x["title"])
-    return (f'<details class="main pick" data-id="{day}{kind}" name="{day}"><summary><h3><span>{name}</span> <b>{title}</b></h3></summary>'
-            '<div class="more">' + (f'<p class="line">{title}</p>' if kind == "music" else "") + (f'<p>From {escape(x["by"])}</p>' if x.get("by") else "")
+    title, short = escape(x["title"]), escape(x.get("short") or x["title"])
+    return (f'<details class="main pick" data-id="{day}{kind}" name="{day}"><summary><h3><span>{name}</span> <b>{short}</b></h3></summary>'
+            '<div class="more">' + (f'<p class="line">{title}</p>' if short != title else "") + (f'<p>From {escape(x["by"])}</p>' if x.get("by") else "")
             + f'<a href="{escape(x["url"])}" target="_blank" rel="noopener">{label}</a></div></details>')
 
 
