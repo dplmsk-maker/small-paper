@@ -1,15 +1,18 @@
 # Small Paper
 
-The main world news, one short and simple line each. The page shows one day at a time, and arrows move between days. Tap a line for an explanation and its sources.
+The main world news, one short and simple line each. The page shows one day at a time, and arrows, swiping and a calendar (click the date) move between days. Every day has its own address, such as `/2026-12-25/`. Tap a line for an explanation and its sources.
 
 Website: https://dplmsk-maker.github.io/small-paper/
 
-- `index.html`: the whole website. Nothing to install or build.
+- `template.html`: the design and the code of the page. Change this one.
 - `news.json`: the news and the numbers in the running line.
+- `build.py`: makes the home page (`index.html`), one folder with a page for each day, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
+
+Don't edit `index.html` or the day folders by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.
 
 ## How it works
 
-Twice a day Claude finds the main news, rewrites it in simple words and saves it to `news.json`. The website only displays that file, so hosting is free.
+Twice a day Claude finds the main news, rewrites it in simple words and saves it to `news.json`. Then `build.py` makes the pages. The website is only files, so hosting is free.
 
 The day of the war in Ukraine is counted by the page. Every other number links to its source.
 
