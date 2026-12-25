@@ -1,0 +1,247 @@
+{
+ "stats": {
+  "checked": "2026-12-25",
+  "items": [
+   {
+    "group": "World",
+    "value": "8.33 billion",
+    "label": "people",
+    "url": "https://atlasfigures.com/population/world/"
+   },
+   {
+    "group": "World",
+    "value": "118 million",
+    "label": "forced to leave home",
+    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf"
+   },
+   {
+    "group": "World",
+    "value": "$91",
+    "label": "for a barrel of oil",
+    "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
+   },
+   {
+    "group": "World",
+    "value": "429 ppm",
+    "label": "of CO₂ in the air",
+    "url": "https://gml.noaa.gov/ccgg/trends/"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "About 19%",
+    "label": "of Ukraine held by Russia",
+    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "Almost 18,000",
+    "label": "civilians killed, UN says",
+    "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
+   },
+   {
+    "group": "War in Ukraine",
+    "value": "1.7 million",
+    "label": "Russian losses, Ukraine says",
+    "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/"
+   }
+  ]
+ },
+ "stories": [
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T11:14:00Z",
+   "n": 1,
+   "place": "Ukraine",
+   "line": "The Christmas truce is mostly holding despite some attacks",
+   "why": "The 48-hour pause ends tonight. Ukraine and European leaders want it to last longer, but Russia has not answered.",
+   "links": [
+    {
+     "name": "TheJournal.ie",
+     "url": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T11:14:00Z",
+   "n": 2,
+   "place": "Bangladesh",
+   "line": "A former leader plans to go home despite a death sentence",
+   "why": "Sheikh Hasina fled to India in 2024 after big protests. Officials say they will arrest her if she comes back.",
+   "links": [
+    {
+     "name": "3News",
+     "url": "https://3news.com/news/world/sheikh-hasina-return-bangladesh-death-sentence"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-25T11:14:00Z",
+   "n": 3,
+   "place": "Vatican",
+   "line": "The Pope says people must matter more than money and AI",
+   "why": "He spoke at the Christmas Day service in Rome. He has called artificial intelligence the biggest challenge for humanity.",
+   "links": [
+    {
+     "name": "AP via ClickOrlando",
+     "url": "https://www.clickorlando.com/business/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 1,
+   "place": "Ukraine",
+   "line": "Russia and Ukraine blame each other for breaking a truce",
+   "why": "The 48-hour Christmas pause in fighting began late on December 23. Two more short pauses are planned, for New Year and Orthodox Christmas.",
+   "links": [
+    {
+     "name": "LBC",
+     "url": "https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/"
+    },
+    {
+     "name": "RFE/RL",
+     "url": "https://www.rferl.org/a/russia-ukraine-christmas-ceasefire-russian-missile-attack/33926992.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 2,
+   "place": "Peru",
+   "line": "A landslide in Peru has killed at least 64 people",
+   "why": "Heavy rain sent mud over a main road and pushed cars into a river. The number of dead rose from 54 in one day.",
+   "links": [
+    {
+     "name": "Yahoo News",
+     "url": "https://www.yahoo.com/news/weather-news/articles/death-toll-landslide-southern-peru-194757364.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 3,
+   "place": "Pakistan",
+   "line": "A bomb at a funeral in Pakistan killed at least 27 people",
+   "why": "It happened in a village near the border with Afghanistan. No group has said it did it.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 4,
+   "place": "US and China",
+   "line": "The US says its trade deal with China will last until July",
+   "why": "The deal limits the extra taxes both countries put on each other's goods. It was due to end on January 10.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 5,
+   "place": "United Nations",
+   "line": "A woman will lead the United Nations for the first time",
+   "why": "Catherine Pollard of Guyana takes over for two months from January 1, while countries keep looking for a permanent leader.",
+   "links": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169065"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 6,
+   "place": "Finland",
+   "line": "Finland shot down an object that flew in from Russia's side",
+   "why": "Officials think it was a drone or a missile. Nobody was hurt, and they do not know yet who launched it.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 7,
+   "place": "Lebanon",
+   "line": "Protesters blocked roads in Beirut, the capital of Lebanon",
+   "why": "They support Hezbollah, an armed group backed by Iran. The government wants to take away its weapons.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053409/hezbollah-blocks-beirut-roads-for-hours"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 8,
+   "place": "Kenya",
+   "line": "Kenya says its Ebola outbreak is over",
+   "why": "Nine people caught the deadly virus and two died. A much bigger outbreak continues in Congo.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/kenya-declared-ebola-free-after-42-days-with-no-new-infections"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-24",
+   "at": "2026-12-24T23:48:00Z",
+   "n": 9,
+   "place": "Space",
+   "line": "The Christmas Eve full moon is the closest since 2018",
+   "why": "The Moon's path is not a perfect circle, so sometimes it comes nearer to Earth. Then it looks a little bigger and brighter.",
+   "links": [
+    {
+     "name": "Fox Weather",
+     "url": "https://www.foxweather.com/earth-space/biggest-supermoon-2026-light-up-sky-christmas-eve"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/is-christmas-eve-supermoon-biggest-supermoon-2026-how-big-uk"
+    }
+   ]
+  }
+ ]
+}
