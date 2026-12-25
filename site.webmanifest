@@ -1,0 +1,22 @@
+{
+ "name": "Small Paper",
+ "short_name": "Small Paper",
+ "description": "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day.",
+ "lang": "en",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

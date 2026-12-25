@@ -7,8 +7,15 @@ Website: https://dplmsk-maker.github.io/small-paper/
 - `template.html`: the design and the code of the page. Change this one.
 - `news.json`: the news, the video, music and release of each day, what is expected tomorrow, and the numbers in the running line.
 - `build.py`: makes the home page (`index.html`), one folder with a page for each day, and `sitemap.xml` from the two files above. Run `python3 build.py` after every change. It needs only Python.
+- `cards.py`: draws the preview image of each day (shown when a link is shared) and the icons, with the font in `fonts/`. Run it before `build.py`. It needs Pillow (`pip install pillow`).
 
 Don't edit `index.html` or the day folders by hand, because `build.py` writes them again. Each page has its news in the HTML, so search engines can read it.
+
+## Search engines
+
+`build.py` writes the title, description, canonical address, preview tags and schema (schema.org) of every page, and `sitemap.xml`, `robots.txt` and `site.webmanifest`. The words come from `seo` in `news.json`.
+
+To move the site to another address, change `SITE` at the top of `build.py` and run it again. Everything else follows.
 
 ## How it works
 

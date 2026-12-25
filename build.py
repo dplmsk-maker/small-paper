@@ -1,6 +1,6 @@
 """Makes the pages of the site from template.html and news.json: the home page, one page per day and the sitemap.
 
-Run it after every change: python3 build.py
+Run it after every change: python3 build.py (and cards.py before it, for the preview images)
 Every page has its news in the HTML, so search engines can read it without running the script.
 """
 import json
@@ -8,17 +8,20 @@ import re
 from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from zlib import crc32
 from zoneinfo import ZoneInfo
 
-SITE = "https://dplmsk-maker.github.io/small-paper/"
+SITE = "https://dplmsk-maker.github.io/small-paper/"  # the only place with the address: change it here when the site moves
 HERE = Path(__file__).parent
 MAIN = [("world", "Main in the world"), ("ukraine", "Main in Ukraine"), ("ai", "Main on AI"), ("climate", "Main on Climate")]
-HOME_TITLE = "Small Paper: the main world news in simple words"
-HOME_TEXT = "One short paragraph and four lines a day: the main news in the world, in Ukraine, on AI and on climate, in simple words."
+HOME_TITLE = "World news today in simple words | Small Paper"
+HOME_TEXT = "The main world news today in one short paragraph: the world, Ukraine, AI and climate, in simple words and with sources. Updated twice a day."
+START = "2026-12-25T11:14:00Z"  # the site went online; the days before were added then, so this is their real publishing time
 
 
 def story(x, label=""):
-    head = (f"<span>{label}</span>" if label else "") + f"<b>{escape(x.get('short') or x['line'])}</b>"
+    tag = "h2" if label else "h3"
+    head = f"<{tag}>" + (f"<span>{label}</span> " if label else "") + f"<b>{escape(x.get('short') or x['line'])}</b></{tag}>"
     more = f'<p class="line">{escape(x["line"])}</p>' if x.get("short") else ""
     more += f"<p>{escape(x['why'])}</p>" if x.get("why") else ""
     more += "".join(f'<a href="{escape(l["url"])}" target="_blank" rel="noopener">{escape(l["name"])}</a>'
@@ -40,8 +43,8 @@ def section(day, stories, text, picks, ahead, at):
             out += story(x, name)
     rest = [x for x in stories if x not in used]
     if rest:
-        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><span>{"Also expected" if ahead else "Other news" if used else "News"}</span>'
-                f'<b>{len(rest)}{"" if ahead else " story" if len(rest) == 1 else " stories"}</b></summary><div>'
+        out += (f'<details class="rest" data-id="{day}rest" name="{day}"><summary><h2><span>{"Also expected" if ahead else "Other news" if used else "News"}</span> '
+                f'<b>{len(rest)}{"" if ahead else " story" if len(rest) == 1 else " stories"}</b></h2></summary><div>'
                 + "".join(map(story, rest)) + "</div></details>")
     rows = "".join(f'<p><span>{name}</span><a href="{escape(x["url"])}" target="_blank" rel="noopener"'
                    + (f' title="{escape(x["by"])}"' if x.get("by") else "") + f'>{escape(x["title"])}</a></p>'
@@ -67,6 +70,34 @@ def cut(text, size=155):
     return out.strip() or text[:size]
 
 
+def image(day=""):
+    """The address of the preview image that cards.py drew. The number at the end changes with the image, so that no old copy is shown."""
+    path = f"{day}/card.png" if day and (HERE / day / "card.png").exists() else "card.png"
+    return f"{SITE}{path}?v={crc32((HERE / path).read_bytes()):08x}"
+
+
+def schema(day, title, about, url, published, modified, ahead):
+    """What the page is, for search engines (schema.org)."""
+    maker = {"@type": "Organization", "@id": SITE + "#organization", "name": "Small Paper", "url": SITE,
+             "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png", "width": 512, "height": 512}}
+    website = {"@type": "WebSite", "@id": SITE + "#website", "name": "Small Paper", "url": SITE, "description": HOME_TEXT,
+               "inLanguage": "en", "publisher": {"@id": maker["@id"]}}
+    if not day:
+        graph = [website, maker, {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": about, "inLanguage": "en",
+                                  "dateModified": modified, "isPartOf": {"@id": website["@id"]}, "primaryImageOfPage": image()}]
+    else:
+        graph = [
+            {"@type": "Article" if ahead else "NewsArticle", "@id": url + "#article", "headline": title, "description": about, "image": [image(day)],
+             "datePublished": published, "dateModified": modified, "inLanguage": "en", "isAccessibleForFree": True, "mainEntityOfPage": url,
+             "author": {"@type": "Organization", "name": "Small Paper", "url": SITE}, "publisher": {"@id": maker["@id"]}, "isPartOf": {"@id": website["@id"]}},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Small Paper", "item": SITE},
+                {"@type": "ListItem", "position": 2, "name": long_date(day), "item": url}]},
+            website, maker]
+    text = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{text}</script>\n'
+
+
 def main():
     template = (HERE / "template.html").read_text()
     news = json.loads((HERE / "news.json").read_text())
@@ -84,26 +115,38 @@ def main():
 
     def page(day, home):
         way = "./" if home else "../"
-        lead = next((x for x in days[day] if x["main"] and x["group"] == "world"), None)
-        title = HOME_TITLE if home else f"News {long_date(day)}" + (f": {lead['short']}" if lead and lead.get("short") else "") + " | Small Paper"
-        if day == ahead:
-            title = f"What to expect on {long_date(day)} | Small Paper"
-        about = HOME_TEXT if home else cut(texts.get(day) or days[day][0]["line"])
-        url = SITE if home else f"{SITE}{day}/"
+        words = news.get("seo", {}).get(day, {})
+        title = ("What to expect on " if day == ahead else "World news ") + long_date(day) + (f": {words['topics']}" if words else "")
+        about = words.get("text") or cut(texts.get(day) or days[day][0]["line"])
+        url = f"{SITE}{day}/"
+        if home:
+            title, about, url = HOME_TITLE, HOME_TEXT, SITE
+        published = news["stats"]["at"] if day == ahead else max(START, min(x["at"] for x in days[day]))
+        modified = max(published, changed[day])
         at = order.index(day)
         links = [("prev", order[at + 1])] if at + 1 < len(order) else []
         links += [("next", order[at - 1])] if at else []
         meta = f'<title>{escape(title)}</title>\n<meta name="description" content="{escape(about)}">\n<link rel="canonical" href="{url}">\n'
-        meta += "".join(f'<meta property="og:{k}" content="{escape(v)}">\n' for k, v in
-                        [("site_name", "Small Paper"), ("type", "website" if home else "article"), ("title", title), ("description", about), ("url", url)])
+        meta += '<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">\n'
+        picture = "Small Paper: " + ("World news in simple words" if home else title)
+        og = [("og:site_name", "Small Paper"), ("og:locale", "en_GB"), ("og:type", "website" if home else "article"), ("og:title", title),
+              ("og:description", about), ("og:url", url), ("og:image", image("" if home else day)), ("og:image:width", "1200"),
+              ("og:image:height", "630"), ("og:image:alt", picture)]
+        og += [] if home else [("article:published_time", published), ("article:modified_time", modified)]
+        meta += "".join(f'<meta property="{k}" content="{escape(v)}">\n' for k, v in og)
+        meta += '<meta name="twitter:card" content="summary_large_image">\n'
+        meta += '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">\n<meta name="theme-color" content="#121212" media="(prefers-color-scheme:dark)">\n'
+        meta += (f'<link rel="icon" href="{way}favicon.ico" sizes="48x48">\n<link rel="icon" type="image/png" href="{way}favicon-96.png" sizes="96x96">\n'
+                 f'<link rel="apple-touch-icon" href="{way}apple-touch-icon.png">\n<link rel="manifest" href="{way}site.webmanifest">\n')
         meta += "".join(f'<link rel="{rel}" href="{way}{d}/">\n' for rel, d in links)
+        meta += schema("" if home else day, title, about, url, published, modified, day == ahead)
         # All days as links, for search engines and in case news.json can't be loaded. The script draws the calendar here.
         every = "".join(f'<a href="{way}{d}/" aria-label="{long_date(d)}">{int(d[8:])}</a>' for d in order)
         html = template
         for old, new in [
-            ('<html lang="en">', f'<html lang="en" data-root="{way}"' + ("" if home else f' data-day="{day}"') + ">"),
+            ('<html lang="en">', f'<html lang="en" data-root="{way}"' + ("" if home else f' data-day="{day}" data-home="{escape(HOME_TITLE)}"') + ">"),
             ("<title>Small Paper</title>\n", meta),
-            ("<h1>Small Paper</h1>", f'<h1><a href="{way}">Small Paper</a></h1>'),
+            ('<p class="logo">Small Paper</p>', f'<p class="logo"><a href="{way}">Small Paper</a></p>'),
             ('<p id="msg">Loading the news…</p>', '<p id="msg" hidden></p>'),
             ('aria-label="Choose a day" hidden>', 'aria-label="Choose a day">'),
             ('<span id="day" aria-live="polite"></span>', f'<span id="day" aria-live="polite">{long_date(day, True)}</span>'),
@@ -122,7 +165,12 @@ def main():
     urls = [(SITE, changed[newest])] + [(f"{SITE}{d}/", changed[d]) for d in order]
     (HERE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"<url><loc>{u}</loc><lastmod>{at[:10]}</lastmod></url>\n" for u, at in urls) + "</urlset>\n")
+        + "".join(f"<url><loc>{u}</loc><lastmod>{at}</lastmod></url>\n" for u, at in urls) + "</urlset>\n")
+    (HERE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
+    (HERE / "site.webmanifest").write_text(json.dumps({
+        "name": "Small Paper", "short_name": "Small Paper", "description": HOME_TEXT, "lang": "en", "start_url": "./", "display": "browser",
+        "background_color": "#ffffff", "theme_color": "#ffffff",
+        "icons": [{"src": f"icon-{n}.png", "sizes": f"{n}x{n}", "type": "image/png"} for n in (192, 512)]}, indent=1) + "\n")
     print(f"{len(order) - bool(ahead)} days, {len(news['stories'])} stories, {len(news.get('picks', {}))} days with video, music and release, "
           + (f"expected: {ahead}" if ahead else "nothing expected"))
 
