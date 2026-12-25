@@ -5,7 +5,7 @@ The main world news, one short and simple line each. The page shows one day at a
 Website: https://dplmsk-maker.github.io/small-paper/
 
 - `index.html`: the whole website. Nothing to install or build.
-- `news.json`: the news and the numbers in the stats bar.
+- `news.json`: the news and the numbers in the running line.
 
 ## How it works
 

@@ -1,85 +1,156 @@
 {
  "stats": {
   "checked": "2026-12-25",
+  "at": "2026-12-25T12:20:00Z",
   "items": [
    {
-    "value": "8.33 billion",
-    "label": "people in the world",
-    "url": "https://atlasfigures.com/population/world/"
+    "group": "Crypto",
+    "value": "$50,084",
+    "label": "bitcoin",
+    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
    },
    {
-    "value": "118 million",
-    "label": "people forced to leave home",
-    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf"
+    "group": "Crypto",
+    "value": "$1,595",
+    "label": "ether",
+    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
    },
    {
-    "value": "3.2%",
-    "label": "world economic growth, 2026",
-    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are"
+    "group": "Crypto",
+    "value": "$62",
+    "label": "solana",
+    "url": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
    },
    {
-    "value": "3.7%",
-    "label": "price rise in the US in a year",
-    "url": "https://tradingeconomics.com/united-states/inflation-cpi"
+    "group": "Crypto",
+    "value": "$1.8 trillion",
+    "label": "all crypto together",
+    "url": "https://coincodex.com/article/97518/daily-market-update-for-december-25-2026"
    },
    {
+    "group": "Crypto",
+    "value": "15 of 100",
+    "label": "fear and greed index",
+    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026"
+   },
+   {
+    "group": "Economy",
+    "value": "7,431",
+    "label": "S&P 500, US stocks",
+    "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+   },
+   {
+    "group": "Economy",
     "value": "$91",
     "label": "barrel of oil",
     "url": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
    },
    {
+    "group": "Economy",
     "value": "$3,637",
     "label": "ounce of gold",
     "url": "https://fortune.com/article/current-price-of-gold-12-24-2026/"
    },
    {
+    "group": "Economy",
+    "value": "$1.07",
+    "label": "one euro",
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+   },
+   {
+    "group": "Economy",
+    "value": "₴44.95",
+    "label": "one US dollar in Ukraine",
+    "url": "https://112.ua/en/nacionalnij-bank-vstanoviv-kurs-grivni-do-dolara-na-25-grudna-2026-roku-4495-grn-za-dolar-206921"
+   },
+   {
+    "group": "Economy",
+    "value": "3.7%",
+    "label": "price rise in the US in a year",
+    "url": "https://tradingeconomics.com/united-states/inflation-cpi"
+   },
+   {
+    "group": "Economy",
+    "value": "3.2%",
+    "label": "world economic growth, 2026",
+    "url": "https://financeintime.com/news/2026/12/04/oecd-lifts-2026-world-growth-forecast-to-3-2-pct-but-warns-its-buffers-are"
+   },
+   {
+    "group": "AI",
     "value": "1.2 billion",
     "label": "people use ChatGPT weekly",
     "url": "https://news.aibase.com/news/32683"
    },
    {
+    "group": "AI",
     "value": "$730 billion",
     "label": "Big Tech spending, with AI",
     "url": "https://www.yieldtheory.app/research/hyperscaler-ai-capex-tracker-2026"
    },
    {
+    "group": "AI",
+    "value": "$3.4 trillion",
+    "label": "value of Nvidia, AI chips",
+    "url": "https://companiesmarketcap.com/nvidia/marketcap/"
+   },
+   {
+    "group": "Climate",
     "value": "+2.05°C",
     "label": "November heat vs 1850–1900",
     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
    },
    {
+    "group": "Climate",
     "value": "429 ppm",
     "label": "CO₂ in the air",
     "url": "https://gml.noaa.gov/ccgg/trends/"
    },
    {
+    "group": "Climate",
     "value": "20.9°C",
     "label": "sea surface, November record",
     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
    },
    {
+    "group": "Climate",
     "value": "−10%",
     "label": "Arctic sea ice vs normal",
     "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
    },
    {
+    "group": "War in Ukraine",
     "auto": "war-day",
     "label": "days of full war in Ukraine"
    },
    {
+    "group": "War in Ukraine",
     "value": "About 19%",
     "label": "Ukraine held by Russia",
     "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
    },
    {
+    "group": "War in Ukraine",
     "value": "Almost 18,000",
     "label": "civilians killed in Ukraine",
     "url": "https://www.russiamatters.org/news/russia-ukraine-war-report-card/russia-ukraine-war-report-card-dec-23-2026"
    },
    {
+    "group": "War in Ukraine",
     "value": "1.7 million",
     "label": "Russian losses, Ukraine says",
     "url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/"
+   },
+   {
+    "group": "People",
+    "value": "8.33 billion",
+    "label": "people in the world",
+    "url": "https://atlasfigures.com/population/world/"
+   },
+   {
+    "group": "People",
+    "value": "118 million",
+    "label": "people forced to leave home",
+    "url": "https://www.unhcr.org/sites/default/files/docs/default/2026-11/mid-year-trends-report-2026.pdf"
    }
   ]
  },
@@ -106,7 +177,8 @@
     }
    ],
    "group": "ukraine",
-   "main": true
+   "main": true,
+   "short": "Truce mostly holding"
   },
   {
    "day": "2026-12-25",
@@ -142,7 +214,8 @@
     }
    ],
    "group": "ai",
-   "main": true
+   "main": true,
+   "short": "Pope: people before AI"
   },
   {
    "day": "2026-12-24",
@@ -162,7 +235,8 @@
     }
    ],
    "group": "ukraine",
-   "main": true
+   "main": true,
+   "short": "Both say truce broken"
   },
   {
    "day": "2026-12-24",
@@ -182,7 +256,8 @@
     }
    ],
    "group": "world",
-   "main": true
+   "main": true,
+   "short": "Peru landslide: 64 dead"
   },
   {
    "day": "2026-12-24",
@@ -386,7 +461,8 @@
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
     }
-   ]
+   ],
+   "short": "Iran: ships hit mines"
   },
   {
    "day": "2026-12-25",
@@ -474,7 +550,8 @@
      "name": "Reuters via Yahoo",
      "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
     }
-   ]
+   ],
+   "short": "US to limit AI chips"
   },
   {
    "day": "2026-12-24",
@@ -606,7 +683,8 @@
      "name": "SBS News",
      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008907622"
     }
-   ]
+   ],
+   "short": "Deadly El Niño floods"
   },
   {
    "day": "2026-12-24",
@@ -622,7 +700,8 @@
      "name": "Al Jazeera",
      "url": "https://aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong"
     }
-   ]
+   ],
+   "short": "2027 may be hotter"
   },
   {
    "day": "2026-12-24",

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Small Paper</title>
-<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A stats board on top shows 16 numbers about people, the economy, AI, climate and the war in Ukraine. Each day opens with a one-paragraph overview and four lines: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
+<meta name="claude:search" content="A running log of the main world news, one short line per story in simple words, one day at a time, with arrows to move between days. Tap a line for a plain explanation and links to the sources. A running line of numbers on top, like on TV, opens a view with all numbers by topic: crypto, economy, AI, climate, the war in Ukraine and people. Each day opens with a one-paragraph overview and four very short lines that unfold: the main story in the world, in Ukraine, on AI and on climate. Very plain: one simple font, thin grey lines, white page. Also: news digest, headlines, daily briefing, news feed.">
 <meta name="description" content="The main world news, one short and simple line each.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
@@ -15,57 +15,79 @@ h1{font-size:25px;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:0
 header{display:flex;align-items:baseline;justify-content:space-between;gap:0 12px;padding-bottom:12px}
 h1{white-space:nowrap}
 #when{color:var(--dim);font-size:16px;text-align:right}
-#stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;border-block:1px solid var(--line);padding:8px 0}
-#stats a,#stats p{display:block;margin:0;padding:6px 0;color:var(--dim);font-size:14.5px;line-height:1.4;text-decoration:none}
-#stats .all{display:none}
-#stats b{display:block;color:var(--ink);font-weight:500;font-size:17px;font-variant-numeric:tabular-nums}
-@media(hover:hover){#stats a:hover b{text-decoration:underline;text-underline-offset:3px}}
-#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:20px 0 10px;padding:4px 0;background:var(--bg)}
+#tick{display:flex;align-items:center;gap:12px;width:100%;height:44px;padding:0;border:0;border-block:1px solid var(--line);background:none;color:var(--dim);font:400 15px Inter,system-ui,sans-serif;cursor:pointer;text-align:left}
+#tick b,#board b{color:var(--ink);font-weight:500;font-variant-numeric:tabular-nums}
+#line{flex:1;overflow:hidden;white-space:nowrap;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),#0000);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),#0000)}
+#line div{display:inline-flex;animation:run var(--time) linear infinite}
+#line span{padding-right:30px}
+@keyframes run{to{transform:translateX(-50%)}}
+#tick:focus-visible #line div{animation-play-state:paused}
+@media(hover:hover){#tick:hover{color:var(--ink)}#tick:hover #line div{animation-play-state:paused}}
+@media(prefers-reduced-motion:reduce){#line div{animation:none}}
+#board{width:min(820px,100% - 32px);max-width:none;max-height:min(86vh,900px);padding:20px 28px 28px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+#board::backdrop{background:#0008}
+html:has(#board[open]){overflow:hidden}
+#board header{align-items:center;padding:0}
+#asof{margin:0;color:var(--dim);font-size:14.5px}
+#shut{display:grid;place-items:center;width:44px;height:44px;margin-right:-12px;padding:0;border:0;background:none;color:inherit;cursor:pointer}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#all{columns:2;column-gap:44px}
+#all section{break-inside:avoid;padding-top:18px}
+#all h3{margin:0 0 4px;font-size:16px;font-weight:600}
+#all a,#all p{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0;padding:6px 0;border-top:1px solid var(--line);color:var(--dim);font-size:15px;text-decoration:none}
+#all b{flex:none}
+#all span::first-letter{text-transform:uppercase}
+@media(hover:hover){#all a:hover b{text-decoration:underline;text-underline-offset:3px}}
+#days{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:center;gap:4px;margin:10px 0 4px;padding:4px 0;background:var(--bg)}
 h2{font-size:19px;line-height:1.4;font-weight:600;margin:0;min-width:210px;text-align:center}
 #days button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer}
 @media(hover:hover){#days button:hover{background:var(--line)}}
 #days [aria-disabled=true]{opacity:.2;cursor:default;background:none}
-#days svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #view{position:relative}
 #view.moving{overflow:clip}
 #view .out{position:absolute;inset:0 0 auto}
 .sum{margin:0 0 16px;font-size:18px;line-height:1.55}
-.top{border-block:1px solid var(--line);padding:6px 0}
-.top summary b,.top details[open] summary b{font-weight:600}
-summary{display:grid;grid-template-columns:152px minmax(0,1fr);gap:0 12px;align-items:baseline;padding:8px 0;cursor:pointer;list-style:none}
+summary{display:grid;grid-template-columns:152px minmax(0,1fr) auto;gap:0 12px;align-items:baseline;padding:9px 0;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary span{color:var(--dim);font-size:16px}
-summary b{font-weight:400;font-size:19px;line-height:1.45;overflow-wrap:anywhere}
-details[open] summary b{font-weight:500}
-summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.rest{display:grid;grid-template-columns:152px minmax(0,1fr);gap:0 12px;padding-top:6px}
-.rest h3{margin:0;padding:11px 0;color:var(--dim);font-size:16px;line-height:1.6;font-weight:400}
-.rest details+details{border-top:1px solid var(--line)}
-.rest summary{display:block;padding:10px 0}
-.rest summary b{display:block;font-size:18px}
+summary b{font-weight:400;font-size:18px;line-height:1.45;overflow-wrap:anywhere}
+#view section>details{border-top:1px solid var(--line)}
+#view section>details>summary::after{content:"+";color:var(--dim);line-height:1}
+#view section>details[open]>summary::after{content:"\2013"}
+.main>summary b{font-weight:600}
+@media(hover:hover){summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+.rest>div{margin-left:164px;padding-bottom:8px}
+.rest div summary{display:block}
+.rest div details{border-top:1px solid var(--line)}
+.rest div details[open] summary b{font-weight:500}
 .rest .more{padding-left:0}
+.more{padding-left:0}
 .all{border:0;border-top:1px solid var(--line);width:100%;min-height:44px;padding:0;background:none;color:var(--dim);font:500 16px Inter,system-ui,sans-serif;text-align:left;cursor:pointer}
 .all:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .more{padding:0 0 8px 164px;color:var(--dim);font-size:17px}
 .more p{margin:0}
+.more .line{color:var(--ink);font-weight:500}
 .more a{display:inline-block;padding:7px 0;margin-right:14px;color:inherit;font-size:16px;text-underline-offset:3px}
 #msg{margin:40px 0;color:var(--dim)}
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid #326891;outline-offset:3px}
-/* On a phone the board is a plain list, name on the left and number on the right. Four numbers show first. */
-@media(max-width:600px){#stats{display:block;padding:6px 0}
-#stats a,#stats p{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;font-size:15px}
-#stats b{flex:none;font-size:15px}
-#stats span::first-letter{text-transform:uppercase}
-#when{font-size:14.5px}
-#stats:not(.full) .extra{display:none}
-#stats .all{display:block;border:0;min-height:40px;font-size:15px}}
-/* Labels move above the lines before the longest headlines (60 characters) would need two rows. */
-@media(max-width:920px){summary,.rest{grid-template-columns:minmax(0,1fr)}.more{padding-left:0}.rest h3{padding-bottom:0}}
-@media(max-width:600px){summary b{font-size:18px}.rest summary b,.sum{font-size:17px}}
+@media(max-width:920px){.rest>div{margin-left:0}}
+/* On a phone everything is a little smaller, so that a whole day fits on one screen. */
+@media(max-width:600px){main{padding-top:14px}
+header{padding-bottom:8px}h1{font-size:22px}#when{font-size:14px}
+#tick{height:40px;font-size:14.5px}
+#days{margin:4px 0 0;padding:2px 0}h2{font-size:17px}
+.sum{margin-bottom:12px;font-size:15px;line-height:1.5}
+summary{grid-template-columns:122px minmax(0,1fr) auto;gap:0 8px;padding:8px 0}
+summary span{font-size:14px}summary b{font-size:15.5px}
+.more{padding-left:0;font-size:15px}.more a{font-size:15px}
+#board{width:100%;height:100%;max-height:none;margin:0;padding:10px 20px 28px;border:0;border-radius:0}#all{columns:1}}
+@media(max-width:380px){summary{grid-template-columns:108px minmax(0,1fr) auto}summary span{font-size:13px}summary b{font-size:15px}}
 </style></head><body><main>
 <header><h1>Small Paper</h1><span id="when" role="status"></span></header>
-<section id="stats" aria-label="Key numbers" hidden></section>
+<button id="tick" type="button" aria-label="Show all numbers" aria-haspopup="dialog" hidden><span id="line" aria-hidden="true"></span><span aria-hidden="true">All</span></button>
+<dialog id="board" aria-labelledby="title"><header><h1 id="title">All numbers</h1><button id="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+<p id="asof"></p><div id="all"></div></dialog>
 <p id="msg">Loading the news…</p>
 <nav id="days" aria-label="Choose a day" hidden>
 <button id="back" type="button" aria-label="Day before"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -75,12 +97,12 @@ summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-und
 <div id="view"></div>
 </main><script>
 {
-// Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, why, links:[{name,url}]}
+// Each story: {day:"2026-12-25", at:"<ISO time it was posted>", n:1, group:"world"|"ukraine"|"ai"|"climate", main:true|false, place, line, short, why,  links:[{name,url}]}
 // Days: {"2026-12-25":"<one paragraph about the whole day>"}
-// Stats: {checked:"2026-12-25", items:[{value, label, url}]}, shown four in a row. An item with auto:"war-day" gets its value from warDay().
+// short: the main stories in a few words, for the folded view.
+// Stats: {checked:"2026-12-25", at:"<ISO time>", items:[{group, value, label, url}]}. An item with auto:"war-day" gets its value from warDay().
 const MAIN=[["world","Main in the world"],["ukraine","Main in Ukraine"],["ai","Main on AI"],["climate","Main on Climate"]]; // these lines on top of each day, then all other news
-const KEY=[4,6,8,12]; // stats shown first on a phone: oil, ChatGPT, heat, days of war
-const MAX=1000,FIRST=6; // MAX: stories loaded. FIRST: other stories shown per day, the rest sit behind "Show more"
+const MAX=1000; // stories loaded
 const $=i=>document.getElementById(i),str=v=>typeof v==="string"?v.trim():"";
 const el=(t,text)=>{const e=document.createElement(t);if(text)e.textContent=text;return e};
 const key=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,"0")).join("-");
@@ -90,29 +112,22 @@ const dayName=k=>{const n=new Date(),y=new Date(n.getFullYear(),n.getMonth(),n.g
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4));
   return m<2?"Updated just now":m<60?`Updated ${m} minutes ago`:m<120?"Updated 1 hour ago":m<2880?`Updated ${Math.floor(m/60)} hours ago`:`Updated ${Math.floor(m/1440)} days ago`};
 // Stories are shown as text only, never as HTML, and only https links are kept.
-const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:MAIN.some(([g])=>g===x.group)?x.group:"world",main:x.main===true,place:str(x.place),line:str(x.line),why:str(x.why),
+const clean=a=>a.filter(x=>x&&str(x.line)&&/^\d{4}-\d\d-\d\d$/.test(x.day)).map(x=>({day:x.day,at:str(x.at),n:Number(x.n)||0,group:MAIN.some(([g])=>g===x.group)?x.group:"world",main:x.main===true,place:str(x.place),line:str(x.line),short:str(x.short),why:str(x.why),
   links:(Array.isArray(x.links)?x.links:[]).filter(l=>/^https:\/\//.test(l?.url)).map(l=>({name:str(l.name)||"Source",url:l.url}))}))
   .sort((a,b)=>b.day.localeCompare(a.day)||b.at.localeCompare(a.at)||a.n-b.n);
 const story=(x,label)=>{
   const d=el("details"),s=el("summary"),m=el("div");m.className="more";d.dataset.id=x.day+x.line;
-  if(label)s.append(el("span",label));s.append(el("b",x.line));if(x.why)m.append(el("p",x.why));
+  if(label){d.className="main";s.append(el("span",label));if(x.short){const p=el("p",x.line);p.className="line";m.append(p)}}
+  s.append(el("b",label&&x.short||x.line));if(x.why)m.append(el("p",x.why));
   for(const l of x.links){const a=el("a",l.name);a.href=l.url;a.target="_blank";a.rel="noopener";m.append(a)}
   d.append(s,m);return d};
-const full=new Set; // days whose whole list is shown
-const section=([k,list])=>{const s=el("section");
+const section=([k,list])=>{const s=el("section"),used=new Set;
   if(str(days?.[k])){const p=el("p",str(days[k]));p.className="sum";s.append(p)}
-  const top=el("div"),used=new Set;top.className="top";
-  for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);top.append(story(x,name))}}
-  if(used.size)s.append(top);
+  for(const[g,name]of MAIN){const x=list.find(x=>x.main&&x.group===g);if(x){used.add(x);s.append(story(x,name))}}
   const rest=list.filter(x=>!used.has(x)).map(x=>story(x));
   if(rest.length){
-    const box=el("div"),items=el("div"),extra=rest.length>FIRST+1?rest.slice(FIRST):[];box.className="rest";
-    items.append(...rest);
-    if(extra.length){
-      const b=el("button");b.type="button";b.className="all";
-      const set=o=>{extra.forEach(d=>d.hidden=!o);b.textContent=o?"Show less":`Show ${extra.length} more`;b.setAttribute("aria-expanded",o);o?full.add(k):full.delete(k)};
-      b.addEventListener("click",()=>set(!full.has(k)));set(full.has(k));items.append(b)}
-    box.append(el("h3",used.size?"Other news":"News"),items);s.append(box)}
+    const d=el("details"),h=el("summary"),items=el("div");d.className="rest";d.dataset.id=k+"rest";
+    h.append(el("span",used.size?"Other news":"News"),el("b",rest.length+(rest.length===1?" story":" stories")));items.append(...rest);d.append(h,items);s.append(d)}
   return s};
 let last="",stories=[],days={},list=[],at=0; // list: [day, its stories], newest first; at: the day on screen
 const head=()=>{$("when").textContent=last?ago(last):""};
@@ -137,7 +152,7 @@ const go=step=>{
   if(!list[at+step])return;
   at+=step;label();
   const v=$("view"),was=v.lastElementChild,now=section(list[at]);
-  if(v.getBoundingClientRect().top<0)scrollTo(0,$("stats").getBoundingClientRect().bottom+scrollY);
+  if(v.getBoundingClientRect().top<0)scrollTo(0,$("tick").getBoundingClientRect().bottom+scrollY);
   if(matchMedia("(prefers-reduced-motion:reduce)").matches)return v.replaceChildren(now);
   was.className="out";was.inert=true;v.replaceChildren(was,now);v.className="moving";
   const move={duration:280,easing:"cubic-bezier(.3,.7,.2,1)"};
@@ -148,13 +163,20 @@ const warDay=()=>Math.round((Date.parse(new Date().toLocaleDateString("en-CA",{t
 let stats=null;
 const showStats=x=>{
   if(x)stats=x;
-  const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
-  const more=el("button"),set=o=>{$("stats").classList.toggle("full",o);more.textContent=o?"Fewer numbers":"All numbers";more.setAttribute("aria-expanded",o)};
-  more.type="button";more.className="all";more.addEventListener("click",()=>set(!$("stats").classList.contains("full")));set($("stats").classList.contains("full"));
-  $("stats").replaceChildren(...items.map((i,n)=>{const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}if(!KEY.includes(n))e.className="extra";e.append(el("b",i.value),el("span",i.label));return e}),more);
-  $("stats").hidden=false};
+  const items=(Array.isArray(stats?.items)?stats.items:[]).filter(Boolean).map(i=>({group:str(i.group)||"Other",value:i.auto==="war-day"?warDay().toLocaleString("en"):str(i.value),label:str(i.label),url:/^https:\/\//.test(i.url)?i.url:""})).filter(i=>i.value&&i.label);if(!items.length)return;
+  const groups=new Map;for(const i of items)groups.set(i.group,[...(groups.get(i.group)||[]),i]);
+  $("all").replaceChildren(...[...groups].map(([g,a])=>{const s=el("section");s.append(el("h3",g),...a.map(i=>{
+    const e=el(i.url?"a":"p");if(i.url){e.href=i.url;e.target="_blank";e.rel="noopener";e.title="Open the source"}e.append(el("span",i.label),el("b",i.value));return e}));return s}));
+  // The running line takes one number from each topic in turn. It holds everything twice, so the loop has no gap.
+  const mixed=[],lists=[...groups.values()];for(let n=0;mixed.length<items.length;n++)for(const a of lists)if(a[n])mixed.push(a[n]);
+  const run=el("div");run.style.setProperty("--time",items.length*4+"s");
+  for(const i of[...mixed,...mixed]){const e=el("span",i.label[0].toUpperCase()+i.label.slice(1)+" ");e.append(el("b",i.value));run.append(e)}
+  $("line").replaceChildren(run);$("tick").hidden=false};
+$("tick").addEventListener("click",()=>{$("asof").textContent=stats?.at?ago(stats.at):"";$("board").showModal()});
+$("shut").addEventListener("click",()=>$("board").close());
+$("board").addEventListener("click",e=>{if(e.target===$("board")){const b=e.target.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)e.target.close()}});
 $("back").addEventListener("click",()=>go(1));$("next").addEventListener("click",()=>go(-1));
-addEventListener("keydown",e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});
+addEventListener("keydown",e=>{if($("board").open||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(e.key==="ArrowLeft")go(1);if(e.key==="ArrowRight")go(-1)});
 // On a phone, a sideways swipe over the news does the same as the arrows.
 let from=null;
 $("view").addEventListener("touchstart",e=>{const t=e.touches[0];from=e.touches.length===1?[t.clientX,t.clientY]:null},{passive:true});
