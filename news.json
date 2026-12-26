@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-26",
-  "at": "2026-12-26T06:48:00Z",
+  "at": "2026-12-26T10:44:00Z",
   "items": [
    {
     "group": "World",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$48,911",
+    "value": "$48,994",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "down",
-    "was": "$49,433"
+    "move": "up",
+    "was": "$48,911"
    },
    {
     "group": "Crypto",
-    "value": "$1,558",
+    "value": "$1,565",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "down",
-    "was": "$1,576"
+    "move": "up",
+    "was": "$1,558"
    },
    {
     "group": "Crypto",
@@ -395,7 +395,7 @@
   "2026-11-28": "A day of strikes and floods. An Israeli strike on a clinic in Gaza kills two guards of Doctors Without Borders. In Ukraine, a Russian strike kills seven people in the northern town of Nizhyn. El Niño rain floods Ecuador, where 34 people have died and 47,000 are affected. Banned Nvidia chips turn up in a Shanghai data center.",
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
-  "2026-12-26": "The truce is over. An hour after it ends, Russian missiles hit Kyiv: 11 people are hurt and a part of the city has no water. A US navy ship is seen near Cuba. Floods in Ecuador kill 17 people, and a minister is expected there today. A wildfire in New Zealand destroys 16 homes. In Australia, 91 boats race to Hobart."
+  "2026-12-26": "The truce is over. Russian missiles hit Kyiv an hour after it ends, and 11 people are hurt. A fire at a care home in Brazil kills 14. Sudan calls attacks from Ethiopia an act of war. In Bangladesh, thousands rally for the ousted leader, and her party's lockdown is planned to go on into Sunday. In Australia, 91 boats race to Hobart."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -428,7 +428,7 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-26T06:48:00Z",
+  "2026-12-26": "2026-12-26T10:44:00Z",
   "2026-12": "2026-12-25T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
@@ -438,6 +438,74 @@
   "2026-12-27": "2026-12-26T06:48:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T10:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Sudan talks of war",
+   "line": "Sudan calls attacks from Ethiopia an act of war",
+   "why": "Sudan says RSF fighters attacking from Ethiopia amount to a declaration of war. Its army says it pushed them back. Ethiopia rejects the claim that its state is behind the attacks.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T10:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Brazil care home fire",
+   "line": "A fire at a care home in south Brazil kills 14",
+   "why": "A fire on Christmas Day at a retirement home in Porto Belo, southern Brazil, killed at least 14 people and hurt 8. Officials do not yet know the cause.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T10:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Chad: 56 soldiers killed",
+   "line": "Boko Haram kills 56 soldiers near Lake Chad",
+   "why": "Chad's army says Boko Haram fighters killed 56 of its soldiers and hurt 145 near the border with Niger on Thursday. It says more than 200 attackers also died.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T10:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Protests for Hasina",
+   "line": "Thousands rally in Bangladesh for the ex-leader",
+   "why": "Police say 15,000 supporters of Sheikh Hasina, Bangladesh's ousted leader, rallied in Faridpur. Some blocked roads and threw firebombs. She says she will return from India on Monday.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+    }
+   ]
+  },
   {
    "day": "2026-12-26",
    "at": "2026-12-26T06:48:00Z",
@@ -5223,7 +5291,7 @@
   },
   "2026-12-26": {
    "topics": "Kyiv missiles, US and Cuba",
-   "text": "Russian missiles hit Kyiv an hour after the Christmas truce, a US ship is seen near Cuba, and floods kill 17 in Ecuador. The day in simple words."
+   "text": "Russian missiles hit Kyiv after the truce, a care home fire in Brazil kills 14, and Sudan speaks of war with Ethiopia. The day in simple words."
   },
   "2026-12": {
    "topics": "Ukraine truce, El Niño, Israel",
