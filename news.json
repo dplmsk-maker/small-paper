@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2026-12-25",
-  "at": "2026-12-25T19:46:00Z",
+  "checked": "2026-12-26",
+  "at": "2026-12-26T06:48:00Z",
   "items": [
    {
     "group": "World",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$49,433",
+    "value": "$48,911",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$49,432"
+    "move": "down",
+    "was": "$49,433"
    },
    {
     "group": "Crypto",
-    "value": "$1,576",
+    "value": "$1,558",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,568"
+    "move": "down",
+    "was": "$1,576"
    },
    {
     "group": "Crypto",
@@ -315,11 +315,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$61",
+    "value": "$60",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
     "move": "down",
-    "was": "$62"
+    "was": "$61"
    },
    {
     "group": "Crypto",
@@ -361,10 +361,11 @@
   "2026-12-22": "UN picks a stand-in leader",
   "2026-12-23": "Russia hits Ukraine before the truce",
   "2026-12-24": "Landslide in Peru kills at least 64",
-  "2026-12-25": "Attacks shake Ukraine's truce"
+  "2026-12-25": "Floods in Kinshasa kill 115",
+  "2026-12-26": "Missiles hit Kyiv as the truce ends"
  },
  "days": {
-  "2026-12-25": "A sad Christmas. In Nigeria, 19 people die in a crush at a charity event. Ukraine's truce ends tonight, and drones hurt three people near Kherson. Finland says it probably shot down a Russian missile. Iran says oil ships hit mines; the US denies it. El Niño floods force 200,000 people in Paraguay from home. The Pope puts people before money and AI.",
+  "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
   "2026-12-24": "A hard day. Russia and Ukraine blame each other for breaking their truce. A landslide in Peru kills at least 64 people, and a bomb in Pakistan 27. Trump says he will sign a law to keep AI chips from China. Hackers use AI against 51 US offices. The UN warns that 2027 could be hotter than 2026. Good news: a woman will lead the UN for the first time.",
   "2026-12-23": "A hard day before the truce. Russia fires 76 missiles and over 240 drones at Ukraine and kills 17 people. In Nigeria, gunmen kill 24 people and take 40 more. El Niño floods hit four countries: 34 miners are trapped and over 200,000 people have left home. Pakistan and Afghanistan trade strikes. A report says Nvidia chips were found in Iranian drones.",
   "2026-12-22": "A day of slow progress. After 11 failed votes, the UN picks Catherine Pollard of Guyana as a stand-in leader. Ukraine says it took back 100 sq km in the east. The US Congress votes to limit AI chips for China. Pacific islands run short of water. A bus crash near Dubai kills 12 workers. In Egypt, a tomb linked to the family of Ramses II is found.",
@@ -393,10 +394,11 @@
   "2026-11-29": "A sad number and a small wonder. Ebola deaths in DR Congo pass 6,000, and fighting makes it hard to stop. Zelenskyy says Ukraine would accept a ceasefire along the front line. Google stops building a data center in Belgium after losing its permit. And for the first time, a tropical sea turtle nests on both coasts of the US.",
   "2026-11-28": "A day of strikes and floods. An Israeli strike on a clinic in Gaza kills two guards of Doctors Without Borders. In Ukraine, a Russian strike kills seven people in the northern town of Nizhyn. El Niño rain floods Ecuador, where 34 people have died and 47,000 are affected. Banned Nvidia chips turn up in a Shanghai data center.",
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
-  "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules."
+  "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
+  "2026-12-26": "The truce is over. An hour after it ends, Russian missiles hit Kyiv: 11 people are hurt and a part of the city has no water. A US navy ship is seen near Cuba. Floods in Ecuador kill 17 people, and a minister is expected there today. A wildfire in New Zealand destroys 16 homes. In Australia, 91 boats race to Hobart."
  },
  "updated": {
-  "2026-12-25": "2026-12-25T18:45:00Z",
+  "2026-12-25": "2026-12-26T06:48:00Z",
   "2026-12-24": "2026-12-25T18:19:00Z",
   "2026-12-23": "2026-12-25T18:19:00Z",
   "2026-12-22": "2026-12-25T18:19:00Z",
@@ -426,25 +428,225 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-25T18:45:00Z",
+  "2026-12-26": "2026-12-26T06:48:00Z",
   "2026-12": "2026-12-25T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
-  "2026": "2026-12-25T19:46:00Z"
+  "2026": "2026-12-25T19:46:00Z",
+  "2026-12-27": "2026-12-26T06:48:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 1,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Missiles hit Kyiv again",
+   "line": "Russian missiles hit Kyiv an hour after the truce ends",
+   "why": "Russian missiles hit Kyiv about an hour after the Christmas truce ended. At least 11 people are hurt and a block of flats is damaged. The left bank and a part of the right bank of the city have no water.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 2,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "US ship seen near Cuba",
+   "line": "A US navy ship is seen 12 km from the coast of Cuba",
+   "why": "A US navy ship was seen 12 km from Cuba. The US has cut off the island's fuel supplies, and Trump does not rule out an attack. Trinidad and Tobago is taking its diplomats home.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+    },
+    {
+     "name": "PBS",
+     "url": "https://pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 3,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "Ecuador: 17 die in rain",
+   "line": "New floods and landslides kill 17 people in Ecuador",
+   "why": "At least 17 people died in floods and landslides in Esmeraldas, in the north of Ecuador. Soldiers are helping there. A very strong El Niño has brought months of heavy rain, and 19 people died in other towns last week.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 4,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "AI chip firm in trouble",
+   "line": "Singapore plans to charge a firm that bought Nvidia chips",
+   "why": "Singapore plans to charge the company Megaspeed on Monday. The case is about 917 computer servers that police link to crime. Megaspeed was a buyer of Nvidia's AI chips and says it did nothing wrong.",
+   "links": [
+    {
+     "name": "Tech Times",
+     "url": "https://www.techtimes.com/articles/333000/20261225/singapore-charge-nvidia-buyer-megaspeed-over-crime-proceeds-not-chip-exports.htm"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 5,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "New Zealand fire: 16 homes",
+   "line": "A wildfire near Christchurch, New Zealand, burns 16 homes",
+   "why": "A wildfire near Christchurch in New Zealand has destroyed at least 16 homes. More than 600 people had to leave on Christmas Day. Firefighters expect to work there for at least two weeks.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 6,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Russia refuses a longer truce",
+   "line": "Russia says no to a longer truce, but two more are planned",
+   "why": "Ukraine wanted the truce to last until January 8, but Russia refused. Two more pauses of 48 hours are planned: from the evening of December 30 for New Year, and from January 5 for Orthodox Christmas.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 7,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Iran: prices up 91% in a year",
+   "line": "Prices in Iran are 91% higher than a year ago",
+   "why": "Prices in Iran are 91% higher than a year ago, and food costs more than twice as much. The country is at war with the US and Israel, and the US blocks its trade. Many people have lost their jobs.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 8,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Cyprus: pro-unity government",
+   "line": "Parties that want one Cyprus will lead its northern part",
+   "why": "Parties that want to unite Cyprus agreed to form a government in the north of the island. Cyprus has been divided since 1974. Now both the president and the prime minister of the north want one country again.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 9,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "91 boats race to Hobart",
+   "line": "91 boats start the big race from Sydney to Hobart",
+   "why": "In Australia 91 boats started the race from Sydney to Hobart, about 1,160 km over the sea. The wind was so weak at first that the leaders almost stood still.",
+   "links": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 10,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Kinshasa: 115 die",
+   "line": "Floods in Kinshasa, DR Congo, kill 115 people in a week",
+   "why": "Families in Kinshasa, the capital of DR Congo, mourn on Christmas Day. Floods killed at least 115 people there this week, and 12 are missing. The health ministry fears an outbreak of cholera.",
+   "links": [
+    {
+     "name": "ABC Australia",
+     "url": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-25",
+   "at": "2026-12-26T06:48:00Z",
+   "n": 11,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Rio: highest heat alert",
+   "line": "Rio de Janeiro has its highest heat alert at Christmas",
+   "why": "Rio de Janeiro in Brazil spends Christmas under its highest heat alert, used for the first time. It was over 40°C on Thursday. More than 4,000 people needed a doctor, possibly because of the heat.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+    }
+   ]
+  },
   {
    "day": "2026-12-25",
    "at": "2026-12-25T18:45:00Z",
    "n": 1,
    "group": "world",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "19 die in Nigeria crush",
    "line": "A crush at a charity event in Nigeria killed 19 people",
-   "why": "People in Calabar had heard that a charity would give out rice for Christmas. Police say no rice was being handed out, and they are looking into what happened. Food prices in the country are high.",
+   "why": "At least 19 people died and 12 were hurt in a crush in Calabar, Nigeria. People had heard that rice would be given out for Christmas. Police say there was no rice, and they are looking into what happened.",
    "links": [
     {
      "name": "Al Jazeera",
@@ -542,8 +744,8 @@
    "at": "2026-12-25T11:14:00Z",
    "n": 1,
    "place": "Ukraine",
-   "line": "The Christmas truce in Ukraine ends tonight after attacks",
-   "why": "The Christmas truce in Ukraine ends tonight. Ukrainian officials say Russian drones hurt three people near Kherson during the pause. Ukraine wants to make it longer, but Russia says this was never discussed.",
+   "line": "The Christmas truce in Ukraine ends after attacks",
+   "why": "The Christmas truce in Ukraine ended late in the evening. Ukrainian officials say Russian drones hurt three people near Kherson during the pause. Ukraine wanted to make it longer, but Russia refused.",
    "links": [
     {
      "name": "Kyiv Independent",
@@ -4709,24 +4911,47 @@
     "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
     "about": "The first season tells the story of the first book, Harry Potter and the Philosopher's Stone. New young actors play the three friends: Dominic McLaughlin is Harry, Arabella Stanton is Hermione and Alastair Stout is Ron."
    }
-  }
- },
- "tomorrow": {
-  "day": "2026-12-26",
-  "text": "The Christmas truce in Ukraine is over, so fighting may start again. Zelenskyy wants more time. Talks go on about swapping 700 prisoners each. Serbia has a quiet day before it votes for a president on Sunday. Trump can sign the law on AI chips any day. Storms may hit Sydney. And it is a big day for football and cricket.",
-  "picks": {
+  },
+  "2026-12-26": {
    "video": {
-    "short": "SpaceX rocket launch, live",
-    "title": "A SpaceX rocket launch from California, expected at 19:18 UTC with live video",
-    "url": "https://starport.im/launches/falcon-9-block-5-starlink-group-15-21--3cdb9dee",
-    "about": "A Falcon 9 rocket should carry new Starlink satellites into space from Vandenberg in California at 19:18 UTC. The page shows the exact time and the live video. Launches often move by hours or days, so check it before you watch."
+    "short": "Sydney to Hobart: start",
+    "title": "2026 Rolex Sydney Hobart Yacht Race, start",
+    "by": "CYCATV",
+    "url": "https://www.youtube.com/watch?v=6_BV5ZWkZNU",
+    "about": "See 91 boats leave Sydney Harbour for Hobart, on the island of Tasmania. The race is 628 sea miles long, about 1,160 km. The film is from the yacht club's own channel, CYCATV."
    },
    "release": {
     "short": "Forbidden Fruits, film",
-    "title": "Forbidden Fruits, a horror comedy with Lili Reinhart, expected on Hulu in the US",
+    "title": "Forbidden Fruits, a horror comedy with Lili Reinhart",
     "by": "Hulu",
     "url": "https://www.laughingplace.com/entertainment/foribidden-fruits-streaming-hulu/",
-    "about": "In this horror comedy women work in a shop in a mall by day, and at night they are a secret circle of witches. It is the first feature film by director Meredith Alloway, with Lili Reinhart, Lola Tung and Victoria Pedretti. It has been on Shudder since June and now comes to Hulu in the US."
+    "about": "In this horror comedy women work in a mall by day, and at night they are a secret circle of witches. It is the first feature film by director Meredith Alloway, with Lili Reinhart, Lola Tung and Victoria Pedretti. It was in cinemas in March and is now on Hulu in the US."
+   },
+   "music": {
+    "short": "Chan Chan, from Cuba",
+    "title": "Chan Chan, Buena Vista Social Club",
+    "url": "https://www.youtube.com/watch?v=tGbRZ73NvlY",
+    "about": "Compay Segundo wrote this song, and in 1996 he recorded it in Havana with other old masters of Cuban music. The album Buena Vista Social Club made them famous around the world. Today Cuba is in the news, and this is its warm and calm side."
+   }
+  }
+ },
+ "tomorrow": {
+  "day": "2026-12-27",
+  "text": "Serbia votes for a new president after Vučić stepped down, and about 6.45 million people can take part. In Ukraine no new pause is planned before December 30. The heat in Brazil may begin to ease. Bangladesh waits for Sheikh Hasina. And there is football in England and a sea race in Australia.",
+  "picks": {
+   "video": {
+    "short": "Race to Hobart, live",
+    "title": "Sydney to Hobart race, live tracking, expected to go on all day",
+    "by": "CYCATV",
+    "url": "https://www.youtube.com/watch?v=GwlZasPpUZs",
+    "about": "The boats that left Sydney on December 26 should still be at sea. This stream from the yacht club's channel follows the race to Hobart, about 1,160 km from the start. It depends on the wind when the first boat arrives."
+   },
+   "release": {
+    "short": "The Åre Murders 2",
+    "title": "The Åre Murders, season 2, expected on Netflix",
+    "by": "Netflix",
+    "url": "https://about.netflix.com/en/news/netflix-reveals-premiere-date-for-season-2-of-swedish-crime-hit-the-are-murders",
+    "about": "This Swedish crime series is set in the ski town of Åre just before Christmas. Detectives Hanna and Daniel, played by Carla Sehn and Kardo Razzazi, look into the deaths of two women. The second season has six episodes and is based on books by Viveca Sten."
    }
   },
   "items": [
@@ -4735,17 +4960,17 @@
     "group": "world",
     "main": true,
     "place": "",
-    "short": "Serbia votes on Sunday",
-    "line": "Serbia has a day of silence before it votes for a president",
-    "why": "Serbia chooses a new president, and campaigning is not allowed the day before. President Vučić resigned, and his party boycotts the vote.",
+    "short": "Serbia votes",
+    "line": "Serbia votes for a new president",
+    "why": "Serbia chooses a new president from three candidates. Polling stations are open from 7:00 to 20:00. The old president, Aleksandar Vučić, stepped down in September, and his party boycotts the vote.",
     "links": [
      {
-      "name": "Albeu",
-      "url": "https://albeu.com/english/serbia-to-elect-a-new-president-on-sunday-as-three-candidates-compete-and-vucic-calls-for-boycott/1154520/"
+      "name": "New Union Post",
+      "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/"
      },
      {
-      "name": "The Boston Report",
-      "url": "https://thebostonreport.com/trackers/world-events-calendar"
+      "name": "N1",
+      "url": "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/"
      }
     ]
    },
@@ -4754,58 +4979,62 @@
     "group": "ukraine",
     "main": true,
     "place": "",
-    "short": "The truce runs out",
-    "line": "Fighting in Ukraine may start again after the truce",
-    "why": "The 48-hour pause in Ukraine ends at midnight, and the fighting may start again. Zelenskyy wants to make it longer, but Russia says this was never discussed. The next pause is planned for December 31.",
+    "short": "No truce until Dec 30",
+    "line": "Ukraine waits for the next truce, planned for December 30",
+    "why": "No new pause in the war in Ukraine is planned before the evening of December 30. Ukraine asked Russia for a longer truce, but Russia refused. Kyiv is repairing its water system after a missile attack.",
     "links": [
      {
-      "name": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+     },
+     {
+      "name": "UNN",
+      "url": "https://unn.ua/en/news/russias-nighttime-attack-on-kyiv-11-injured-the-left-bank-and-part-of-the-right-bank-left-without-water"
      }
     ]
    },
    {
     "n": 3,
-    "group": "ai",
+    "group": "climate",
     "main": true,
     "place": "",
-    "short": "Trump to sign chip law",
-    "line": "Trump may sign the law that limits AI chips for China",
-    "why": "The law limits the sale of AI chips to China. Trump has until January 1 and says he will sign it. China promises to answer.",
+    "short": "Brazil's heat may ease",
+    "line": "The heatwave in Brazil may begin to ease on Sunday",
+    "why": "The great heat in Brazil may begin to ease on Sunday, say the authorities in São Paulo. Rio de Janeiro had its highest heat alert at Christmas, and more than 4,000 people there needed a doctor.",
     "links": [
      {
       "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
      }
     ]
    },
    {
     "n": 4,
-    "group": "climate",
+    "group": "ai",
     "main": true,
     "place": "",
-    "short": "Storm risk in Sydney",
-    "line": "Strong storms and sudden floods are possible in Sydney",
-    "why": "Strong storms and sudden floods are possible in Sydney, and Canberra may get up to 25 mm of rain. Around Perth it stays dry, and the fire danger is high.",
+    "short": "Chip law awaits Trump",
+    "line": "Trump may sign the law on AI chips for China any day",
+    "why": "Trump says he will sign a law that limits the sale of AI chips to China, but no date is known. Both parts of the US Congress voted for it. China promises to answer.",
     "links": [
      {
-      "name": "Aktualita",
-      "url": "https://aktualita.co/en/weather/australia-weather-tomorrow-december-26-2026"
+      "name": "Reuters via Onmanorama",
+      "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
      }
     ]
    },
    {
     "n": 5,
-    "group": "ukraine",
+    "group": "world",
     "main": false,
     "place": "",
-    "short": "Prisoner swap: talks go on",
-    "line": "Ukraine and Russia still discuss swapping 700 prisoners each",
-    "why": "Ukraine and Russia want to swap 700 prisoners each. No date is set yet.",
+    "short": "Israel: talk about protests",
+    "line": "Israel's leader plans a talk about violence at protests",
+    "why": "Israel's prime minister Gadi Eisenkot plans a special discussion about hate and violence on Sunday. Supporters of Netanyahu have protested since December 12, and 43 police officers were hurt at one protest.",
     "links": [
      {
-      "name": "The Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20261225/zelenskyy-backs-extending-ceasefire-as-both-sides-report-breaches"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
      }
     ]
    },
@@ -4814,13 +5043,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Hasina: return set for Monday",
-    "line": "Bangladesh waits for ex-leader Sheikh Hasina on December 28",
-    "why": "Bangladesh's former leader Sheikh Hasina plans to cross the border from India by land on December 28, her party says. A court in Bangladesh sentenced her to death.",
+    "short": "Hasina's return: a day to go",
+    "line": "Bangladesh gets ready for Sheikh Hasina's return on Monday",
+    "why": "Bangladesh's former leader Sheikh Hasina plans to come back from India on Monday, her party says. A court has sentenced her to death. At least 26 people have died in clashes since she announced her plan.",
     "links": [
      {
-      "name": "NewsBytes",
-      "url": "https://www.newsbytesapp.com/news/world/sheikh-hasina-s-return-to-bangladesh-announced/story"
+      "name": "AP via WRAL",
+      "url": "https://www.wral.com/news/ap/5cd12-bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/"
      }
     ]
    },
@@ -4829,13 +5058,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Football: 7 English matches",
-    "line": "Seven Premier League matches are played on Boxing Day",
-    "why": "The Premier League plays on Boxing Day, an old tradition in England. The last match is Newcastle against Manchester City, at 20:00 in London.",
+    "short": "Football: Palace v Arsenal",
+    "line": "Chelsea, Manchester United and Arsenal play in England",
+    "why": "Three Premier League matches are planned in England: Coventry against Chelsea, Manchester United against Nottingham Forest, and Crystal Palace against Arsenal.",
     "links": [
      {
-      "name": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/soccer/articles/premier-league-boxing-day-2026-230635805.html"
+      "name": "365Scores",
+      "url": "https://www.365scores.com/news/the-ultimate-christmas-weekend-sports-guide-what-where-to-watch-dec-25-27-2026"
      }
     ]
    },
@@ -4844,13 +5073,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Cricket: two big Tests start",
-    "line": "Australia plays New Zealand, South Africa plays England",
-    "why": "Australia plays New Zealand in Melbourne, and South Africa plays England in Centurion. A Test match can last five days. Rain is possible in Melbourne.",
+    "short": "Second sea race to Hobart",
+    "line": "A race from Melbourne to Hobart starts on a new route",
+    "why": "The boat race from Melbourne to Hobart in Australia should start at 11:30 local time. A dangerous storm is expected west of Tasmania, so the boats will take a safer way along the east coast.",
     "links": [
      {
-      "name": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/cricket/articles/boxing-day-cricket-schedule-2026-074337494.html"
+      "name": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"
      }
     ]
    },
@@ -4859,13 +5088,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "SpaceX plans a launch",
-    "line": "SpaceX plans to launch more Starlink satellites",
-    "why": "A rocket with more Starlink satellites should leave from California at 19:18 UTC. Launch times often change.",
+    "short": "Rocket from New Zealand",
+    "line": "A small rocket should leave New Zealand with a satellite",
+    "why": "A small Electron rocket of the company Rocket Lab should start from New Zealand at 12:15 UTC. It carries a satellite of the company BlackSky. Launch times often change.",
     "links": [
      {
       "name": "Starport",
-      "url": "https://starport.im/launches/december-2026"
+      "url": "https://starport.im/launches/electron-blacksky-gen-3-7--5aa3575e"
      }
     ]
    }
@@ -4989,12 +5218,12 @@
    "text": "A landslide in Peru kills at least 64 people, both sides say the Ukraine truce is broken, and a woman will lead the UN. The day in simple words."
   },
   "2026-12-25": {
-   "topics": "Nigeria crush, Ukraine truce",
-   "text": "A crush in Nigeria kills 19, attacks shake Ukraine's Christmas truce, and Finland says it probably shot down a Russian missile. The day in simple words."
+   "topics": "Kinshasa floods, Ukraine truce",
+   "text": "Floods in Kinshasa kill 115, a crush in Nigeria kills 19, and Ukraine's Christmas truce ends after attacks. December 25 in simple words."
   },
   "2026-12-26": {
-   "topics": "Ukraine truce ends, storms, sport",
-   "text": "Ukraine's truce runs out, storms may hit Sydney, Serbia gets ready to vote, and Boxing Day brings football and cricket. What to expect, simply."
+   "topics": "Kyiv missiles, US and Cuba",
+   "text": "Russian missiles hit Kyiv an hour after the Christmas truce, a US ship is seen near Cuba, and floods kill 17 in Ecuador. The day in simple words."
   },
   "2026-12": {
    "topics": "Ukraine truce, El Niño, Israel",
@@ -5019,6 +5248,10 @@
   "2027": {
    "topics": "French vote, G20, COP32, eclipse",
    "text": "What to expect in 2027: elections in France, Nigeria, Kenya and Argentina, the women's World Cup, a long solar eclipse, the G20 and COP32."
+  },
+  "2026-12-27": {
+   "topics": "Serbia election, Brazil heat",
+   "text": "Serbia votes for a new president, the heat in Brazil may ease, and Bangladesh waits for Sheikh Hasina. What is planned for Sunday, December 27."
   }
  },
  "months": {
@@ -7137,16 +7370,18 @@
   "2026-12-22": "globe",
   "2026-12-23": "storm",
   "2026-12-24": "flood",
-  "2026-12-25": "snow"
+  "2026-12-26": "tension",
+  "2026-12-25": "smoke",
+  "2026-12-27": "wind"
  },
  "questions": {
   "2026-12-26": {
-   "short": "Will the truce be longer?",
-   "a": "Nobody knows yet. The 48-hour pause runs out late on December 25. Zelenskyy wants a longer one, while Russia says this was never discussed. The next pause is planned for December 31. Talks about swapping 700 prisoners on each side also go on, but no date is set."
+   "short": "Why is Kyiv hit again?",
+   "a": "Because the Christmas truce between Russia and Ukraine lasted only 48 hours. It ended late on December 25, and about an hour later Russian missiles hit Kyiv. At least 11 people are hurt, and many homes have no water. Ukraine wanted a pause until January 8, but Russia refused. The next one is planned from December 30. Nobody knows yet if it will hold."
   },
   "2026-12-25": {
    "short": "Did the Ukraine truce hold?",
-   "a": "Only partly. The 48-hour pause ends tonight, and both sides have blamed each other for breaking it. On Christmas Day Russian drones hurt three people near Kherson, Ukrainian officials say. Ukraine wants to make the truce longer, but Russia says this was never discussed. Two more short pauses are planned, for New Year and Orthodox Christmas."
+   "a": "Only partly. There were far fewer big attacks during the 48 hours, but both sides blamed each other for breaking the truce. On Christmas Day Russian drones hurt three people near Kherson, Ukrainian officials say. Ukraine wanted to make the truce longer, but Russia refused. Two more short pauses are planned, for New Year and Orthodox Christmas."
   },
   "2026-12-24": {
    "short": "Who is Catherine Pollard?",
@@ -7287,6 +7522,10 @@
   "2027": {
    "short": "Who will lead France next?",
    "a": "Nobody knows yet. France votes on April 18, and if nobody gets more than half of the votes, the two best meet again on May 2. Emmanuel Macron can't run again after two terms. In December polls the far-right politician Marine Le Pen is ahead of most others, but against the conservative David Lisnard it is almost even. The list of candidates is not final."
+  },
+  "2026-12-27": {
+   "short": "Who may lead Serbia next?",
+   "a": "Three men want to be Serbia's president: chemistry professor Radomir Saičić, backed by the student movement, Socialist leader Ivica Dačić and businessman Bogoljub Karić. Saičić is seen as the favourite. Aleksandar Vučić stepped down in September, and his party does not take part. If nobody gets more than half of the votes, a second round is planned for January 10."
   }
  }
 }
