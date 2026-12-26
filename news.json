@@ -428,7 +428,7 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-26T14:44:00Z",
+  "2026-12-26": "2026-12-26T14:53:00Z",
   "2026-12": "2026-12-25T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
@@ -473,23 +473,6 @@
     {
      "name": "Euronews",
      "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
-    }
-   ]
-  },
-  {
-   "day": "2026-12-26",
-   "at": "2026-12-26T14:44:00Z",
-   "n": 3,
-   "group": "world",
-   "main": false,
-   "place": "",
-   "short": "Hasina return sparks protests",
-   "line": "Hasina backers protest in Bangladesh.",
-   "why": "About 15,000 supporters of ousted leader Sheikh Hasina gathered in Faridpur, and some threw Molotov cocktails, police said. She plans to return from India on Monday, and rival BNP activists vow to stop her backers.",
-   "links": [
-    {
-     "name": "Dawn",
-     "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile"
     }
    ]
   },
@@ -558,6 +541,10 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile"
     }
    ]
   },
