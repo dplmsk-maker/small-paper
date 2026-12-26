@@ -128,6 +128,8 @@ summary b{font-weight:400;line-height:inherit;overflow-wrap:anywhere}
 @media(hover:hover){summary:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
 .rest>div{margin-left:120px;padding-bottom:8px}
 .rest div summary{grid-template-columns:minmax(0,1fr) auto}
+/* The other news are a list with dots. An unfolded text starts under its title, not under the dot. */
+.rest div summary b{position:relative;padding-left:16px}.rest div summary b::before{content:"\2022";position:absolute;left:1px;color:var(--dim)}.rest div .more{padding-left:16px}
 .rest div summary::after{content:"+";color:var(--dim);line-height:1}
 .rest div [open]>summary::after{content:"\2013"}
 .rest div summary{border-top:1px solid var(--line)}
