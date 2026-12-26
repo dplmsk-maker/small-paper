@@ -44,6 +44,11 @@ const dress=()=>{
   root.dataset.look=look.id;root.toggleAttribute("data-light",!isDark());root.toggleAttribute("data-warm",WARM.includes(look.id));airs.forEach(a=>a.className=look.low?"air low":"air");
   for(const l of layers)for(const{style}of[l.canvas,l.twin]){style.opacity=l.look===look?look.art||1:0;style.filter=l.look.own?"none":""}
   paint()};
+// The same without melting. An iPhone turns the page light and dark again for a moment when the reader leaves it, to take its two pictures of the app.
+// With a slow change the page was still light at the next opening: a white flash.
+const snap=()=>{
+  const all=[root,...layers.flatMap(l=>[l.canvas,l.twin])];all.forEach(e=>e.style.transition="none");dress();
+  getComputedStyle(root).getPropertyValue("--a");sky.offsetWidth;layers.forEach(l=>getComputedStyle(l.canvas).opacity+getComputedStyle(l.twin).opacity);all.forEach(e=>e.style.transition="")};
 globalThis.wearLook=(day,looks)=>{
   const next=lookOf(day,looks||{});if(next===look)return dress();
   const first=!look;if(first)root.style.transition="none"; // the first look is there at once, only later ones melt in
@@ -71,9 +76,9 @@ globalThis.tuckText=tuck;
 const loop=ms=>{if(still.matches)return;if(ms-last>31){last=ms;paint()}requestAnimationFrame(loop)}; // about 30 pictures a second; it rests while the page is hidden
 addEventListener("scroll",tuck,{passive:true});addEventListener("resize",()=>{size();tuck()});view.addEventListener("toggle",tuck,true);
 new MutationObserver(tuck).observe(view,{childList:true});document.fonts?.ready.then(tuck);
-dark.addEventListener("change",dress);still.addEventListener("change",()=>{paint();requestAnimationFrame(loop)});
+dark.addEventListener("change",snap);still.addEventListener("change",()=>{paint();requestAnimationFrame(loop)});
 // A phone may empty the canvases while the reader is in another app: they are made anew at the moment of coming back.
-const back=()=>{if(!document.hidden){layers.forEach(fit);paint()}};
+const back=()=>{if(!document.hidden){layers.forEach(fit);snap()}};
 document.addEventListener("visibilitychange",back);addEventListener("pageshow",back);
 size();if(root.dataset.wear)wearLook("first",{first:root.dataset.wear}); // build.py writes the look of the page into it, so there is nothing to wait for
 tuck();requestAnimationFrame(loop);
