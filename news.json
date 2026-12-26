@@ -395,7 +395,7 @@
   "2026-11-28": "A day of strikes and floods. An Israeli strike on a clinic in Gaza kills two guards of Doctors Without Borders. In Ukraine, a Russian strike kills seven people in the northern town of Nizhyn. El Niño rain floods Ecuador, where 34 people have died and 47,000 are affected. Banned Nvidia chips turn up in a Shanghai data center.",
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
-  "2026-12-26": "The truce is over. Russian missiles hit Kyiv an hour after it ends, and 11 people are hurt. A fire at a care home in Brazil kills 14. Sudan calls attacks from Ethiopia an act of war. In Bangladesh, thousands rally for the ousted leader, and her party's lockdown is planned to go on into Sunday. In Australia, 91 boats race to Hobart."
+  "2026-12-26": "A heavy day of war and sickness. Russian missiles strike Kyiv as the Christmas truce ends, and attacks across Ukraine kill four. Congo's Ebola outbreak passes 7,000 deaths. Japan agrees to pay 57% more to host US troops. In Bangladesh, about 15,000 Hasina supporters protest, and her return is planned for Monday."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -428,7 +428,7 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-26T10:44:00Z",
+  "2026-12-26": "2026-12-26T14:44:00Z",
   "2026-12": "2026-12-25T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
@@ -438,6 +438,61 @@
   "2026-12-27": "2026-12-26T06:48:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T14:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Congo Ebola deaths top 7,000",
+   "line": "Congo's Ebola outbreak kills over 7,000 people.",
+   "why": "Congo's health ministry says 7,021 people have died out of 13,946 confirmed cases. Fighting in the east slows containment, and no approved vaccine exists for this strain.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T14:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Japan pays more for US troops",
+   "line": "Japan agrees to pay more to host US troops.",
+   "why": "Japan and the US agree in principle to raise Japan's payments for hosting US troops by about 57%. Japan would pay up to 1.66 trillion yen from 2027 to 2031, and the deal is expected to be signed soon.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T14:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Hasina return sparks protests",
+   "line": "Hasina backers protest in Bangladesh.",
+   "why": "About 15,000 supporters of ousted leader Sheikh Hasina gathered in Faridpur, and some threw Molotov cocktails, police said. She plans to return from India on Monday, and rival BNP activists vow to stop her backers.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile"
+    }
+   ]
+  },
   {
    "day": "2026-12-26",
    "at": "2026-12-26T10:44:00Z",
@@ -5291,7 +5346,7 @@
   },
   "2026-12-26": {
    "topics": "Kyiv missiles, US and Cuba",
-   "text": "Russian missiles hit Kyiv after the truce, a care home fire in Brazil kills 14, and Sudan speaks of war with Ethiopia. The day in simple words."
+   "text": "Russian missiles strike Kyiv after the Christmas truce, Congo's Ebola deaths pass 7,000, and Japan agrees to pay more for US troops."
   },
   "2026-12": {
    "topics": "Ukraine truce, El Niño, Israel",
