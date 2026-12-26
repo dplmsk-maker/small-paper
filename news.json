@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-26",
-  "at": "2026-12-26T10:44:00Z",
+  "at": "2026-12-26T18:45:00Z",
   "items": [
    {
     "group": "World",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$48,994",
+    "value": "$49,650",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
     "move": "up",
-    "was": "$48,911"
+    "was": "$48,994"
    },
    {
     "group": "Crypto",
-    "value": "$1,565",
+    "value": "$1,583",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
     "move": "up",
-    "was": "$1,558"
+    "was": "$1,565"
    },
    {
     "group": "Crypto",
@@ -362,7 +362,7 @@
   "2026-12-23": "Russia hits Ukraine before the truce",
   "2026-12-24": "Landslide in Peru kills at least 64",
   "2026-12-25": "Floods in Kinshasa kill 115",
-  "2026-12-26": "Missiles hit Kyiv as the truce ends"
+  "2026-12-26": "Second Christmas crush hits Nigeria"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -395,7 +395,7 @@
   "2026-11-28": "A day of strikes and floods. An Israeli strike on a clinic in Gaza kills two guards of Doctors Without Borders. In Ukraine, a Russian strike kills seven people in the northern town of Nizhyn. El Niño rain floods Ecuador, where 34 people have died and 47,000 are affected. Banned Nvidia chips turn up in a Shanghai data center.",
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
-  "2026-12-26": "A heavy day of war and sickness. Russian missiles strike Kyiv as the Christmas truce ends, and attacks across Ukraine kill four. Congo's Ebola outbreak passes 7,000 deaths. Japan agrees to pay 57% more to host US troops. In Bangladesh, about 15,000 Hasina supporters protest, and her return is planned for Monday."
+  "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a gift event in Nigeria kills at least 20 people. Russian missiles strike Kyiv as the Christmas truce ends. Congo's Ebola deaths pass 7,000. Debris from a Houthi missile kills two women in Riyadh. AI chatbots often drop safe medical advice, a study finds."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -428,16 +428,122 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-26T14:53:00Z",
-  "2026-12": "2026-12-25T18:45:00Z",
+  "2026-12-26": "2026-12-26T18:45:00Z",
+  "2026-12": "2026-12-26T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
-  "2026-12-27": "2026-12-26T06:48:00Z"
+  "2026-12-27": "2026-12-26T18:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T18:45:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Nigeria crush kills 20",
+   "line": "A crowd crush in Nigeria kills at least 20 people.",
+   "why": "At least 20 people die in a crush at a Christmas gift event in Bauchi, Nigeria. It is the country's second deadly crush in two days, at a time of high living costs.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T18:45:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Missile debris kills 2, Riyadh",
+   "line": "Falling missile parts kill two women in Saudi Arabia.",
+   "why": "Debris from a shot-down Houthi missile kills two women and hurts 24 people in Riyadh, Saudi officials say. The Yemeni group says it attacked two power stations in the city.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T18:45:00Z",
+   "n": 3,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "AI drops safe advice",
+   "line": "A US-led study finds chatbots give in on health advice.",
+   "why": "A study in Science tests 13 AI models with patients who push back. After safe first answers, 82.6% of those chats end in a safety failure.",
+   "links": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T18:45:00Z",
+   "n": 4,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Heavy snow cuts off valleys",
+   "line": "Huge snowfall strands people in northern Pakistan.",
+   "why": "Up to six feet of snow falls in upper Gilgit-Baltistan, Pakistan. Roads are blocked, power is disrupted and people are stranded, so the local government orders emergency steps.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T18:45:00Z",
+   "n": 5,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "187 Russian drones in a day",
+   "line": "Russia sends 187 drones at Ukraine during the day.",
+   "why": "Russia launches 187 attack drones at Ukraine between 7:00 and 18:30 on Saturday, Ukraine's air force says. Its defenses stop 146, and the attack goes on into the evening.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199180-air-defenses-neutralize-146-russian-shahed-drones-over-ukraine-during-the-day.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-26T18:45:00Z",
+   "n": 6,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Poland meets a Russian plane",
+   "line": "Polish jets intercept a Russian spy plane over the Baltic.",
+   "why": "Two Polish fighter jets intercept a Russian reconnaissance plane 140 km north of Leba, over the Baltic Sea. Poland's defense minister says its airspace is not violated.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/"
+    }
+   ]
+  },
   {
    "day": "2026-12-26",
    "at": "2026-12-26T14:44:00Z",
@@ -574,7 +680,7 @@
    "at": "2026-12-26T06:48:00Z",
    "n": 2,
    "group": "world",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "US ship seen near Cuba",
    "line": "A US navy ship is seen 12 km from the coast of Cuba",
@@ -612,7 +718,7 @@
    "at": "2026-12-26T06:48:00Z",
    "n": 4,
    "group": "ai",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "AI chip firm in trouble",
    "line": "Singapore plans to charge a firm that bought Nvidia chips",
@@ -5047,7 +5153,7 @@
  },
  "tomorrow": {
   "day": "2026-12-27",
-  "text": "Serbia votes for a new president after Vučić stepped down, and about 6.45 million people can take part. In Ukraine no new pause is planned before December 30. The heat in Brazil may begin to ease. Bangladesh waits for Sheikh Hasina. And there is football in England and a sea race in Australia.",
+  "text": "A day of choosing. Serbia votes for a new president after Vučić stepped down, and about 6.45 million people can take part. In Ukraine no new pause is planned before December 30. The heat in Brazil may begin to ease. Bangladesh waits for Sheikh Hasina. In Australia, yachts are due to race from Melbourne to Hobart.",
   "picks": {
    "video": {
     "short": "Race to Hobart, live",
@@ -5062,6 +5168,12 @@
     "by": "Netflix",
     "url": "https://about.netflix.com/en/news/netflix-reveals-premiere-date-for-season-2-of-swedish-crime-hit-the-are-murders",
     "about": "This Swedish crime series is set in the ski town of Åre just before Christmas. Detectives Hanna and Daniel, played by Carla Sehn and Kardo Razzazi, look into the deaths of two women. The second season has six episodes and is based on books by Viveca Sten."
+   },
+   "music": {
+    "short": "Sailing, Rod Stewart",
+    "title": "Expected: Sailing",
+    "about": "Rod Stewart sings Sailing, here in an official remastered video from his own channel. The calm song about crossing the water suits a day when yachts are due to race from Melbourne to Hobart.",
+    "url": "https://www.youtube.com/watch?v=FOt3oQ_k008"
    }
   },
   "items": [
@@ -5188,7 +5300,7 @@
     "why": "The boat race from Melbourne to Hobart in Australia should start at 11:30 local time. A dangerous storm is expected west of Tasmania, so the boats will take a safer way along the east coast.",
     "links": [
      {
-      "name": "ABC Australia",
+      "name": "ABC News Australia",
       "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"
      }
     ]
@@ -5332,8 +5444,8 @@
    "text": "Floods in Kinshasa kill 115, a crush in Nigeria kills 19, and Ukraine's Christmas truce ends after attacks. December 25 in simple words."
   },
   "2026-12-26": {
-   "topics": "Kyiv missiles, US and Cuba",
-   "text": "Russian missiles strike Kyiv after the Christmas truce, Congo's Ebola deaths pass 7,000, and Japan agrees to pay more for US troops."
+   "topics": "Nigeria crush, Kyiv missiles",
+   "text": "A second Christmas crush in Nigeria kills at least 20, Russian missiles hit Kyiv after the truce, and Congo's Ebola deaths pass 7,000."
   },
   "2026-12": {
    "topics": "Ukraine truce, El Niño, Israel",
@@ -5395,6 +5507,26 @@
      "n": 1,
      "group": "world",
      "main": false,
+     "place": "",
+     "short": "Congo Ebola deaths top 7,000",
+     "line": "Congo's Ebola outbreak kills over 7,000 people.",
+     "why": "Congo's health ministry says 7,021 people have died out of 13,946 confirmed cases. Fighting in the east slows containment, and no approved vaccine exists for this strain.",
+     "links": [
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      }
+     ],
+     "from": "2026-12-26"
+    },
+    {
+     "n": 2,
+     "group": "world",
+     "main": false,
      "place": "Iran",
      "short": "Iran: ships hit mines",
      "line": "Iran says oil ships hit sea mines, but the US denies it",
@@ -5412,7 +5544,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 2,
+     "n": 3,
      "group": "world",
      "main": false,
      "place": "",
@@ -5428,7 +5560,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 3,
+     "n": 4,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -5444,7 +5576,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 4,
+     "n": 5,
      "group": "world",
      "main": false,
      "place": "Peru",
@@ -5464,7 +5596,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 5,
+     "n": 6,
      "group": "world",
      "main": false,
      "place": "United Nations",
@@ -5480,7 +5612,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 6,
+     "n": 7,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -5500,7 +5632,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -5516,7 +5648,7 @@
      "from": "2026-12-22"
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -5532,7 +5664,7 @@
      "from": "2026-12-21"
     },
     {
-     "n": 9,
+     "n": 10,
      "group": "world",
      "main": false,
      "place": "Sudan",
@@ -5548,7 +5680,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 10,
+     "n": 11,
      "group": "world",
      "main": false,
      "place": "India",
@@ -5564,7 +5696,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 11,
+     "n": 12,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -5580,7 +5712,7 @@
      "from": "2026-12-18"
     },
     {
-     "n": 12,
+     "n": 13,
      "group": "ukraine",
      "main": false,
      "place": "Belgium",
@@ -5596,7 +5728,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 13,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "Philippines",
@@ -5612,7 +5744,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -5628,7 +5760,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "ukraine",
      "main": true,
      "place": "Russia",
@@ -5644,7 +5776,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 16,
+     "n": 17,
      "group": "world",
      "main": false,
      "place": "China",
@@ -5660,7 +5792,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 17,
+     "n": 18,
      "group": "world",
      "main": false,
      "place": "Serbia",
@@ -5676,7 +5808,7 @@
      "from": "2026-12-12"
     },
     {
-     "n": 18,
+     "n": 19,
      "group": "world",
      "main": true,
      "place": "Israel",
@@ -5692,7 +5824,7 @@
      "from": "2026-12-11"
     },
     {
-     "n": 19,
+     "n": 20,
      "group": "world",
      "main": false,
      "place": "DR Congo",
@@ -5708,7 +5840,7 @@
      "from": "2026-12-10"
     },
     {
-     "n": 20,
+     "n": 21,
      "group": "climate",
      "main": false,
      "place": "World",
@@ -5724,7 +5856,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 21,
+     "n": 22,
      "group": "world",
      "main": false,
      "place": "Saudi Arabia",
@@ -5740,7 +5872,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 22,
+     "n": 23,
      "group": "world",
      "main": false,
      "place": "United Kingdom",
@@ -5756,7 +5888,7 @@
      "from": "2026-12-08"
     },
     {
-     "n": 23,
+     "n": 24,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -5772,7 +5904,7 @@
      "from": "2026-12-07"
     },
     {
-     "n": 24,
+     "n": 25,
      "group": "world",
      "main": false,
      "place": "Indonesia",
@@ -5788,7 +5920,7 @@
      "from": "2026-12-04"
     },
     {
-     "n": 25,
+     "n": 26,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -5804,7 +5936,7 @@
      "from": "2026-12-03"
     },
     {
-     "n": 26,
+     "n": 27,
      "group": "world",
      "main": false,
      "place": "United States",
@@ -5820,7 +5952,7 @@
      "from": "2026-12-02"
     },
     {
-     "n": 27,
+     "n": 28,
      "group": "world",
      "main": false,
      "place": "Mauritania",
@@ -7480,14 +7612,14 @@
   "2026-12-22": "globe",
   "2026-12-23": "storm",
   "2026-12-24": "flood",
-  "2026-12-26": "tension",
   "2026-12-25": "smoke",
-  "2026-12-27": "wind"
+  "2026-12-27": "wind",
+  "2026-12-26": "smoke"
  },
  "questions": {
   "2026-12-26": {
-   "short": "Why is Kyiv hit again?",
-   "a": "Because the Christmas truce between Russia and Ukraine lasted only 48 hours. It ended late on December 25, and about an hour later Russian missiles hit Kyiv. At least 11 people are hurt, and many homes have no water. Ukraine wanted a pause until January 8, but Russia refused. The next one is planned from December 30. Nobody knows yet if it will hold."
+   "short": "Why was there a crush?",
+   "a": "In Bauchi, Nigeria, thousands of people came to the Government House, where Christmas gifts were due to be handed out. Governor Bala Mohammed says the crowd broke through the main gate. The country is in a long cost-of-living crisis. Police are still investigating what happened."
   },
   "2026-12-25": {
    "short": "Did the Ukraine truce hold?",
