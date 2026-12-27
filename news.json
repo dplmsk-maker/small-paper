@@ -397,7 +397,7 @@
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
-  "2026-12-27": "A day of votes and warnings. Serbia chooses a new president, with a chemistry professor seen as the favourite. A Russian attack leaves Dnipro without power. In Paraguay, a whole town is asked to leave before floods. Bangladesh says it will arrest Sheikh Hasina if she returns. Tonight Serbia's polls are due to close."
+  "2026-12-27": "A day of ballots, attacks and protests. Serbia votes for president; its polls are due to close tonight. Russian attacks kill 10 across Ukraine and cut power in Kyiv. In Tel Aviv, at least 31 police are hurt in protests. In Paraguay, a whole town is told to leave before floods. Two children are among the injured."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -437,10 +437,65 @@
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
-  "2026-12-27": "2026-12-27T06:46:00Z",
+  "2026-12-27": "2026-12-27T10:45:00Z",
   "2026-12-28": "2026-12-27T06:46:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T10:45:00Z",
+   "n": 1,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Strikes kill 10 across Ukraine",
+   "line": "Russian strikes killed 10 and cut power in Ukraine.",
+   "why": "Russian attacks killed at least 10 people and injured 36 over the past day, local authorities said. Some homes in Kyiv and five regions have no power, and Kyiv is partly without running water.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-economy/4199273-russian-attacks-leave-consumers-without-power-in-kyiv-and-five-regions.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T10:45:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Tel Aviv protests turn violent",
+   "line": "Protests in Tel Aviv turn violent, police hurt.",
+   "why": "At least 31 police officers were hurt and 29 people arrested at anti-government protests in Tel Aviv on Saturday night. Protesters blocked the Ayalon Highway, and police reportedly used a water cannon.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/at-least-31-police-officers-injured-as-anti-government-protests-continue-in-israel"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T10:45:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Seoul pushes nuclear subs",
+   "line": "Korea's president wants nuclear subs built fast.",
+   "why": "President Lee Jae Myung called on Sunday for nuclear-powered submarines to be built by the mid-2030s. Only working-level talks with the US on nuclear fuel supply remain, he said.",
+   "links": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10981000"
+    }
+   ]
+  },
   {
    "day": "2026-12-27",
    "at": "2026-12-27T06:46:00Z",
@@ -5628,7 +5683,7 @@
   },
   "2026-12-27": {
    "topics": "Serbia election, Dnipro blackout",
-   "text": "Serbia votes for a new president, a Russian attack cuts power in Dnipro, and Paraguay asks a whole town to leave before the river floods."
+   "text": "Serbia votes for a new president, Russian attacks cut power in Kyiv, and Tel Aviv protests hurt at least 31 police."
   },
   "2026-12-28": {
    "topics": "Sheikh Hasina return, Cyclone Owen",
