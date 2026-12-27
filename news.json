@@ -397,7 +397,7 @@
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
-  "2026-12-27": "A day of ballots, attacks and protests. Serbia votes for president; its polls are due to close tonight. Russian attacks kill 10 across Ukraine and cut power in Kyiv. In Tel Aviv, at least 31 police are hurt in protests. In Paraguay, a whole town is told to leave before floods. Two children are among the injured."
+  "2026-12-27": "A day of strikes and votes. Ukraine's own ballistic missiles strike a Russian plant in Bryansk, Zelensky says. Israel strikes eastern Lebanon again, and a US warship sails near Cuba. Russian attacks kill 10 across Ukraine and cut power in Dnipro. Serbia votes for president. Tonight its polls close, and a result is expected."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -437,10 +437,61 @@
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
-  "2026-12-27": "2026-12-27T10:45:00Z",
+  "2026-12-27": "2026-12-27T14:44:00Z",
   "2026-12-28": "2026-12-27T06:46:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T14:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "A US warship sails near Cuba.",
+   "line": "A US Navy warship is seen off Cuba's north coast.",
+   "why": "The USS Hershel 'Woody' Williams left Florida on December 21 and was seen near Cuba's north coast. Trump says he will decide in the next couple of weeks whether military action is needed.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T14:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Israel strikes east Lebanon.",
+   "line": "Israel strikes eastern Lebanon after a Hezbollah killing.",
+   "why": "Israel says its strikes target Hezbollah sites in eastern Lebanon, after it killed a senior Hezbollah commander south of Beirut on Saturday. Lebanon's civil defence says two of its workers were hurt in Nabi Chit.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T14:44:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Ukraine's missiles hit Russia.",
+   "line": "Ukraine hits a Russian plant with its own missiles.",
+   "why": "President Zelensky says the Elektrodetal plant in Bryansk, which made parts for Iskander and Kinzhal missiles, was hit overnight. He says it is the first strike using only Ukraine's own missiles.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
+    }
+   ]
+  },
   {
    "day": "2026-12-27",
    "at": "2026-12-27T10:45:00Z",
@@ -5683,7 +5734,7 @@
   },
   "2026-12-27": {
    "topics": "Serbia election, Dnipro blackout",
-   "text": "Serbia votes for a new president, Russian attacks cut power in Kyiv, and Tel Aviv protests hurt at least 31 police."
+   "text": "Serbia votes for a new president, Ukraine's own missiles hit a Russian plant, and Israel strikes eastern Lebanon again."
   },
   "2026-12-28": {
    "topics": "Sheikh Hasina return, Cyclone Owen",
