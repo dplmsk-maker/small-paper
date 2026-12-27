@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2026-12-26",
-  "at": "2026-12-26T18:45:00Z",
+  "checked": "2026-12-27",
+  "at": "2026-12-27T06:46:00Z",
   "items": [
    {
     "group": "World",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$49,650",
+    "value": "$49,302",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$48,994"
+    "move": "down",
+    "was": "$49,650"
    },
    {
     "group": "Crypto",
-    "value": "$1,583",
+    "value": "$1,580",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,565"
+    "move": "down",
+    "was": "$1,583"
    },
    {
     "group": "Crypto",
@@ -323,11 +323,11 @@
    },
    {
     "group": "Crypto",
-    "value": "15 of 100",
+    "value": "16 of 100",
     "label": "fear and greed index",
-    "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-25-2026",
+    "url": "https://alternative.me/crypto/fear-and-greed-index/",
     "move": "up",
-    "was": "13 of 100"
+    "was": "15 of 100"
    }
   ]
  },
@@ -362,7 +362,8 @@
   "2026-12-23": "Russia hits Ukraine before the truce",
   "2026-12-24": "Landslide in Peru kills at least 64",
   "2026-12-25": "Floods in Kinshasa kill 115",
-  "2026-12-26": "Second Christmas crush hits Nigeria"
+  "2026-12-26": "Second Christmas crush hits Nigeria",
+  "2026-12-27": "Serbia votes for a new president"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -395,7 +396,8 @@
   "2026-11-28": "A day of strikes and floods. An Israeli strike on a clinic in Gaza kills two guards of Doctors Without Borders. In Ukraine, a Russian strike kills seven people in the northern town of Nizhyn. El Niño rain floods Ecuador, where 34 people have died and 47,000 are affected. Banned Nvidia chips turn up in a Shanghai data center.",
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
-  "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a gift event in Nigeria kills at least 20 people. Russian missiles strike Kyiv as the Christmas truce ends. Congo's Ebola deaths pass 7,000. Debris from a Houthi missile kills two women in Riyadh. AI chatbots often drop safe medical advice, a study finds."
+  "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
+  "2026-12-27": "A day of votes and warnings. Serbia chooses a new president, with a chemistry professor seen as the favourite. A Russian attack leaves Dnipro without power. In Paraguay, a whole town is asked to leave before floods. Bangladesh says it will arrest Sheikh Hasina if she returns. Tonight Serbia's polls are due to close."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -428,16 +430,170 @@
   "2026-11-28": "2026-12-25T18:19:00Z",
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
-  "2026-12-26": "2026-12-26T18:45:00Z",
+  "2026-12-26": "2026-12-27T06:46:00Z",
   "2026-12": "2026-12-26T18:45:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
-  "2026-12-27": "2026-12-26T18:45:00Z"
+  "2026-12-27": "2026-12-27T06:46:00Z",
+  "2026-12-28": "2026-12-27T06:46:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Serbia picks president",
+   "line": "People in Serbia vote for a new president.",
+   "why": "More than 6.4 million people in Serbia can vote on Sunday. Chemistry professor Radomir Saicic, backed by the student movement, is widely seen as the favourite among three candidates.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Hasina faces arrest",
+   "line": "Bangladesh says it will arrest its ex-leader if she returns.",
+   "why": "Bangladesh's chief prosecutor says ex-PM Sheikh Hasina will be arrested at once if she returns from India on Monday, as her party says she will try to. She faces a death sentence.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054130/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Dnipro loses its power",
+   "line": "A Russian attack cuts power to Dnipro in Ukraine.",
+   "why": "A Russian attack on an energy site left the Ukrainian city of Dnipro and nearby districts without electricity. Most regions of Ukraine have planned power cuts on Sunday.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-economy/4199233-power-outage-schedules-to-be-in-effect-in-most-ukrainian-regions-on-sunday.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 4,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "300,000 Russian dead named",
+   "line": "Reporters name 300,000 Russian soldiers killed in Ukraine.",
+   "why": "Russian outlet Mediazona and the BBC Russian service have confirmed the names of 300,131 Russian soldiers killed in Ukraine. They say the real number is likely much higher.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/media-investigation-identifies-over-300-000-russian-soldiers-killed-in-ukraine/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 5,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "Town told to leave",
+   "line": "A town in Paraguay is told to leave before floods.",
+   "why": "Paraguay asks all 7,500 people of Alberdi to leave as the Paraguay River rises in El Nino storms. The move is voluntary for now, but water may cut the only road out.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 6,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "AI cameras catch 2,600",
+   "line": "AI road cameras in Australia catch 2,600 drivers.",
+   "why": "Two AI cameras on a freeway in Perth, Australia, led to 2,631 fines in two weeks for phone use, seatbelts and speeding. People check each image before a fine is sent.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 7,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "Kazakhstan plans huge AI hub",
+   "line": "Kazakhstan plans a huge data centre site for AI.",
+   "why": "Kazakhstan plans Central Asia's largest data centre campus in Ekibastuz, with up to 1 gigawatt by 2029. Cheap power, partly from coal, is a main selling point.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 8,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Israel kills Hezbollah chief",
+   "line": "Israel kills a top Hezbollah commander near Beirut.",
+   "why": "Hezbollah says its military chief of staff, Bilal Abu Issa, was killed on Saturday in an Israeli strike south of Beirut, Lebanon. It was the closest attack to the city in months.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-26",
+   "at": "2026-12-27T06:46:00Z",
+   "n": 9,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Europe's security body unstuck",
+   "line": "57 countries in Vienna agree who will lead the OSCE.",
+   "why": "The 57 states of the OSCE, a security body with Russia and Ukraine in it, agreed in Vienna that Norway, Azerbaijan, Austria and Armenia should chair it from 2027 to 2030.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine"
+    }
+   ]
+  },
   {
    "day": "2026-12-26",
    "at": "2026-12-26T18:45:00Z",
@@ -5149,12 +5305,8 @@
     "url": "https://www.youtube.com/watch?v=tGbRZ73NvlY",
     "about": "Compay Segundo wrote this song, and in 1996 he recorded it in Havana with other old masters of Cuban music. The album Buena Vista Social Club made them famous around the world. Today Cuba is in the news, and this is its warm and calm side."
    }
-  }
- },
- "tomorrow": {
-  "day": "2026-12-27",
-  "text": "A day of choosing. Serbia votes for a new president after Vučić stepped down, and about 6.45 million people can take part. In Ukraine no new pause is planned before December 30. The heat in Brazil may begin to ease. Bangladesh waits for Sheikh Hasina. In Australia, yachts are due to race from Melbourne to Hobart.",
-  "picks": {
+  },
+  "2026-12-27": {
    "video": {
     "short": "Race to Hobart, live",
     "title": "Sydney to Hobart race, live tracking, expected to go on all day",
@@ -5175,6 +5327,32 @@
     "about": "Rod Stewart sings Sailing, here in an official remastered video from his own channel. The calm song about crossing the water suits a day when yachts are due to race from Melbourne to Hobart.",
     "url": "https://www.youtube.com/watch?v=FOt3oQ_k008"
    }
+  }
+ },
+ "tomorrow": {
+  "day": "2026-12-28",
+  "text": "A day of returns and storms. Sheikh Hasina says she is coming back to Bangladesh, where arrest awaits her. A tropical storm is expected to hit the coast of northern Australia. In western Victoria, people are advised to think about leaving before extreme fire danger. In Seoul, more riders can call a taxi with no driver.",
+  "picks": {
+   "video": {
+    "short": "Satellite launch, live",
+    "title": "Expected: IRIDE launch on Vega-C",
+    "about": "The European Space Agency's live broadcast is expected to show a Vega-C rocket taking Italy's IRIDE Earth-watching satellites to space on Monday from French Guiana.",
+    "by": "European Space Agency",
+    "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w"
+   },
+   "music": {
+    "short": "Volare",
+    "title": "Expected: Nel blu dipinto di blu",
+    "about": "Domenico Modugno's 1958 Italian song, known as Volare, is about flying up into the blue sky. It fits the day Italy's new satellites are due to lift off.",
+    "url": "https://www.youtube.com/watch?v=g_znDHyG1I0"
+   },
+   "release": {
+    "short": "Idaho case, new series",
+    "title": "Expected: One Night in Idaho",
+    "about": "One Night in Idaho: Catching a Killer is a true-crime documentary due on Prime Video on December 28, with all three episodes at once. It follows an earlier series on the college murders.",
+    "by": "Prime Video",
+    "url": "https://www.youtube.com/watch?v=8E-pyuegRqw"
+   }
   },
   "items": [
    {
@@ -5182,51 +5360,43 @@
     "group": "world",
     "main": true,
     "place": "",
-    "short": "Serbia votes",
-    "line": "Serbia votes for a new president",
-    "why": "Serbia chooses a new president from three candidates. Polling stations are open from 7:00 to 20:00. The old president, Aleksandar Vučić, stepped down in September, and his party boycotts the vote.",
+    "short": "Hasina plans to go home",
+    "line": "Bangladesh's ex-leader plans to return from India.",
+    "why": "Former Bangladesh PM Sheikh Hasina, 79, says she will try to return from India on Monday through the Benapole crossing, despite a death sentence given in her absence.",
     "links": [
      {
-      "name": "New Union Post",
-      "url": "https://newunionpost.eu/2026/12/22/serbia-presidential-election-2026-guide/"
-     },
-     {
-      "name": "N1",
-      "url": "https://n1info.rs/english/news/campaign-silence-begins-at-midnight-ahead-of-serbias-presidential-election/"
+      "name": "Dawn",
+      "url": "https://www.dawn.com/news/2053919/hasinas-supporters-take-to-streets-in-bangladesh-as-ex-pm-reaffirms-plan-to-return-from-exile"
      }
     ]
    },
    {
     "n": 2,
-    "group": "ukraine",
+    "group": "climate",
     "main": true,
     "place": "",
-    "short": "No truce until Dec 30",
-    "line": "Ukraine waits for the next truce, planned for December 30",
-    "why": "No new pause in the war in Ukraine is planned before the evening of December 30. Ukraine asked Russia for a longer truce, but Russia refused. Kyiv is repairing its water system after a missile attack.",
+    "short": "Cyclone nears Australia",
+    "line": "A cyclone may hit the north of Australia.",
+    "why": "A tropical low is expected to cross the far north coast of Queensland, Australia, on Monday morning, with gusts up to 120 km/h. It would be named Owen.",
     "links": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-     },
-     {
-      "name": "UNN",
-      "url": "https://unn.ua/en/news/russias-nighttime-attack-on-kyiv-11-injured-the-left-bank-and-part-of-the-right-bank-left-without-water"
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
      }
     ]
    },
    {
     "n": 3,
     "group": "climate",
-    "main": true,
+    "main": false,
     "place": "",
-    "short": "Brazil's heat may ease",
-    "line": "The heatwave in Brazil may begin to ease on Sunday",
-    "why": "The great heat in Brazil may begin to ease on Sunday, say the authorities in São Paulo. Rio de Janeiro had its highest heat alert at Christmas, and more than 4,000 people there needed a doctor.",
+    "short": "Fire danger in Victoria",
+    "line": "People in part of Australia may leave before fire danger.",
+    "why": "People in the Wimmera area of Victoria, Australia, are advised to consider going to Melbourne on Monday. A catastrophic fire rating is set for Tuesday.",
     "links": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640"
      }
     ]
    },
@@ -5235,28 +5405,28 @@
     "group": "ai",
     "main": true,
     "place": "",
-    "short": "Chip law awaits Trump",
-    "line": "Trump may sign the law on AI chips for China any day",
-    "why": "Trump says he will sign a law that limits the sale of AI chips to China, but no date is known. Both parts of the US Congress voted for it. China promises to answer.",
+    "short": "Taxis with no driver",
+    "line": "More riders in Seoul can call self-driving taxis.",
+    "why": "From Monday, late-night riders in southern Seoul, South Korea, can call self-driving taxis through any of three big ride apps.",
     "links": [
      {
-      "name": "Reuters via Onmanorama",
-      "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+      "name": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10980877"
      }
     ]
    },
    {
     "n": 5,
-    "group": "world",
-    "main": false,
+    "group": "ukraine",
+    "main": true,
     "place": "",
-    "short": "Israel: talk about protests",
-    "line": "Israel's leader plans a talk about violence at protests",
-    "why": "Israel's prime minister Gadi Eisenkot plans a special discussion about hate and violence on Sunday. Supporters of Netanyahu have protested since December 12, and 43 police officers were hurt at one protest.",
+    "short": "Next truce: December 31",
+    "line": "Ukraine waits for the next truce on December 31.",
+    "why": "The next pause in fighting between Russia and Ukraine is planned from December 31 to January 2. Another is planned from January 6 to 8, for Orthodox Christmas.",
     "links": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
+      "name": "PBS News",
+      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
      }
     ]
    },
@@ -5265,13 +5435,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Hasina's return: a day to go",
-    "line": "Bangladesh gets ready for Sheikh Hasina's return on Monday",
-    "why": "Bangladesh's former leader Sheikh Hasina plans to come back from India on Monday, her party says. A court has sentenced her to death. At least 26 people have died in clashes since she announced her plan.",
+    "short": "Serbia may learn its winner",
+    "line": "Serbia may learn who won its vote for president.",
+    "why": "Serbia votes for president on Sunday. A candidate needs more than half the votes to win at once; if not, the top two meet again within 15 days.",
     "links": [
      {
-      "name": "AP via WRAL",
-      "url": "https://www.wral.com/news/ap/5cd12-bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
      }
     ]
    },
@@ -5280,13 +5450,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Football: Palace v Arsenal",
-    "line": "Chelsea, Manchester United and Arsenal play in England",
-    "why": "Three Premier League matches are planned in England: Coventry against Chelsea, Manchester United against Nottingham Forest, and Crystal Palace against Arsenal.",
+    "short": "Italy's satellites to lift off",
+    "line": "A European rocket should carry Italian satellites.",
+    "why": "A European Vega-C rocket is due to take off from French Guiana on Monday at 09:44 UTC with IRIDE 1, a set of Italian satellites that watch the Earth.",
     "links": [
      {
-      "name": "365Scores",
-      "url": "https://www.365scores.com/news/the-ultimate-christmas-weekend-sports-guide-what-where-to-watch-dec-25-27-2026"
+      "name": "Starport",
+      "url": "https://starport.im/launches"
      }
     ]
    },
@@ -5295,28 +5465,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Second sea race to Hobart",
-    "line": "A race from Melbourne to Hobart starts on a new route",
-    "why": "The boat race from Melbourne to Hobart in Australia should start at 11:30 local time. A dangerous storm is expected west of Tasmania, so the boats will take a safer way along the east coast.",
+    "short": "Cricket Test goes on",
+    "line": "Australia and New Zealand play cricket in Melbourne.",
+    "why": "Day three of the Boxing Day cricket Test between Australia and New Zealand is planned for Monday at the Melbourne Cricket Ground.",
     "links": [
      {
-      "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050"
-     }
-    ]
-   },
-   {
-    "n": 9,
-    "group": "world",
-    "main": false,
-    "place": "",
-    "short": "Rocket from New Zealand",
-    "line": "A small rocket should leave New Zealand with a satellite",
-    "why": "A small Electron rocket of the company Rocket Lab should start from New Zealand at 12:15 UTC. It carries a satellite of the company BlackSky. Launch times often change.",
-    "links": [
-     {
-      "name": "Starport",
-      "url": "https://starport.im/launches/electron-blacksky-gen-3-7--5aa3575e"
+      "name": "MCG",
+      "url": "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-3-australia-v-new-zealand"
      }
     ]
    }
@@ -5472,8 +5627,12 @@
    "text": "What to expect in 2027: elections in France, Nigeria, Kenya and Argentina, the women's World Cup, a long solar eclipse, the G20 and COP32."
   },
   "2026-12-27": {
-   "topics": "Serbia election, Brazil heat",
-   "text": "Serbia votes for a new president, the heat in Brazil may ease, and Bangladesh waits for Sheikh Hasina. What is planned for Sunday, December 27."
+   "topics": "Serbia election, Dnipro blackout",
+   "text": "Serbia votes for a new president, a Russian attack cuts power in Dnipro, and Paraguay asks a whole town to leave before the river floods."
+  },
+  "2026-12-28": {
+   "topics": "Sheikh Hasina return, Cyclone Owen",
+   "text": "Sheikh Hasina plans to return to Bangladesh, a cyclone may hit northern Australia, and more self-driving taxis open to riders in Seoul."
   }
  },
  "months": {
@@ -7766,8 +7925,12 @@
    "a": "Nobody knows yet. France votes on April 18, and if nobody gets more than half of the votes, the two best meet again on May 2. Emmanuel Macron can't run again after two terms. In December polls the far-right politician Marine Le Pen is ahead of most others, but against the conservative David Lisnard it is almost even. The list of candidates is not final."
   },
   "2026-12-27": {
-   "short": "Who may lead Serbia next?",
-   "a": "Three men want to be Serbia's president: chemistry professor Radomir Saičić, backed by the student movement, Socialist leader Ivica Dačić and businessman Bogoljub Karić. Saičić is seen as the favourite. Aleksandar Vučić stepped down in September, and his party does not take part. If nobody gets more than half of the votes, a second round is planned for January 10."
+   "short": "Why is Serbia voting now?",
+   "a": "Serbia is holding an early election for president to replace Aleksandar Vucic, who stepped down and may not seek a third term. It comes after a student-backed list won parliament in October. Chemistry professor Radomir Saicic is seen as the favourite, but there are no opinion polls. If nobody gets over half the votes, there is a second round."
+  },
+  "2026-12-28": {
+   "short": "Will Hasina be arrested?",
+   "a": "Bangladesh says yes: its chief prosecutor warns that Sheikh Hasina will be arrested at once if she crosses from India. She was sentenced to death in her absence over a deadly crackdown on protests in 2024, and she rejects the charges. Her party says she plans to enter on Monday at Benapole. Nobody knows yet whether she will really reach the border."
   }
  }
 }
