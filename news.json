@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-27",
-  "at": "2026-12-27T06:46:00Z",
+  "at": "2026-12-27T18:44:00Z",
   "items": [
    {
     "group": "World",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$49,302",
+    "value": "$50,106",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "down",
-    "was": "$49,650"
+    "move": "up",
+    "was": "$49,302"
    },
    {
     "group": "Crypto",
-    "value": "$1,580",
+    "value": "$1,605",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "down",
-    "was": "$1,583"
+    "move": "up",
+    "was": "$1,580"
    },
    {
     "group": "Crypto",
@@ -315,11 +315,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$60",
+    "value": "$61",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "down",
-    "was": "$61"
+    "move": "up",
+    "was": "$60"
    },
    {
     "group": "Crypto",
@@ -363,7 +363,7 @@
   "2026-12-24": "Landslide in Peru kills at least 64",
   "2026-12-25": "Floods in Kinshasa kill 115",
   "2026-12-26": "Second Christmas crush hits Nigeria",
-  "2026-12-27": "Serbia votes for a new president"
+  "2026-12-27": "Russian strikes kill 12 across Ukraine"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -397,7 +397,7 @@
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
-  "2026-12-27": "A day of strikes and votes. Ukraine's own ballistic missiles strike a Russian plant in Bryansk, Zelensky says. Israel strikes eastern Lebanon again, and a US warship sails near Cuba. Russian attacks kill 10 across Ukraine and cut power in Dnipro. Serbia votes for president. Tonight its polls close, and a result is expected."
+  "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia awaits its election result. Caribbean states offer to mediate between Cuba and the US."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -431,16 +431,122 @@
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
-  "2026-12": "2026-12-26T18:45:00Z",
+  "2026-12": "2026-12-27T18:44:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
-  "2026-12-27": "2026-12-27T14:44:00Z",
-  "2026-12-28": "2026-12-27T06:46:00Z"
+  "2026-12-27": "2026-12-27T18:44:00Z",
+  "2026-12-28": "2026-12-27T18:44:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T18:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Crush kills 21 in Cameroon",
+   "line": "A crowd crush kills 21 before a concert in Cameroon.",
+   "why": "At least 21 people died and 31 were hurt as fans headed into a stadium in Yaounde, Cameroon, for French rapper Tiakola's concert. Authorities are investigating.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T18:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Ebola cases pass 14,000",
+   "line": "Ebola cases in DR Congo pass 14,000.",
+   "why": "DR Congo's Health Ministry has recorded 14,001 Ebola cases and 7,066 deaths since May. Ituri province in the northeast is hit hardest.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T18:44:00Z",
+   "n": 3,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Heat in Bolivia: 13 dead",
+   "line": "A heatwave in southern Bolivia leaves 13 people dead.",
+   "why": "Bolivia's president says 13 people died in two towns in the south amid extreme heat. It is still being checked whether heat directly caused all of the deaths.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T18:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Caribbean offers to mediate",
+   "line": "Caribbean states offer to help calm the US and Cuba.",
+   "why": "CARICOM, a group of 15 Caribbean countries, offers to mediate between Cuba and the United States. Its members are divided, and Trinidad and Tobago rejects the statement.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/as-tensions-between-the-u-s-and-cuba-escalate-group-of-caribbean-nations-offers-to-mediate"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T18:44:00Z",
+   "n": 5,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "Hackers hit China pay firms",
+   "line": "AI-aided hackers hit over 50 payment firms in China.",
+   "why": "More than 50 payment firms in China were reportedly hit by AI-assisted cyberattacks in Christmas week. At least one lost hundreds of thousands of dollars.",
+   "links": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-27T18:44:00Z",
+   "n": 6,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Drones hit homes in Kyiv",
+   "line": "Russian drones hit homes in Kyiv, Ukraine, in daytime.",
+   "why": "Russian drones hit apartment buildings in Kyiv, Ukraine, on Sunday afternoon. The mayor said at least one person was killed and six were hurt, including a child.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/"
+    }
+   ]
+  },
   {
    "day": "2026-12-27",
    "at": "2026-12-27T14:44:00Z",
@@ -499,17 +605,17 @@
    "group": "ukraine",
    "main": false,
    "place": "",
-   "short": "Strikes kill 10 across Ukraine",
-   "line": "Russian strikes killed 10 and cut power in Ukraine.",
-   "why": "Russian attacks killed at least 10 people and injured 36 over the past day, local authorities said. Some homes in Kyiv and five regions have no power, and Kyiv is partly without running water.",
+   "short": "Russian strikes kill 12",
+   "line": "Russian strikes kill at least 12 people in Ukraine.",
+   "why": "Russian attacks killed at least 12 people across Ukraine, local officials said on Sunday. Four died in the Donetsk region and four in the Kharkiv region.",
    "links": [
     {
-     "name": "Kyiv Independent",
-     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
     },
     {
-     "name": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-economy/4199273-russian-attacks-leave-consumers-without-power-in-kyiv-and-five-regions.html"
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
     }
    ]
   },
@@ -5437,7 +5543,7 @@
  },
  "tomorrow": {
   "day": "2026-12-28",
-  "text": "A day of returns and storms. Sheikh Hasina says she is coming back to Bangladesh, where arrest awaits her. A tropical storm is expected to hit the coast of northern Australia. In western Victoria, people are advised to think about leaving before extreme fire danger. In Seoul, more riders can call a taxi with no driver.",
+  "text": "A day of results and returns. Serbia may learn who won its vote for president. Sheikh Hasina says she is coming back to Bangladesh, where arrest awaits her. A tropical storm is expected to hit the coast of northern Australia. In western Victoria, people are advised to think about leaving before extreme fire danger.",
   "picks": {
    "video": {
     "short": "Satellite launch, live",
@@ -5733,8 +5839,8 @@
    "text": "What to expect in 2027: elections in France, Nigeria, Kenya and Argentina, the women's World Cup, a long solar eclipse, the G20 and COP32."
   },
   "2026-12-27": {
-   "topics": "Serbia election, Dnipro blackout",
-   "text": "Serbia votes for a new president, Ukraine's own missiles hit a Russian plant, and Israel strikes eastern Lebanon again."
+   "topics": "Ukraine strikes, Serbia election",
+   "text": "Russian attacks kill at least 12 across Ukraine, a crush kills 21 before a concert in Cameroon, and Serbia votes for a new president."
   },
   "2026-12-28": {
    "topics": "Sheikh Hasina return, Cyclone Owen",
@@ -5770,6 +5876,22 @@
    "items": [
     {
      "n": 1,
+     "group": "ukraine",
+     "main": false,
+     "place": "",
+     "short": "Ukraine's missiles hit Russia.",
+     "line": "Ukraine hits a Russian plant with its own missiles.",
+     "why": "President Zelensky says the Elektrodetal plant in Bryansk, which made parts for Iskander and Kinzhal missiles, was hit overnight. He says it is the first strike using only Ukraine's own missiles.",
+     "links": [
+      {
+       "name": "Ukrinform",
+       "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
+      }
+     ],
+     "from": "2026-12-27"
+    },
+    {
+     "n": 2,
      "group": "world",
      "main": false,
      "place": "",
@@ -5789,7 +5911,7 @@
      "from": "2026-12-26"
     },
     {
-     "n": 2,
+     "n": 3,
      "group": "world",
      "main": false,
      "place": "Iran",
@@ -5809,7 +5931,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 3,
+     "n": 4,
      "group": "world",
      "main": false,
      "place": "",
@@ -5825,7 +5947,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 4,
+     "n": 5,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -5841,7 +5963,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 5,
+     "n": 6,
      "group": "world",
      "main": false,
      "place": "Peru",
@@ -5861,7 +5983,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 6,
+     "n": 7,
      "group": "world",
      "main": false,
      "place": "United Nations",
@@ -5877,7 +5999,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -5897,7 +6019,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -5913,7 +6035,7 @@
      "from": "2026-12-22"
     },
     {
-     "n": 9,
+     "n": 10,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -5929,7 +6051,7 @@
      "from": "2026-12-21"
     },
     {
-     "n": 10,
+     "n": 11,
      "group": "world",
      "main": false,
      "place": "Sudan",
@@ -5945,7 +6067,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 11,
+     "n": 12,
      "group": "world",
      "main": false,
      "place": "India",
@@ -5961,7 +6083,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 12,
+     "n": 13,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -5977,7 +6099,7 @@
      "from": "2026-12-18"
     },
     {
-     "n": 13,
+     "n": 14,
      "group": "ukraine",
      "main": false,
      "place": "Belgium",
@@ -5993,7 +6115,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "world",
      "main": false,
      "place": "Philippines",
@@ -6009,7 +6131,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6025,7 +6147,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 16,
+     "n": 17,
      "group": "ukraine",
      "main": true,
      "place": "Russia",
@@ -6041,7 +6163,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 17,
+     "n": 18,
      "group": "world",
      "main": false,
      "place": "China",
@@ -6057,7 +6179,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 18,
+     "n": 19,
      "group": "world",
      "main": false,
      "place": "Serbia",
@@ -6073,7 +6195,7 @@
      "from": "2026-12-12"
     },
     {
-     "n": 19,
+     "n": 20,
      "group": "world",
      "main": true,
      "place": "Israel",
@@ -6089,7 +6211,7 @@
      "from": "2026-12-11"
     },
     {
-     "n": 20,
+     "n": 21,
      "group": "world",
      "main": false,
      "place": "DR Congo",
@@ -6105,7 +6227,7 @@
      "from": "2026-12-10"
     },
     {
-     "n": 21,
+     "n": 22,
      "group": "climate",
      "main": false,
      "place": "World",
@@ -6121,7 +6243,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 22,
+     "n": 23,
      "group": "world",
      "main": false,
      "place": "Saudi Arabia",
@@ -6137,7 +6259,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 23,
+     "n": 24,
      "group": "world",
      "main": false,
      "place": "United Kingdom",
@@ -6153,7 +6275,7 @@
      "from": "2026-12-08"
     },
     {
-     "n": 24,
+     "n": 25,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -6169,7 +6291,7 @@
      "from": "2026-12-07"
     },
     {
-     "n": 25,
+     "n": 26,
      "group": "world",
      "main": false,
      "place": "Indonesia",
@@ -6185,7 +6307,7 @@
      "from": "2026-12-04"
     },
     {
-     "n": 26,
+     "n": 27,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -6201,7 +6323,7 @@
      "from": "2026-12-03"
     },
     {
-     "n": 27,
+     "n": 28,
      "group": "world",
      "main": false,
      "place": "United States",
@@ -6217,7 +6339,7 @@
      "from": "2026-12-02"
     },
     {
-     "n": 28,
+     "n": 29,
      "group": "world",
      "main": false,
      "place": "Mauritania",
@@ -7878,8 +8000,8 @@
   "2026-12-23": "storm",
   "2026-12-24": "flood",
   "2026-12-25": "smoke",
-  "2026-12-27": "wind",
-  "2026-12-26": "smoke"
+  "2026-12-26": "smoke",
+  "2026-12-27": "storm"
  },
  "questions": {
   "2026-12-26": {
@@ -8031,8 +8153,8 @@
    "a": "Nobody knows yet. France votes on April 18, and if nobody gets more than half of the votes, the two best meet again on May 2. Emmanuel Macron can't run again after two terms. In December polls the far-right politician Marine Le Pen is ahead of most others, but against the conservative David Lisnard it is almost even. The list of candidates is not final."
   },
   "2026-12-27": {
-   "short": "Why is Serbia voting now?",
-   "a": "Serbia is holding an early election for president to replace Aleksandar Vucic, who stepped down and may not seek a third term. It comes after a student-backed list won parliament in October. Chemistry professor Radomir Saicic is seen as the favourite, but there are no opinion polls. If nobody gets over half the votes, there is a second round."
+   "short": "Why did Russia strike again?",
+   "a": "Russia is keeping up drone and bomb attacks on Ukraine after a 48-hour truce ended on Christmas Day. President Zelensky warns that a bigger strike may come before the next truce on December 30. It is not known when or where it would hit."
   },
   "2026-12-28": {
    "short": "Will Hasina be arrested?",
