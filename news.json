@@ -364,7 +364,7 @@
   "2026-12-25": "Floods in Kinshasa kill 115",
   "2026-12-26": "Second Christmas crush hits Nigeria",
   "2026-12-27": "Russian strikes kill 12 across Ukraine",
-  "2026-12-28": "Students' candidate wins in Serbia"
+  "2026-12-28": "US strikes military site in Cuba"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -399,7 +399,7 @@
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
-  "2026-12-28": "A day of change and danger. Radomir Saicic, backed by Serbia's students, wins the presidency with 84.75 percent. Ex-leader Sheikh Hasina reaches the Bangladesh border as clashes kill one. A Russian strike kills three in Zaporizhzhia. Slovakia's leader is expected to meet Putin today. In Serbia, Saicic promises to be president for all."
+  "2026-12-28": "A day of strikes and fear. Trump says US forces strike a military site in Havana, and Cuba calls it illegal. Russian attacks kill at least 10 people and cut power in seven Ukrainian regions. In Serbia, Radomir Saicic wins the presidency with 84.75 percent of the vote. More Cuban reaction is expected later today."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -440,16 +440,71 @@
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
-  "2026-12-28": "2026-12-28T06:45:00Z",
+  "2026-12-28": "2026-12-28T10:44:00Z",
   "2026-12-29": "2026-12-28T06:45:00Z"
  },
  "stories": [
   {
    "day": "2026-12-28",
-   "at": "2026-12-28T06:45:00Z",
+   "at": "2026-12-28T10:44:00Z",
    "n": 1,
    "group": "world",
    "main": true,
+   "place": "",
+   "short": "US strikes in Cuba",
+   "line": "Trump says US forces hit a military site in Havana, Cuba.",
+   "why": "President Trump says US forces destroyed a military site in Havana, Cuba, that he says drones were built at. Cuba says the strike breaks international law. Trump says more strikes could follow if Cuba attacks.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+    },
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T10:44:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Russian attacks kill 10",
+   "line": "Russian attacks kill at least 10 across Ukraine.",
+   "why": "Russian attacks killed at least 10 people and injured 66 across Ukraine in one day. Power cuts hit seven regions, and the city of Kherson has no electricity.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-attacks-kill-at-least-10-injure-66-across-ukraine-over-past-day-power-outages-in-7-oblasts/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T10:44:00Z",
+   "n": 3,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "Taiwan rejects Trump's remarks",
+   "line": "Taiwan says it is not part of China after Trump's post.",
+   "why": "Taiwan's foreign ministry rejects Trump's claim that it is part of China. He made the claim while opposing a new US law that limits China's access to advanced AI chips. Taiwan says it is a separate entity.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
    "place": "",
    "short": "Saicic wins in Serbia",
    "line": "The students' candidate wins the vote in Serbia.",
@@ -491,7 +546,7 @@
    "at": "2026-12-28T06:45:00Z",
    "n": 3,
    "group": "ukraine",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "3 die in Zaporizhzhia",
    "line": "A Russian strike kills three in Zaporizhzhia, Ukraine.",
@@ -6045,8 +6100,8 @@
    "text": "Russian attacks kill at least 12 across Ukraine, a crush kills 21 before a concert in Cameroon, and Serbia votes for a new president."
   },
   "2026-12-28": {
-   "topics": "Serbia election, Sheikh Hasina",
-   "text": "Radomir Saicic wins Serbia's presidential vote, Sheikh Hasina reaches the Bangladesh border, and a Russian strike kills three in Zaporizhzhia."
+   "topics": "Cuba strike, Havana, Trump",
+   "text": "US forces strike a military site in Havana, Cuba. Russian attacks kill at least 10 across Ukraine, and Radomir Saicic wins Serbia's presidential vote."
   },
   "2026-12-29": {
    "topics": "Victoria fires, Uruguay flood",
@@ -8365,8 +8420,8 @@
    "a": "Russia is keeping up drone and bomb attacks on Ukraine after a 48-hour truce ended on Christmas Day. President Zelensky warns that a bigger strike may come before the next truce on December 30. It is not known when or where it would hit."
   },
   "2026-12-28": {
-   "short": "Who won in Serbia?",
-   "a": "Radomir Saicic, a 65-year-old chemistry professor, won Serbia's presidential election with 84.75 percent in early official results. He was backed by the student movement that also won the October parliamentary election. Turnout was low, about 33 percent by a watchdog's count. The president has few powers, and how he will work with the government remains to be seen."
+   "short": "Why did the US strike Cuba?",
+   "a": "President Trump says US forces destroyed a military site and shipyard in Havana, where he says Cuba built attack drones that could threaten the US. Cuba's government says the strike breaks international law. Trump says he is not looking to strike again, but warns of a stronger attack if Cuba moves against the US. US officials have not publicly named a Cuban threat, so its size is unknown."
   },
   "2026-12-29": {
    "short": "How bad is the fire risk?",
