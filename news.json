@@ -399,7 +399,7 @@
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
-  "2026-12-28": "A day of strikes and fear. Trump says US forces strike a military site in Havana, and Cuba calls it illegal. Russian attacks kill at least 10 people and cut power in seven Ukrainian regions. In Serbia, Radomir Saicic wins the presidency with 84.75 percent of the vote. More Cuban reaction is expected later today."
+  "2026-12-28": "A day of strikes and fear. US forces strike military sites in Havana, Cuba, and Trump calls it a success. Cuba calls the attack unjustified. Ukraine's intelligence warns that Russia is preparing a strike with about 70 missiles. In Serbia, Radomir Saicic wins the presidency with 84.75 percent. More Cuban reaction is expected later today."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -440,10 +440,31 @@
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
-  "2026-12-28": "2026-12-28T10:44:00Z",
+  "2026-12-28": "2026-12-28T14:44:00Z",
   "2026-12-29": "2026-12-28T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T14:44:00Z",
+   "n": 1,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Russia plans big strike",
+   "line": "Ukraine says Russia is preparing a strike with ~70 missiles.",
+   "why": "Ukraine's military intelligence chief says Russia is preparing a strike with about 70 missiles. Targets could be energy, water and transport across Ukraine, as Russia has struck before and after recent truces.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-preparing-another-massive-strike-ukraines-military-intelligence-warns-as-new-year-ceasefire-approaches/"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html"
+    }
+   ]
+  },
   {
    "day": "2026-12-28",
    "at": "2026-12-28T10:44:00Z",
@@ -470,7 +491,7 @@
    "at": "2026-12-28T10:44:00Z",
    "n": 2,
    "group": "ukraine",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "Russian attacks kill 10",
    "line": "Russian attacks kill at least 10 across Ukraine.",
@@ -528,7 +549,7 @@
    "main": false,
    "place": "",
    "short": "Hasina at Bangladesh border",
-   "line": "Bangladesh's ex-leader reaches the border from India.",
+   "line": "Ex-leader Hasina is refused entry at the India border.",
    "why": "Sheikh Hasina, ousted in 2024 and facing a death sentence, says she wants to return to Bangladesh. Clashes there left at least one dead and 20 hurt.",
    "links": [
     {
@@ -583,7 +604,7 @@
    "main": false,
    "place": "",
    "short": "Slovak leader flies to Moscow",
-   "line": "Slovakia's leader is reported to be going to see Putin.",
+   "line": "Fico meets Putin in Moscow and criticises EU sanctions",
    "why": "Slovak Prime Minister Robert Fico is expected to meet Russia's President Putin in Moscow on Monday, news reports say. A Slovak government plane landed there on Sunday.",
    "links": [
     {
@@ -6101,7 +6122,7 @@
   },
   "2026-12-28": {
    "topics": "Cuba strike, Havana, Trump",
-   "text": "US forces strike a military site in Havana, Cuba. Russian attacks kill at least 10 across Ukraine, and Radomir Saicic wins Serbia's presidential vote."
+   "text": "US forces strike military sites in Havana, Cuba. Russia is preparing a strike with about 70 missiles, and Radomir Saicic wins Serbia's presidential vote."
   },
   "2026-12-29": {
    "topics": "Victoria fires, Uruguay flood",
