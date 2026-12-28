@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-28",
-  "at": "2026-12-28T06:45:00Z",
+  "at": "2026-12-28T18:44:00Z",
   "items": [
    {
     "group": "World",
@@ -86,11 +86,11 @@
    },
    {
     "group": "War in Ukraine",
-    "value": "₴44.82",
+    "value": "₴44.97",
     "label": "one US dollar in Ukraine",
     "url": "https://bank.gov.ua/en/markets/exchangerates",
-    "move": "down",
-    "was": "₴44.95"
+    "move": "up",
+    "was": "₴44.82"
    },
    {
     "group": "AI",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$50,106",
+    "value": "$48,490",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$49,302"
+    "move": "down",
+    "was": "$50,106"
    },
    {
     "group": "Crypto",
-    "value": "$1,605",
+    "value": "$1,541",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,580"
+    "move": "down",
+    "was": "$1,605"
    },
    {
     "group": "Crypto",
@@ -315,11 +315,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$61",
+    "value": "$59",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "up",
-    "was": "$60"
+    "move": "down",
+    "was": "$61"
    },
    {
     "group": "Crypto",
@@ -364,7 +364,7 @@
   "2026-12-25": "Floods in Kinshasa kill 115",
   "2026-12-26": "Second Christmas crush hits Nigeria",
   "2026-12-27": "Russian strikes kill 12 across Ukraine",
-  "2026-12-28": "US strikes military site in Cuba"
+  "2026-12-28": "US strikes Cuba as Europe urges calm"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -399,7 +399,7 @@
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
-  "2026-12-28": "A day of strikes and fear. US forces strike military sites in Havana, Cuba, and Trump calls it a success. Cuba calls the attack unjustified. Ukraine's intelligence warns that Russia is preparing a strike with about 70 missiles. In Serbia, Radomir Saicic wins the presidency with 84.75 percent. More Cuban reaction is expected later today."
+  "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Ukraine warns that Russia is preparing a strike with about 70 missiles. Putin admits to Finland that a Russian missile entered its airspace. And 700 Ukrainians are due home from captivity on Wednesday."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -433,17 +433,89 @@
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
-  "2026-12": "2026-12-27T18:44:00Z",
+  "2026-12": "2026-12-28T18:44:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
-  "2026": "2026-12-25T19:46:00Z",
+  "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
-  "2026-12-28": "2026-12-28T14:44:00Z",
-  "2026-12-29": "2026-12-28T06:45:00Z"
+  "2026-12-28": "2026-12-28T18:44:00Z",
+  "2026-12-29": "2026-12-28T18:44:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T18:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Putin admits Finland missile",
+   "line": "Putin admits a Russian missile flew into Finland.",
+   "why": "Russia's President Putin told Finland's President Stubb by phone that a technical fault sent a Russian missile into Finland on 23 December. Stubb demands a full account.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+    },
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-ahead-of-2nd-planned-ceasefire"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T18:44:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "700 Ukrainians due home",
+   "line": "700 Ukrainian prisoners are due home from Russia.",
+   "why": "Ukraine's negotiator David Arakhamia says 700 Ukrainians will return from Russian captivity on 30 December, in time to spend New Year at home.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T18:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Airlines halt Cuba flights",
+   "line": "Airlines stop flights to Cuba after the US strikes.",
+   "why": "Major airlines stopped flights to Havana, Cuba, after the US strikes. American, Delta and Southwest suspended Monday's services, and US and EU air safety agencies warned against Cuban airspace.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T18:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "EU urges restraint over Cuba",
+   "line": "The EU asks for calm after the US strikes on Cuba.",
+   "why": "EU leaders urge restraint after the US strikes on Cuba. European Council President António Costa questions their legality and also calls for the release of Cuba's political prisoners.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+    }
+   ]
+  },
   {
    "day": "2026-12-28",
    "at": "2026-12-28T14:44:00Z",
@@ -5817,7 +5889,7 @@
  },
  "tomorrow": {
   "day": "2026-12-29",
-  "text": "A day of heat and waiting. Victoria in Australia faces catastrophic fire danger, with temperatures up to the mid-40s. In Uruguay, a swollen river may force more families to leave. A South Korean court holds its first hearing on removing the chief justice. Ukraine awaits a New Year truce. Guatemala marks 30 years of peace.",
+  "text": "A day of heat and waiting. Fire danger is catastrophic in parts of Australia, and power may be cut. US limits on Cuban airspace are due to end at 14:00 GMT. In Uruguay, a swollen river may force more families to leave. South Korea's court weighs removing the chief justice. Ukraine awaits a New Year truce.",
   "picks": {
    "video": {
     "short": "Fire danger forecast",
@@ -5844,6 +5916,36 @@
    {
     "n": 1,
     "group": "climate",
+    "main": false,
+    "place": "",
+    "short": "South Australia may cut power",
+    "line": "South Australia may cut power as fire danger peaks.",
+    "why": "Four districts of South Australia face catastrophic fire danger, with up to 44C forecast in Renmark. The power company is warning about 75,000 customers of possible cuts.",
+    "links": [
+     {
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "group": "world",
+    "main": false,
+    "place": "",
+    "short": "Cuba flight limits due to end",
+    "line": "US flight limits over Cuba are due to end on Tuesday.",
+    "why": "US limits on flights in Cuban airspace, set after the strikes on Havana, are due to run until 14:00 GMT on Tuesday. Air Europa has already cancelled its Tuesday flights.",
+    "links": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "group": "climate",
     "main": true,
     "place": "",
     "short": "Extreme fire danger",
@@ -5857,7 +5959,7 @@
     ]
    },
    {
-    "n": 2,
+    "n": 4,
     "group": "climate",
     "main": false,
     "place": "",
@@ -5872,7 +5974,7 @@
     ]
    },
    {
-    "n": 3,
+    "n": 5,
     "group": "world",
     "main": true,
     "place": "",
@@ -5887,7 +5989,7 @@
     ]
    },
    {
-    "n": 4,
+    "n": 6,
     "group": "ukraine",
     "main": true,
     "place": "",
@@ -5902,7 +6004,7 @@
     ]
    },
    {
-    "n": 5,
+    "n": 7,
     "group": "world",
     "main": false,
     "place": "",
@@ -5917,7 +6019,7 @@
     ]
    },
    {
-    "n": 6,
+    "n": 8,
     "group": "world",
     "main": false,
     "place": "",
@@ -5936,22 +6038,7 @@
     ]
    },
    {
-    "n": 7,
-    "group": "world",
-    "main": false,
-    "place": "",
-    "short": "Rain may hit cricket Test",
-    "line": "Rain may disturb the cricket Test in South Africa.",
-    "why": "South Africa and England continue their cricket Test in Centurion, South Africa. Rain is forecast for Tuesday and may affect the result.",
-    "links": [
-     {
-      "name": "Daily Maverick",
-      "url": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/"
-     }
-    ]
-   },
-   {
-    "n": 8,
+    "n": 9,
     "group": "world",
     "main": false,
     "place": "",
@@ -6093,8 +6180,8 @@
    "text": "A second Christmas crush in Nigeria kills at least 20, Russian missiles hit Kyiv after the truce, and Congo's Ebola deaths pass 7,000."
   },
   "2026-12": {
-   "topics": "Ukraine truce, El Niño, Israel",
-   "text": "December 2026 so far: a Christmas truce in Ukraine, a new leader in Israel, a record El Niño and US limits on AI chips. The month in simple words."
+   "topics": "Cuba strike, El Niño, Ukraine",
+   "text": "December 2026: US forces strike Cuba, Russia and Ukraine swap prisoners and pause attacks for Christmas, and a record El Niño floods South America."
   },
   "2026-10": {
    "topics": "Lula, France riots, Madrid crash",
@@ -6121,18 +6208,18 @@
    "text": "Russian attacks kill at least 12 across Ukraine, a crush kills 21 before a concert in Cameroon, and Serbia votes for a new president."
   },
   "2026-12-28": {
-   "topics": "Cuba strike, Havana, Trump",
-   "text": "US forces strike military sites in Havana, Cuba. Russia is preparing a strike with about 70 missiles, and Radomir Saicic wins Serbia's presidential vote."
+   "topics": "Cuba strike, Finland missile",
+   "text": "US forces strike Havana and airlines halt flights. Putin admits a Russian missile entered Finland, and 700 Ukrainian prisoners are due home."
   },
   "2026-12-29": {
-   "topics": "Victoria fires, Uruguay flood",
-   "text": "Victoria in Australia faces catastrophic fire danger, a river may rise further in Uruguay, and a South Korean court hears the chief justice case."
+   "topics": "Australia fires, Uruguay flood",
+   "text": "Catastrophic fire danger in Australia, a swollen river in Uruguay, a South Korean court hearing and Ukraine's wait for a New Year truce."
   }
  },
  "months": {
   "2026-12": {
-   "head": "A Christmas truce and record El Niño",
-   "text": "A hard month ends with a short truce. Russia and Ukraine swap about 3,400 prisoners and agree to pause attacks for Christmas. In Israel, Gadi Eisenkot replaces Netanyahu. The strongest El Niño on record floods South America. An earthquake in China kills 62 people. The US votes to limit AI chips for China. And the UN will have its first woman leader.",
+   "head": "US strikes Cuba after Christmas truce",
+   "text": "A hard month ends with new shocks. US forces strike Cuba's capital. Russia and Ukraine swap about 3,400 prisoners and pause attacks for Christmas. In Israel, Gadi Eisenkot replaces Netanyahu. The strongest El Niño on record floods South America. A quake in China kills 62 people. And the UN will have its first woman leader.",
    "picks": {
     "video": {
      "short": "The biggest prisoner swap",
@@ -6158,6 +6245,26 @@
    "items": [
     {
      "n": 1,
+     "group": "world",
+     "main": true,
+     "place": "",
+     "short": "US strikes Cuba",
+     "line": "Trump says US forces hit a military site in Havana, Cuba.",
+     "why": "President Trump says US forces destroyed a military site in Havana, Cuba, that he says drones were built at. Cuba says the strike breaks international law. Trump says more strikes could follow if Cuba attacks.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+      },
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+      }
+     ],
+     "from": "2026-12-28"
+    },
+    {
+     "n": 2,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -6173,7 +6280,7 @@
      "from": "2026-12-27"
     },
     {
-     "n": 2,
+     "n": 3,
      "group": "world",
      "main": false,
      "place": "",
@@ -6193,7 +6300,7 @@
      "from": "2026-12-26"
     },
     {
-     "n": 3,
+     "n": 4,
      "group": "world",
      "main": false,
      "place": "Iran",
@@ -6213,7 +6320,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 4,
+     "n": 5,
      "group": "world",
      "main": false,
      "place": "",
@@ -6229,7 +6336,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 5,
+     "n": 6,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -6245,7 +6352,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 6,
+     "n": 7,
      "group": "world",
      "main": false,
      "place": "Peru",
@@ -6265,7 +6372,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "world",
      "main": false,
      "place": "United Nations",
@@ -6281,7 +6388,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6301,7 +6408,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 9,
+     "n": 10,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -6317,7 +6424,7 @@
      "from": "2026-12-22"
     },
     {
-     "n": 10,
+     "n": 11,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -6333,7 +6440,7 @@
      "from": "2026-12-21"
     },
     {
-     "n": 11,
+     "n": 12,
      "group": "world",
      "main": false,
      "place": "Sudan",
@@ -6349,7 +6456,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 12,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "India",
@@ -6365,7 +6472,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 13,
+     "n": 14,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6381,7 +6488,7 @@
      "from": "2026-12-18"
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "ukraine",
      "main": false,
      "place": "Belgium",
@@ -6397,7 +6504,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "world",
      "main": false,
      "place": "Philippines",
@@ -6413,7 +6520,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 16,
+     "n": 17,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6429,7 +6536,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 17,
+     "n": 18,
      "group": "ukraine",
      "main": true,
      "place": "Russia",
@@ -6445,7 +6552,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 18,
+     "n": 19,
      "group": "world",
      "main": false,
      "place": "China",
@@ -6461,7 +6568,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 19,
+     "n": 20,
      "group": "world",
      "main": false,
      "place": "Serbia",
@@ -6477,9 +6584,9 @@
      "from": "2026-12-12"
     },
     {
-     "n": 20,
+     "n": 21,
      "group": "world",
-     "main": true,
+     "main": false,
      "place": "Israel",
      "short": "Israel changes leader",
      "line": "Gadi Eisenkot replaces Netanyahu as Israel's leader",
@@ -6493,7 +6600,7 @@
      "from": "2026-12-11"
     },
     {
-     "n": 21,
+     "n": 22,
      "group": "world",
      "main": false,
      "place": "DR Congo",
@@ -6509,7 +6616,7 @@
      "from": "2026-12-10"
     },
     {
-     "n": 22,
+     "n": 23,
      "group": "climate",
      "main": false,
      "place": "World",
@@ -6525,7 +6632,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 23,
+     "n": 24,
      "group": "world",
      "main": false,
      "place": "Saudi Arabia",
@@ -6541,7 +6648,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 24,
+     "n": 25,
      "group": "world",
      "main": false,
      "place": "United Kingdom",
@@ -6557,7 +6664,7 @@
      "from": "2026-12-08"
     },
     {
-     "n": 25,
+     "n": 26,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -6573,7 +6680,7 @@
      "from": "2026-12-07"
     },
     {
-     "n": 26,
+     "n": 27,
      "group": "world",
      "main": false,
      "place": "Indonesia",
@@ -6589,7 +6696,7 @@
      "from": "2026-12-04"
     },
     {
-     "n": 27,
+     "n": 28,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -6605,7 +6712,7 @@
      "from": "2026-12-03"
     },
     {
-     "n": 28,
+     "n": 29,
      "group": "world",
      "main": false,
      "place": "United States",
@@ -6621,7 +6728,7 @@
      "from": "2026-12-02"
     },
     {
-     "n": 29,
+     "n": 30,
      "group": "world",
      "main": false,
      "place": "Mauritania",
@@ -7638,6 +7745,26 @@
    "items": [
     {
      "n": 1,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "US strikes Cuba",
+     "line": "Trump says US forces hit a military site in Havana, Cuba.",
+     "why": "President Trump says US forces destroyed a military site in Havana, Cuba, that he says drones were built at. Cuba says the strike breaks international law. Trump says more strikes could follow if Cuba attacks.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/28/trump-says-us-launched-precision-strike-against-cuba"
+      },
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+      }
+     ],
+     "from": "2026-12-28"
+    },
+    {
+     "n": 2,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -7653,7 +7780,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 2,
+     "n": 3,
      "group": "world",
      "main": false,
      "place": "Israel",
@@ -7669,7 +7796,7 @@
      "from": "2026-12-11"
     },
     {
-     "n": 3,
+     "n": 4,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -7685,7 +7812,7 @@
      "from": "2026-12-09"
     },
     {
-     "n": 4,
+     "n": 5,
      "group": "climate",
      "main": false,
      "place": "World",
@@ -7701,7 +7828,7 @@
      "from": "2026-12-03"
     },
     {
-     "n": 5,
+     "n": 6,
      "group": "world",
      "main": false,
      "place": "Nepal",
@@ -7717,7 +7844,7 @@
      "from": "2026-12-03"
     },
     {
-     "n": 6,
+     "n": 7,
      "group": "world",
      "main": false,
      "place": "United States",
@@ -7737,7 +7864,7 @@
      "from": "2026-11"
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -7757,7 +7884,7 @@
      "from": "2026-11"
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "Brazil",
@@ -7773,7 +7900,7 @@
      "from": "2026-10"
     },
     {
-     "n": 9,
+     "n": 10,
      "group": "world",
      "main": true,
      "place": "",
@@ -7792,7 +7919,7 @@
      ]
     },
     {
-     "n": 10,
+     "n": 11,
      "group": "ukraine",
      "main": true,
      "place": "",
@@ -7807,7 +7934,7 @@
      ]
     },
     {
-     "n": 11,
+     "n": 12,
      "group": "ai",
      "main": true,
      "place": "",
@@ -7822,7 +7949,7 @@
      ]
     },
     {
-     "n": 12,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "",
@@ -7841,7 +7968,7 @@
      ]
     },
     {
-     "n": 13,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "",
@@ -7860,7 +7987,7 @@
      ]
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "world",
      "main": false,
      "place": "",
@@ -7875,7 +8002,7 @@
      ]
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "world",
      "main": false,
      "place": "",
@@ -7886,21 +8013,6 @@
       {
        "name": "AFP via Malay Mail",
        "url": "https://www.malaymail.com/news/world/2026/12/18/war-wildfires-and-political-upheaval-ten-moments-that-defined-2026/247571"
-      }
-     ]
-    },
-    {
-     "n": 16,
-     "group": "world",
-     "main": false,
-     "place": "",
-     "short": "Musk: first trillionaire",
-     "line": "Elon Musk becomes the first person with $1 trillion",
-     "why": "Elon Musk's space company SpaceX began to sell its shares on June 12. That made Musk the first person in the world who is worth more than $1 trillion.",
-     "links": [
-      {
-       "name": "CNN via KESQ",
-       "url": "https://kesq.com/news/national-world/cnn-national/2026/12/18/2026-in-review-fast-facts/"
       }
      ]
     },
@@ -8284,8 +8396,8 @@
   "2026-12-25": "smoke",
   "2026-12-26": "smoke",
   "2026-12-27": "storm",
-  "2026-12-28": "wind",
-  "2026-12-29": "heat"
+  "2026-12-29": "heat",
+  "2026-12-28": "tension"
  },
  "questions": {
   "2026-12-26": {
