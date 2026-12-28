@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2026-12-27",
-  "at": "2026-12-27T18:44:00Z",
+  "checked": "2026-12-28",
+  "at": "2026-12-28T06:45:00Z",
   "items": [
    {
     "group": "World",
@@ -323,11 +323,11 @@
    },
    {
     "group": "Crypto",
-    "value": "16 of 100",
+    "value": "13 of 100",
     "label": "fear and greed index",
     "url": "https://alternative.me/crypto/fear-and-greed-index/",
-    "move": "up",
-    "was": "15 of 100"
+    "move": "down",
+    "was": "16 of 100"
    }
   ]
  },
@@ -363,7 +363,8 @@
   "2026-12-24": "Landslide in Peru kills at least 64",
   "2026-12-25": "Floods in Kinshasa kill 115",
   "2026-12-26": "Second Christmas crush hits Nigeria",
-  "2026-12-27": "Russian strikes kill 12 across Ukraine"
+  "2026-12-27": "Russian strikes kill 12 across Ukraine",
+  "2026-12-28": "Students' candidate wins in Serbia"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -397,7 +398,8 @@
   "2026-11-27": "A stormy day. A migrant boat is found off the Canary Islands with at least 14 people dead, but rescuers save 84. A diesel tanker capsizes near Ibiza. In the US, a Thanksgiving storm cuts power to 440,000 homes. Russia sends 155 drones at Ukraine and kills four people. OpenAI sues Apple back. In Kenya, a cult leader is found guilty over 123 deaths.",
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
-  "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia awaits its election result. Caribbean states offer to mediate between Cuba and the US."
+  "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
+  "2026-12-28": "A day of change and danger. Radomir Saicic, backed by Serbia's students, wins the presidency with 84.75 percent. Ex-leader Sheikh Hasina reaches the Bangladesh border as clashes kill one. A Russian strike kills three in Zaporizhzhia. Slovakia's leader is expected to meet Putin today. In Serbia, Saicic promises to be president for all."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -437,10 +439,184 @@
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-25T19:46:00Z",
-  "2026-12-27": "2026-12-27T18:44:00Z",
-  "2026-12-28": "2026-12-27T18:44:00Z"
+  "2026-12-27": "2026-12-28T06:45:00Z",
+  "2026-12-28": "2026-12-28T06:45:00Z",
+  "2026-12-29": "2026-12-28T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Saicic wins in Serbia",
+   "line": "The students' candidate wins the vote in Serbia.",
+   "why": "Radomir Saicic, a chemistry professor backed by Serbia's student movement, won the presidency. Early official results give him 84.75 percent.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    },
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10981665"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Hasina at Bangladesh border",
+   "line": "Bangladesh's ex-leader reaches the border from India.",
+   "why": "Sheikh Hasina, ousted in 2024 and facing a death sentence, says she wants to return to Bangladesh. Clashes there left at least one dead and 20 hurt.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054337/ousted-bangladesh-pm-sheikh-hasina-reaches-indian-border-for-risky-return-as-deadly-violence-erupts"
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "3 die in Zaporizhzhia",
+   "line": "A Russian strike kills three in Zaporizhzhia, Ukraine.",
+   "why": "A Russian strike destroyed a house in Zaporizhzhia, Ukraine, and killed three people, the regional military chief says. Rescuers found two of them under the rubble.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199454-death-toll-from-russian-strike-on-zaporizhzhia-rises-to-three.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 4,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Drones set fires in Kyiv",
+   "line": "Russian drones start fires in Kyiv, Ukraine, at night.",
+   "why": "Russian drones attacked Ukraine's capital Kyiv overnight and started fires. A building and a road burned, emergency services reported.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 5,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Slovak leader flies to Moscow",
+   "line": "Slovakia's leader is reported to be going to see Putin.",
+   "why": "Slovak Prime Minister Robert Fico is expected to meet Russia's President Putin in Moscow on Monday, news reports say. A Slovak government plane landed there on Sunday.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-polytics/4199421-fico-to-meet-putin-in-moscow-on-monday.html"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 6,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "Chip firm charged",
+   "line": "Singapore charges a firm over smuggled AI chip servers.",
+   "why": "Singapore police charged the data centre company Megaspeed over 576 servers with Nvidia AI chips, worth $161.8 million, that were allegedly diverted.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 7,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "Floods in Uruguay",
+   "line": "Floods force over 600 people from homes in Uruguay.",
+   "why": "Storms and rising rivers have driven 644 people from their homes in Uruguay, mostly in the north. The Uruguay river is still rising at Paysandu.",
+   "links": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/28/uruguay-floods-more-than-600-displaced-as-uruguay-river-keeps-rising-in-paysandu"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 8,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Boat sinks in Ecuador floods",
+   "line": "A boat capsizes off Ecuador's coast and six people die.",
+   "why": "At least six people died and three are missing after a boat capsized off Ecuador. Passengers went by sea because floods had closed coast roads.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/at-least-6-killed-as-boat-capsizes-off-ecuadors-coast-amid-floods-linked-to-el-nino"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-27",
+   "at": "2026-12-28T06:45:00Z",
+   "n": 9,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "US chip limits to be law",
+   "line": "The US will limit AI chip exports to China by law.",
+   "why": "President Trump says he will not sign a US bill limiting AI chip exports to China, but will let it become law. It takes effect on January 1.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054339/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law"
+    }
+   ]
+  },
   {
    "day": "2026-12-27",
    "at": "2026-12-27T18:44:00Z",
@@ -5539,12 +5715,8 @@
     "about": "Rod Stewart sings Sailing, here in an official remastered video from his own channel. The calm song about crossing the water suits a day when yachts are due to race from Melbourne to Hobart.",
     "url": "https://www.youtube.com/watch?v=FOt3oQ_k008"
    }
-  }
- },
- "tomorrow": {
-  "day": "2026-12-28",
-  "text": "A day of results and returns. Serbia may learn who won its vote for president. Sheikh Hasina says she is coming back to Bangladesh, where arrest awaits her. A tropical storm is expected to hit the coast of northern Australia. In western Victoria, people are advised to think about leaving before extreme fire danger.",
-  "picks": {
+  },
+  "2026-12-28": {
    "video": {
     "short": "Satellite launch, live",
     "title": "Expected: IRIDE launch on Vega-C",
@@ -5565,80 +5737,106 @@
     "by": "Prime Video",
     "url": "https://www.youtube.com/watch?v=8E-pyuegRqw"
    }
+  }
+ },
+ "tomorrow": {
+  "day": "2026-12-29",
+  "text": "A day of heat and waiting. Victoria in Australia faces catastrophic fire danger, with temperatures up to the mid-40s. In Uruguay, a swollen river may force more families to leave. A South Korean court holds its first hearing on removing the chief justice. Ukraine awaits a New Year truce. Guatemala marks 30 years of peace.",
+  "picks": {
+   "video": {
+    "short": "Fire danger forecast",
+    "title": "Severe heatwave to bring catastrophic fire danger (expected)",
+    "about": "ABC News in Australia explains the severe heatwave and the catastrophic fire danger forecast for the south of the country. It shows why Tuesday is a day to watch there.",
+    "by": "ABC News",
+    "url": "https://www.youtube.com/watch?v=nDStecSZPzw"
+   },
+   "music": {
+    "short": "Luna de Xelaju",
+    "title": "Luna de Xelaju (expected)",
+    "about": "Gaby Moreno and Oscar Isaac sing Luna de Xelaju, a Guatemalan song, on Gaby Moreno's channel. It fits the day Guatemala marks 30 years of peace.",
+    "url": "https://www.youtube.com/watch?v=XwtwN6gqwUA"
+   },
+   "release": {
+    "short": "Spider-Man on Netflix",
+    "title": "Spider-Man: Brand New Day (expected)",
+    "about": "Spider-Man: Brand New Day, the 2026 film from Sony, is due to start streaming on Netflix on December 29. The link shows the official trailer.",
+    "by": "Sony Pictures",
+    "url": "https://www.youtube.com/watch?v=P3uI5sLosKU"
+   }
   },
   "items": [
    {
     "n": 1,
-    "group": "world",
+    "group": "climate",
     "main": true,
     "place": "",
-    "short": "Hasina plans to go home",
-    "line": "Bangladesh's ex-leader plans to return from India.",
-    "why": "Former Bangladesh PM Sheikh Hasina, 79, says she will try to return from India on Monday through the Benapole crossing, despite a death sentence given in her absence.",
+    "short": "Extreme fire danger",
+    "line": "Australia faces catastrophic fire danger in Victoria.",
+    "why": "Catastrophic fire danger is forecast for the Mallee and Wimmera in Victoria, Australia, with heat up to the mid-40s Celsius. Parks there will close.",
     "links": [
      {
-      "name": "Dawn",
-      "url": "https://www.dawn.com/news/2053919/hasinas-supporters-take-to-streets-in-bangladesh-as-ex-pm-reaffirms-plan-to-return-from-exile"
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"
      }
     ]
    },
    {
     "n": 2,
     "group": "climate",
-    "main": true,
+    "main": false,
     "place": "",
-    "short": "Cyclone nears Australia",
-    "line": "A cyclone may hit the north of Australia.",
-    "why": "A tropical low is expected to cross the far north coast of Queensland, Australia, on Monday morning, with gusts up to 120 km/h. It would be named Owen.",
+    "short": "Uruguay river may rise more",
+    "line": "The Uruguay river may force more people out in Uruguay.",
+    "why": "The Uruguay river at Paysandu, Uruguay, could reach up to 7.60 metres on Tuesday. That would force more people from their homes.",
     "links": [
      {
-      "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+      "name": "MercoPress",
+      "url": "https://en.mercopress.com/2026/12/28/uruguay-floods-more-than-600-displaced-as-uruguay-river-keeps-rising-in-paysandu"
      }
     ]
    },
    {
     "n": 3,
-    "group": "climate",
-    "main": false,
+    "group": "world",
+    "main": true,
     "place": "",
-    "short": "Fire danger in Victoria",
-    "line": "People in part of Australia may leave before fire danger.",
-    "why": "People in the Wimmera area of Victoria, Australia, are advised to consider going to Melbourne on Monday. A catastrophic fire rating is set for Tuesday.",
+    "short": "Top judge's hearing",
+    "line": "A court in South Korea hears the case on its top judge.",
+    "why": "South Korea's Constitutional Court holds a first hearing on removing Chief Justice Jo Hee-de. It is the first such trial of a chief justice there.",
     "links": [
      {
-      "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640"
+      "name": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10981818"
      }
     ]
    },
    {
     "n": 4,
-    "group": "ai",
+    "group": "ukraine",
     "main": true,
     "place": "",
-    "short": "Taxis with no driver",
-    "line": "More riders in Seoul can call self-driving taxis.",
-    "why": "From Monday, late-night riders in southern Seoul, South Korea, can call self-driving taxis through any of three big ride apps.",
+    "short": "Truce is a day away",
+    "line": "Ukraine expects a New Year truce to start on Wednesday.",
+    "why": "A New Year truce between Russia and Ukraine is set to run from December 30 to January 1. The Christmas truce ended on December 25.",
     "links": [
      {
-      "name": "Korea Herald",
-      "url": "https://www.koreaherald.com/article/10980877"
+      "name": "Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/"
      }
     ]
    },
    {
     "n": 5,
-    "group": "ukraine",
-    "main": true,
+    "group": "world",
+    "main": false,
     "place": "",
-    "short": "Next truce: December 31",
-    "line": "Ukraine waits for the next truce on December 31.",
-    "why": "The next pause in fighting between Russia and Ukraine is planned from December 31 to January 2. Another is planned from January 6 to 8, for Orthodox Christmas.",
+    "short": "Darts worlds go on in London",
+    "line": "The darts world championship goes on in London.",
+    "why": "The World Darts Championship in London continues with third and fourth round matches. Michael van Gerwen is due to play Ryan Joyce in the evening.",
     "links": [
      {
-      "name": "PBS News",
-      "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+      "name": "PinkNews",
+      "url": "https://www.thepinknews.com/2026/12/25/when-does-the-darts-start-again-world-darts-championship-2027-schedule-after-christmas/"
      }
     ]
    },
@@ -5647,13 +5845,17 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Serbia may learn its winner",
-    "line": "Serbia may learn who won its vote for president.",
-    "why": "Serbia votes for president on Sunday. A candidate needs more than half the votes to win at once; if not, the top two meet again within 15 days.",
+    "short": "New Zealand eye series win",
+    "line": "Australia and New Zealand may play day four in Melbourne.",
+    "why": "Australia and New Zealand may play a fourth day of their cricket Test in Melbourne, if the match lasts. New Zealand are chasing a historic series win.",
     "links": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+      "name": "MCG",
+      "url": "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-4-australia-v-new-zealand"
+     },
+     {
+      "name": "Times of Oman",
+      "url": "https://timesofoman.com/article/180813-boxing-day-test-new-zealand-eye-historic-series-win-as-australia-face-must-win-battle"
      }
     ]
    },
@@ -5662,13 +5864,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Italy's satellites to lift off",
-    "line": "A European rocket should carry Italian satellites.",
-    "why": "A European Vega-C rocket is due to take off from French Guiana on Monday at 09:44 UTC with IRIDE 1, a set of Italian satellites that watch the Earth.",
+    "short": "Rain may hit cricket Test",
+    "line": "Rain may disturb the cricket Test in South Africa.",
+    "why": "South Africa and England continue their cricket Test in Centurion, South Africa. Rain is forecast for Tuesday and may affect the result.",
     "links": [
      {
-      "name": "Starport",
-      "url": "https://starport.im/launches"
+      "name": "Daily Maverick",
+      "url": "https://www.dailymaverick.co.za/article/2026-12-27-proteas-and-england-exchange-blows-in-boxing-day-cricket-test/"
      }
     ]
    },
@@ -5677,13 +5879,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Cricket Test goes on",
-    "line": "Australia and New Zealand play cricket in Melbourne.",
-    "why": "Day three of the Boxing Day cricket Test between Australia and New Zealand is planned for Monday at the Melbourne Cricket Ground.",
+    "short": "30 years of Guatemala peace",
+    "line": "Guatemala marks 30 years since its civil war ended.",
+    "why": "Guatemala reaches 30 years since the peace accords of December 29, 1996, which ended its long civil war.",
     "links": [
      {
-      "name": "MCG",
-      "url": "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-3-australia-v-new-zealand"
+      "name": "The Conversation",
+      "url": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936"
      }
     ]
    }
@@ -5843,8 +6045,12 @@
    "text": "Russian attacks kill at least 12 across Ukraine, a crush kills 21 before a concert in Cameroon, and Serbia votes for a new president."
   },
   "2026-12-28": {
-   "topics": "Sheikh Hasina return, Cyclone Owen",
-   "text": "Sheikh Hasina plans to return to Bangladesh, a cyclone may hit northern Australia, and more self-driving taxis open to riders in Seoul."
+   "topics": "Serbia election, Sheikh Hasina",
+   "text": "Radomir Saicic wins Serbia's presidential vote, Sheikh Hasina reaches the Bangladesh border, and a Russian strike kills three in Zaporizhzhia."
+  },
+  "2026-12-29": {
+   "topics": "Victoria fires, Uruguay flood",
+   "text": "Victoria in Australia faces catastrophic fire danger, a river may rise further in Uruguay, and a South Korean court hears the chief justice case."
   }
  },
  "months": {
@@ -8001,7 +8207,9 @@
   "2026-12-24": "flood",
   "2026-12-25": "smoke",
   "2026-12-26": "smoke",
-  "2026-12-27": "storm"
+  "2026-12-27": "storm",
+  "2026-12-28": "wind",
+  "2026-12-29": "heat"
  },
  "questions": {
   "2026-12-26": {
@@ -8157,8 +8365,12 @@
    "a": "Russia is keeping up drone and bomb attacks on Ukraine after a 48-hour truce ended on Christmas Day. President Zelensky warns that a bigger strike may come before the next truce on December 30. It is not known when or where it would hit."
   },
   "2026-12-28": {
-   "short": "Will Hasina be arrested?",
-   "a": "Bangladesh says yes: its chief prosecutor warns that Sheikh Hasina will be arrested at once if she crosses from India. She was sentenced to death in her absence over a deadly crackdown on protests in 2024, and she rejects the charges. Her party says she plans to enter on Monday at Benapole. Nobody knows yet whether she will really reach the border."
+   "short": "Who won in Serbia?",
+   "a": "Radomir Saicic, a 65-year-old chemistry professor, won Serbia's presidential election with 84.75 percent in early official results. He was backed by the student movement that also won the October parliamentary election. Turnout was low, about 33 percent by a watchdog's count. The president has few powers, and how he will work with the government remains to be seen."
+  },
+  "2026-12-29": {
+   "short": "How bad is the fire risk?",
+   "a": "Very bad in parts of Australia. Catastrophic fire danger, the highest level, is forecast for the Mallee and Wimmera in Victoria, and extreme danger for four other regions. Heat may reach the mid-40s Celsius, fire bans cover seven of nine districts, and parks will close. Nobody can yet say whether large fires will start."
   }
  }
 }
