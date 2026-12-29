@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-29",
-  "at": "2026-12-29T06:45:00Z",
+  "at": "2026-12-29T18:44:00Z",
   "items": [
    {
     "group": "World",
@@ -86,11 +86,11 @@
    },
    {
     "group": "War in Ukraine",
-    "value": "₴44.97",
+    "value": "₴45.10",
     "label": "one US dollar in Ukraine",
     "url": "https://bank.gov.ua/en/markets/exchangerates",
     "move": "up",
-    "was": "₴44.82"
+    "was": "₴44.97"
    },
    {
     "group": "AI",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$48,967",
+    "value": "$47,805",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$48,490"
+    "move": "down",
+    "was": "$48,967"
    },
    {
     "group": "Crypto",
-    "value": "$1,573",
+    "value": "$1,531",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,541"
+    "move": "down",
+    "was": "$1,573"
    },
    {
     "group": "Crypto",
@@ -315,11 +315,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$60",
+    "value": "$59",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "up",
-    "was": "$59"
+    "move": "down",
+    "was": "$60"
    },
    {
     "group": "Crypto",
@@ -365,7 +365,7 @@
   "2026-12-26": "Second Christmas crush hits Nigeria",
   "2026-12-27": "Russian strikes kill 12 across Ukraine",
   "2026-12-28": "US strikes Cuba as Europe urges calm",
-  "2026-12-29": "Report links 2026 disasters to warming"
+  "2026-12-29": "UN chief condemns US strikes on Cuba"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -401,7 +401,7 @@
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
-  "2026-12-29": "A day of new tension and warnings. Bangladesh summons India's envoy over Sheikh Hasina's failed border return. Trump suggests Taiwan is part of China, and Taipei objects. Scientists link 19 of 24 studied extremes to warming. Russian oil falls below $50 a barrel. Later today, UN Security Council meets on the US strike on Cuba."
+  "2026-12-29": "A day of sharp words. In New York, the UN chief says the US strikes on Cuba broke international law. Washington calls them self-defence. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. And in Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -435,7 +435,7 @@
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
-  "2026-12": "2026-12-28T18:44:00Z",
+  "2026-12": "2026-12-29T18:44:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
@@ -443,10 +443,78 @@
   "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
-  "2026-12-29": "2026-12-29T14:44:00Z",
-  "2026-12-30": "2026-12-29T06:45:00Z"
+  "2026-12-29": "2026-12-29T18:44:00Z",
+  "2026-12-30": "2026-12-29T18:44:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T18:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "UN: strikes broke law",
+   "line": "UN chief says US strikes on Cuba broke world law.",
+   "why": "UN chief António Guterres told the Security Council in New York that US strikes on Havana violated international law. The US ambassador said the strikes protected America from a growing military threat.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T18:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Mongolia enthrones boy leader",
+   "line": "An 11-year-old boy becomes Mongolia's Buddhist leader.",
+   "why": "Mongolia welcomed an 11-year-old boy as its Buddhist spiritual leader in Ulaanbaatar on Tuesday, with the Dalai Lama's support. China, which claims a say in such choices, urged Mongolia to respect its position.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/mongolia-enthrones-an-11-year-old-boy-as-the-countrys-spiritual-leader-drawing-chinas-criticism"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T18:44:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Commander: two more war years",
+   "line": "A Ukrainian commander expects two more years of war.",
+   "why": "Robert Brovdi, who commands Ukraine's drone forces, said in Kyiv that Russia's Vladimir Putin will not end the war within two years. Brovdi pointed to Russia's military budget, arms industry and recruiting.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/putin-has-no-intention-of-ending-war-in-next-two-years-ukraines-drone-forces-commander-says/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T18:44:00Z",
+   "n": 4,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "AI use surges, spending flat",
+   "line": "People use much more AI, but total spending stays flat.",
+   "why": "AI token use has surged 89% since the summer while total spending on tokens stayed flat, TechCrunch reports. Cheaper, more efficient AI is one reason, while building data centres is getting more expensive.",
+   "links": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "at": "2026-12-29T14:44:00Z",
@@ -600,7 +668,7 @@
    "at": "2026-12-29T06:45:00Z",
    "n": 2,
    "group": "world",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "Democrats hit back",
    "line": "US Democrats vow to stop more strikes on Cuba.",
@@ -619,13 +687,13 @@
    "group": "world",
    "main": false,
    "place": "",
-   "short": "Latin America splits on Cuba",
-   "line": "Latin American countries disagree over the Cuba strike.",
-   "why": "Argentina and Colombia back the US air strike on Havana, while Brazil and Mexico condemn it. Mexico's President Claudia Sheinbaum offers her country as a bridge for talks.",
+   "short": "Three states condemn Cuba raid",
+   "line": "Brazil, Canada and Mexico condemn the US strikes on Cuba.",
+   "why": "Brazil, Canada and Mexico issued a rare joint statement on Monday against the US strikes on Cuba. The three governments called for restraint, no further military action and protection of civilians.",
    "links": [
     {
-     "name": "MercoPress",
-     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba"
     }
    ]
   },
@@ -6223,7 +6291,7 @@
  },
  "tomorrow": {
   "day": "2026-12-30",
-  "text": "A day of homecoming and relief. Ukraine expects 700 more prisoners back from Russia in time for New Year. A new stage of the truce is scheduled to start late in the evening. Australia may get cooler weather after its fierce heat. A SpaceX rocket is set to fly, and the Philippines honours its hero Jose Rizal.",
+  "text": "A day of homecoming and relief. Russia and Ukraine are due to start swapping 700 prisoners each, a step expected to run over two days. A new stage of the truce is scheduled to begin late in the evening. Australia may get cooler weather after fierce heat. A SpaceX rocket is set to fly, and the Philippines honours its hero Jose Rizal.",
   "picks": {
    "video": {
     "short": "Cool change forecast",
@@ -6512,8 +6580,8 @@
    "text": "US forces strike Havana and airlines halt flights. Putin admits a Russian missile entered Finland, and 700 Ukrainian prisoners are due home."
   },
   "2026-12-29": {
-   "topics": "Climate report 2026, Cuba strike",
-   "text": "Bangladesh protests to India over Hasina; Trump suggests Taiwan is part of China; UN Security Council meets on Cuba today."
+   "topics": "Cuba strikes UN, climate report",
+   "text": "UN chief says US strikes on Cuba broke international law; Bangladesh protests to India; study links 2026 disasters to warming."
   },
   "2026-12-30": {
    "topics": "Ukraine prisoner swap, truce",
@@ -6549,6 +6617,26 @@
    "items": [
     {
      "n": 1,
+     "group": "climate",
+     "main": false,
+     "place": "",
+     "short": "Warming drove disasters",
+     "line": "Study: warming made many disasters of 2026 worse.",
+     "why": "World Weather Attribution scientists studied 24 extreme weather events of 2026 and found a clear human climate signal in 19. They say heat, droughts, storms and heavy rain became more likely or stronger.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+      },
+      {
+       "name": "Mongabay",
+       "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
+      }
+     ],
+     "from": "2026-12-29"
+    },
+    {
+     "n": 2,
      "group": "world",
      "main": true,
      "place": "",
@@ -6568,7 +6656,7 @@
      "from": "2026-12-28"
     },
     {
-     "n": 2,
+     "n": 3,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -6584,7 +6672,7 @@
      "from": "2026-12-27"
     },
     {
-     "n": 3,
+     "n": 4,
      "group": "world",
      "main": false,
      "place": "",
@@ -6604,7 +6692,7 @@
      "from": "2026-12-26"
     },
     {
-     "n": 4,
+     "n": 5,
      "group": "world",
      "main": false,
      "place": "Iran",
@@ -6624,7 +6712,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 5,
+     "n": 6,
      "group": "world",
      "main": false,
      "place": "",
@@ -6640,7 +6728,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 6,
+     "n": 7,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -6656,7 +6744,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "world",
      "main": false,
      "place": "Peru",
@@ -6676,7 +6764,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "United Nations",
@@ -6692,7 +6780,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 9,
+     "n": 10,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6712,7 +6800,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 10,
+     "n": 11,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -6728,7 +6816,7 @@
      "from": "2026-12-22"
     },
     {
-     "n": 11,
+     "n": 12,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -6744,7 +6832,7 @@
      "from": "2026-12-21"
     },
     {
-     "n": 12,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "Sudan",
@@ -6760,7 +6848,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 13,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "India",
@@ -6776,7 +6864,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6792,7 +6880,7 @@
      "from": "2026-12-18"
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "ukraine",
      "main": false,
      "place": "Belgium",
@@ -6808,7 +6896,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 16,
+     "n": 17,
      "group": "world",
      "main": false,
      "place": "Philippines",
@@ -6824,7 +6912,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 17,
+     "n": 18,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -6840,7 +6928,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 18,
+     "n": 19,
      "group": "ukraine",
      "main": true,
      "place": "Russia",
@@ -6856,7 +6944,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 19,
+     "n": 20,
      "group": "world",
      "main": false,
      "place": "China",
@@ -6870,22 +6958,6 @@
       }
      ],
      "from": "2026-12-15"
-    },
-    {
-     "n": 20,
-     "group": "world",
-     "main": false,
-     "place": "Serbia",
-     "short": "Factory blast in Serbia",
-     "line": "A blast at an explosives factory in Serbia killed 11 people",
-     "why": "An explosives factory near Belgrade, the capital of Serbia, blew up. 11 people died and more than 1,600 were hurt. The cause is not known.",
-     "links": [
-      {
-       "name": "ABC News Australia",
-       "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
-      }
-     ],
-     "from": "2026-12-12"
     },
     {
      "n": 21,
@@ -8701,7 +8773,7 @@
   "2026-12-26": "smoke",
   "2026-12-27": "storm",
   "2026-12-28": "tension",
-  "2026-12-29": "heat"
+  "2026-12-29": "globe"
  },
  "questions": {
   "2026-12-26": {
@@ -8861,8 +8933,8 @@
    "a": "President Trump says US forces destroyed a military site and shipyard in Havana, where he says Cuba built attack drones that could threaten the US. Cuba's government says the strike breaks international law. Trump says he is not looking to strike again, but warns of a stronger attack if Cuba moves against the US. US officials have not publicly named a Cuban threat, so its size is unknown."
   },
   "2026-12-29": {
-   "short": "Is warming to blame in 2026?",
-   "a": "Largely, in most cases studied. World Weather Attribution, a global group of scientists, found a clear human climate signal in 19 of 24 extreme events it examined in 2026. El Nino, a natural warming of the Pacific, added to the heat, and human decisions made some disasters worse. It is not yet settled whether 2026 ends as the warmest or second-warmest year."
+   "short": "Were the Cuba strikes legal?",
+   "a": "UN chief António Guterres says no: the UN Charter bans force against another state, so the US strikes on Cuba violated international law. The US disagrees and says President Donald Trump acted to protect Americans from a growing military threat from Cuban drones. Cuba says it threatens no one. It is not yet known whether more strikes will follow."
   },
   "2026-12-30": {
    "short": "Who returns to Ukraine?",
