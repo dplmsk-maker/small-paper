@@ -401,7 +401,7 @@
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
-  "2026-12-29": "A day of warnings. Scientists find climate change behind 19 of 24 extreme events studied this year. In the US, Democrats vow to stop more strikes on Cuba. Russian drones kill three in Ukraine's Sumy region. Britain tells people to keep bank passwords from AI. Later today, US flight limits over Cuba are due to end."
+  "2026-12-29": "A day of warnings and fresh attacks. Scientists find climate change behind 19 of 24 extreme events studied this year. In the US, Democrats vow to stop more strikes on Cuba. Russian drones kill three in Ukraine's Sumy region. Gunmen kill seven in India's Manipur state. Later today, US flight limits over Cuba are due to end."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -443,10 +443,78 @@
   "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
-  "2026-12-29": "2026-12-29T06:45:00Z",
+  "2026-12-29": "2026-12-29T10:44:00Z",
   "2026-12-30": "2026-12-29T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T10:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "398,000 Korea records at risk",
+   "line": "South Korea's immigration websites were hacked this month.",
+   "why": "Personal data of foreign nationals may have leaked in South Korea's immigration systems. The Justice Ministry says about 398,000 records, including passport numbers, may be affected. The figure is preliminary.",
+   "links": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10983400"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T10:44:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Strikes hit Khmelnytskyi power",
+   "line": "Russia hit energy sites in Ukraine's Khmelnytskyi region.",
+   "why": "Russian attacks hit energy sites in the northern and southern parts of Khmelnytskyi region. The regional power company says crews are restoring electricity.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199870-russia-strikes-energy-infrastructure-in-khmelnytskyi-region.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T10:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Seven killed in Manipur",
+   "line": "Gunmen killed seven Naga people in northeast India.",
+   "why": "Gunmen ambushed seven Naga men in Manipur, northeast India, on Monday, police say. More than 250 people have died in Manipur since the 2023 clashes. Police called the attackers armed miscreants.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T10:44:00Z",
+   "n": 4,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "Woolworths pauses face scans",
+   "line": "Woolworths paused face scans in Canberra stores.",
+   "why": "Woolworths paused its facial recognition trial in two Canberra stores after cyber attacks. The trial was meant to spot repeat violent offenders. The company wants to resume it soon.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470"
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "at": "2026-12-29T06:45:00Z",
@@ -6386,7 +6454,7 @@
   },
   "2026-12-29": {
    "topics": "Climate report 2026, Cuba strike",
-   "text": "Scientists link 19 of 24 studied weather extremes of 2026 to climate change, US Democrats challenge the Cuba strikes, and Russian drones hit Sumy."
+   "text": "Scientists link 19 of 24 studied 2026 extremes to warming. US Democrats move against Cuba strikes. Seven killed in Manipur, India."
   },
   "2026-12-30": {
    "topics": "Ukraine prisoner swap, truce",
