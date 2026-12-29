@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2026-12-28",
-  "at": "2026-12-28T18:44:00Z",
+  "checked": "2026-12-29",
+  "at": "2026-12-29T06:45:00Z",
   "items": [
    {
     "group": "World",
@@ -292,19 +292,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$48,490",
+    "value": "$48,967",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "down",
-    "was": "$50,106"
+    "move": "up",
+    "was": "$48,490"
    },
    {
     "group": "Crypto",
-    "value": "$1,541",
+    "value": "$1,573",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "down",
-    "was": "$1,605"
+    "move": "up",
+    "was": "$1,541"
    },
    {
     "group": "Crypto",
@@ -315,19 +315,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$59",
+    "value": "$60",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "down",
-    "was": "$61"
+    "move": "up",
+    "was": "$59"
    },
    {
     "group": "Crypto",
-    "value": "13 of 100",
+    "value": "12 of 100",
     "label": "fear and greed index",
     "url": "https://alternative.me/crypto/fear-and-greed-index/",
     "move": "down",
-    "was": "16 of 100"
+    "was": "13 of 100"
    }
   ]
  },
@@ -364,7 +364,8 @@
   "2026-12-25": "Floods in Kinshasa kill 115",
   "2026-12-26": "Second Christmas crush hits Nigeria",
   "2026-12-27": "Russian strikes kill 12 across Ukraine",
-  "2026-12-28": "US strikes Cuba as Europe urges calm"
+  "2026-12-28": "US strikes Cuba as Europe urges calm",
+  "2026-12-29": "Report links 2026 disasters to warming"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -399,7 +400,8 @@
   "2026-11-26": "A day of fire. A fuel tanker burns on Cairo's ring road and kills 31 people, while a bushfire in Australia covers a tenth of Flinders Island. Ukraine says it hit five Russian jets at a base east of Moscow. In Gaza, meningitis spreads through crowded tents. Nvidia stops AI servers going to four Asian countries, as the US tightens its rules.",
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
-  "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Ukraine warns that Russia is preparing a strike with about 70 missiles. Putin admits to Finland that a Russian missile entered its airspace. And 700 Ukrainians are due home from captivity on Wednesday."
+  "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
+  "2026-12-29": "A day of warnings. Scientists find climate change behind 19 of 24 extreme events studied this year. In the US, Democrats vow to stop more strikes on Cuba. Russian drones kill three in Ukraine's Sumy region. Britain tells people to keep bank passwords from AI. Later today, US flight limits over Cuba are due to end."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -440,10 +442,193 @@
   "2027": "2026-12-25T19:46:00Z",
   "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
-  "2026-12-28": "2026-12-28T18:44:00Z",
-  "2026-12-29": "2026-12-28T18:44:00Z"
+  "2026-12-28": "2026-12-29T06:45:00Z",
+  "2026-12-29": "2026-12-29T06:45:00Z",
+  "2026-12-30": "2026-12-29T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 1,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "Warming drove disasters",
+   "line": "Study: warming made many disasters of 2026 worse.",
+   "why": "World Weather Attribution scientists studied 24 extreme weather events of 2026 and found a clear human climate signal in 19. They say heat, droughts, storms and heavy rain became more likely or stronger.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report"
+    },
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 2,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Democrats hit back",
+   "line": "US Democrats vow to stop more strikes on Cuba.",
+   "why": "US Democrats call President Trump's strikes on Cuba reckless and say Congress was not properly consulted. They take control of Congress within days and plan to try to stop further military action.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Latin America splits on Cuba",
+   "line": "Latin American countries disagree over the Cuba strike.",
+   "why": "Argentina and Colombia back the US air strike on Havana, while Brazil and Mexico condemn it. Mexico's President Claudia Sheinbaum offers her country as a bridge for talks.",
+   "links": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 4,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Drones kill 3 in Sumy",
+   "line": "Russian drones kill three in the Sumy region of Ukraine.",
+   "why": "Russian drone strikes killed three people and injured eight in Ukraine's Sumy region, police say. An industrial site and two vehicles were damaged.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199795-russian-drone-strikes-kill-three-injure-eight-in-sumy-region.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 5,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Kyiv reports drone toll",
+   "line": "Ukraine says its drones hit over 400,000 Russians in 2026.",
+   "why": "Ukraine's Defence Ministry says its drones hit over 400,000 Russian troops in 2026, with more than 51,000 in November alone. The figures are Ukraine's own.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199783-ukraines-drones-inflict-over-400000-russian-casualties-in-2026.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 6,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "No bank logins for AI",
+   "line": "UK watchdog: do not give AI helpers your bank password.",
+   "why": "The UK's Financial Conduct Authority warns people not to share banking passwords with AI agents. Tech firms may face action if their agents stray into regulated financial services.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 7,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "Korea pays for free AI",
+   "line": "South Korea pays for free AI services of its own.",
+   "why": "South Korea has set aside 250 billion won, about $187 million, for free home-grown AI services in 2027. People can reach some by phone, but critics point to basic reasoning errors.",
+   "links": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10983210"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 8,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Gaza war dead reach 75,000",
+   "line": "Gaza's Health Ministry says 75,000 have died in the war.",
+   "why": "Gaza's Hamas-run Health Ministry says 75,000 Palestinians have been killed since the war began in October 2023. It says women and children make up around half of the dead.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+    },
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10982916"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 9,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Civilians moved by force",
+   "line": "Ukraine says Russia took over 30 people from Kinburn Spit.",
+   "why": "Ukraine's military says Russian forces forcibly moved at least 33 civilians from the occupied Kinburn Spit after a Ukrainian aid mission. It says they are held by Russia's FSB security service.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-forcibly-relocates-over-30-civilians-from-kinburn-spit-after-ukrainian-humanitarian-mission-delivers-aid-ukrainian-military-says/"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4199701-russia-uses-christmas-ceasefire-to-forcefully-remove-over-30-ukrainians-from-kinburn-spit.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-28",
+   "at": "2026-12-29T06:45:00Z",
+   "n": 10,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Storm kills 3 in the US",
+   "line": "A storm kills at least three on the US East Coast.",
+   "why": "Falling trees killed two people in Virginia and one in New York as a storm hit the US East Coast. Heavy snow left drivers stranded for hours in western Virginia.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow"
+    }
+   ]
+  },
   {
    "day": "2026-12-28",
    "at": "2026-12-28T18:44:00Z",
@@ -5885,12 +6070,8 @@
     "by": "Prime Video",
     "url": "https://www.youtube.com/watch?v=8E-pyuegRqw"
    }
-  }
- },
- "tomorrow": {
-  "day": "2026-12-29",
-  "text": "A day of heat and waiting. Fire danger is catastrophic in parts of Australia, and power may be cut. US limits on Cuban airspace are due to end at 14:00 GMT. In Uruguay, a swollen river may force more families to leave. South Korea's court weighs removing the chief justice. Ukraine awaits a New Year truce.",
-  "picks": {
+  },
+  "2026-12-29": {
    "video": {
     "short": "Fire danger forecast",
     "title": "Severe heatwave to bring catastrophic fire danger (expected)",
@@ -5911,35 +6092,61 @@
     "by": "Sony Pictures",
     "url": "https://www.youtube.com/watch?v=P3uI5sLosKU"
    }
+  }
+ },
+ "tomorrow": {
+  "day": "2026-12-30",
+  "text": "A day of homecoming and relief. Ukraine expects 700 more prisoners back from Russia in time for New Year. A new stage of the truce is scheduled to start late in the evening. Australia may get cooler weather after its fierce heat. A SpaceX rocket is set to fly, and the Philippines honours its hero Jose Rizal.",
+  "picks": {
+   "video": {
+    "short": "Cool change forecast",
+    "title": "Expected: cool change in Australia",
+    "about": "ABC News Australia shows the forecast for a cool change that is expected to bring respite from the heat, though it may also raise fire danger. It was posted on Tuesday.",
+    "by": "ABC News",
+    "url": "https://www.youtube.com/watch?v=7bqjMtWuBhw"
+   },
+   "music": {
+    "short": "Weather With You",
+    "title": "Expected: Weather With You",
+    "about": "Weather With You is a well-loved song by Crowded House, a band with roots in Australia and New Zealand. It suits a day when Australia waits for the weather to change.",
+    "url": "https://www.youtube.com/watch?v=ag8XcMG1EX4"
+   },
+   "release": {
+    "short": "The Later Daters 2",
+    "title": "Expected: The Later Daters, season 2",
+    "about": "The Later Daters, a Netflix series, is expected to return for season 2 on December 30 with all six episodes. Netflix has an official trailer for those who want a first look.",
+    "by": "Netflix",
+    "url": "https://www.youtube.com/watch?v=r63W-zN3dg4"
+   }
   },
   "items": [
    {
     "n": 1,
-    "group": "climate",
-    "main": false,
+    "group": "ukraine",
+    "main": true,
     "place": "",
-    "short": "South Australia may cut power",
-    "line": "South Australia may cut power as fire danger peaks.",
-    "why": "Four districts of South Australia face catastrophic fire danger, with up to 44C forecast in Renmark. The power company is warning about 75,000 customers of possible cuts.",
+    "short": "700 may come home",
+    "line": "Ukraine expects 700 more prisoners back from Russia.",
+    "why": "Ukraine expects another 700 of its people to return from Russian captivity on Wednesday, in time for New Year, according to lawmaker David Arakhamia.",
     "links": [
      {
-      "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242"
+      "name": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html"
      }
     ]
    },
    {
     "n": 2,
-    "group": "world",
+    "group": "ukraine",
     "main": false,
     "place": "",
-    "short": "Cuba flight limits due to end",
-    "line": "US flight limits over Cuba are due to end on Tuesday.",
-    "why": "US limits on flights in Cuban airspace, set after the strikes on Havana, are due to run until 14:00 GMT on Tuesday. Air Europa has already cancelled its Tuesday flights.",
+    "short": "New truce stage is planned",
+    "line": "A new stage of the Ukraine truce is set to begin late.",
+    "why": "The third stage of the holiday ceasefire between Russia and Ukraine is scheduled to start at 11:01 p.m. on Wednesday.",
     "links": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes"
+      "name": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4199738-ukraines-defense-ministry-analyzes-how-russia-exploited-christmas-ceasefire.html"
      }
     ]
    },
@@ -5948,69 +6155,54 @@
     "group": "climate",
     "main": true,
     "place": "",
-    "short": "Extreme fire danger",
-    "line": "Australia faces catastrophic fire danger in Victoria.",
-    "why": "Catastrophic fire danger is forecast for the Mallee and Wimmera in Victoria, Australia, with heat up to the mid-40s Celsius. Parks there will close.",
+    "short": "Australia may cool down",
+    "line": "Cooler weather may bring relief to Australia after heat.",
+    "why": "Australia's heat is forecast to ease on Wednesday to about average summer temperatures. No fire bans are forecast, and more settled weather is expected for the rest of the week.",
     "links": [
      {
       "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-28/vic-fire-danger-catastrophic-wimmera-mallee-bans-parks-closures/107540004"
+      "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
      }
     ]
    },
    {
     "n": 4,
-    "group": "climate",
+    "group": "world",
     "main": false,
     "place": "",
-    "short": "Uruguay river may rise more",
-    "line": "The Uruguay river may force more people out in Uruguay.",
-    "why": "The Uruguay river at Paysandu, Uruguay, could reach up to 7.60 metres on Tuesday. That would force more people from their homes.",
+    "short": "SpaceX plans secret launch",
+    "line": "SpaceX may launch US military satellites in the US.",
+    "why": "A SpaceX Falcon 9 rocket is set to carry classified US Space Force satellites from Vandenberg in California, at 1:20 UTC on December 30.",
     "links": [
      {
-      "name": "MercoPress",
-      "url": "https://en.mercopress.com/2026/12/28/uruguay-floods-more-than-600-displaced-as-uruguay-river-keeps-rising-in-paysandu"
+      "name": "Starport",
+      "url": "https://starport.im/launches"
      }
     ]
    },
    {
     "n": 5,
     "group": "world",
-    "main": true,
+    "main": false,
     "place": "",
-    "short": "Top judge's hearing",
-    "line": "A court in South Korea hears the case on its top judge.",
-    "why": "South Korea's Constitutional Court holds a first hearing on removing Chief Justice Jo Hee-de. It is the first such trial of a chief justice there.",
+    "short": "Big football night",
+    "line": "England's top football league plays seven matches.",
+    "why": "England's Premier League has seven matches planned on Wednesday, including Fulham against Arsenal and Aston Villa against Liverpool.",
     "links": [
      {
-      "name": "Korea Herald",
-      "url": "https://www.koreaherald.com/article/10981818"
+      "name": "Betfred",
+      "url": "https://insights.betfred.com/football/fixtures/30-12-2026/"
      }
     ]
    },
    {
     "n": 6,
-    "group": "ukraine",
-    "main": true,
-    "place": "",
-    "short": "Truce is a day away",
-    "line": "Ukraine expects a New Year truce to start on Wednesday.",
-    "why": "A New Year truce between Russia and Ukraine is set to run from December 30 to January 1. The Christmas truce ended on December 25.",
-    "links": [
-     {
-      "name": "Kyiv Independent",
-      "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/"
-     }
-    ]
-   },
-   {
-    "n": 7,
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Darts worlds go on in London",
-    "line": "The darts world championship goes on in London.",
-    "why": "The World Darts Championship in London continues with third and fourth round matches. Michael van Gerwen is due to play Ryan Joyce in the evening.",
+    "short": "Darts title race goes on",
+    "line": "The darts world championship goes on in London, England.",
+    "why": "The fourth round of the darts World Championship continues in London on Wednesday. The quarter-finals follow on January 1 and the final on January 3.",
     "links": [
      {
       "name": "PinkNews",
@@ -6019,36 +6211,17 @@
     ]
    },
    {
-    "n": 8,
+    "n": 7,
     "group": "world",
     "main": false,
     "place": "",
-    "short": "New Zealand eye series win",
-    "line": "Australia and New Zealand may play day four in Melbourne.",
-    "why": "Australia and New Zealand may play a fourth day of their cricket Test in Melbourne, if the match lasts. New Zealand are chasing a historic series win.",
+    "short": "Philippines honours Rizal",
+    "line": "The Philippines marks Rizal Day with a national holiday.",
+    "why": "The Philippines holds a national holiday for Jose Rizal on Wednesday, 130 years after the national hero was executed in 1896.",
     "links": [
      {
-      "name": "MCG",
-      "url": "https://www.mcg.org.au/events/2026/december/boxing-day-test-day-4-australia-v-new-zealand"
-     },
-     {
-      "name": "Times of Oman",
-      "url": "https://timesofoman.com/article/180813-boxing-day-test-new-zealand-eye-historic-series-win-as-australia-face-must-win-battle"
-     }
-    ]
-   },
-   {
-    "n": 9,
-    "group": "world",
-    "main": false,
-    "place": "",
-    "short": "30 years of Guatemala peace",
-    "line": "Guatemala marks 30 years since its civil war ended.",
-    "why": "Guatemala reaches 30 years since the peace accords of December 29, 1996, which ended its long civil war.",
-    "links": [
-     {
-      "name": "The Conversation",
-      "url": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936"
+      "name": "Office Holidays",
+      "url": "https://www.officeholidays.com/holidays/philippines/rizal-day"
      }
     ]
    }
@@ -6212,8 +6385,12 @@
    "text": "US forces strike Havana and airlines halt flights. Putin admits a Russian missile entered Finland, and 700 Ukrainian prisoners are due home."
   },
   "2026-12-29": {
-   "topics": "Australia fires, Uruguay flood",
-   "text": "Catastrophic fire danger in Australia, a swollen river in Uruguay, a South Korean court hearing and Ukraine's wait for a New Year truce."
+   "topics": "Climate report 2026, Cuba strike",
+   "text": "Scientists link 19 of 24 studied weather extremes of 2026 to climate change, US Democrats challenge the Cuba strikes, and Russian drones hit Sumy."
+  },
+  "2026-12-30": {
+   "topics": "Ukraine prisoner swap, truce",
+   "text": "Ukraine expects 700 prisoners home, a new truce stage is scheduled, Australia may cool down and SpaceX plans to launch a classified mission."
   }
  },
  "months": {
@@ -8396,8 +8573,8 @@
   "2026-12-25": "smoke",
   "2026-12-26": "smoke",
   "2026-12-27": "storm",
-  "2026-12-29": "heat",
-  "2026-12-28": "tension"
+  "2026-12-28": "tension",
+  "2026-12-29": "heat"
  },
  "questions": {
   "2026-12-26": {
@@ -8557,8 +8734,12 @@
    "a": "President Trump says US forces destroyed a military site and shipyard in Havana, where he says Cuba built attack drones that could threaten the US. Cuba's government says the strike breaks international law. Trump says he is not looking to strike again, but warns of a stronger attack if Cuba moves against the US. US officials have not publicly named a Cuban threat, so its size is unknown."
   },
   "2026-12-29": {
-   "short": "How bad is the fire risk?",
-   "a": "Very bad in parts of Australia. Catastrophic fire danger, the highest level, is forecast for the Mallee and Wimmera in Victoria, and extreme danger for four other regions. Heat may reach the mid-40s Celsius, fire bans cover seven of nine districts, and parks will close. Nobody can yet say whether large fires will start."
+   "short": "Is warming to blame in 2026?",
+   "a": "Largely, in most cases studied. World Weather Attribution, a global group of scientists, found a clear human climate signal in 19 of 24 extreme events it examined in 2026. El Nino, a natural warming of the Pacific, added to the heat, and human decisions made some disasters worse. It is not yet settled whether 2026 ends as the warmest or second-warmest year."
+  },
+  "2026-12-30": {
+   "short": "Who returns to Ukraine?",
+   "a": "Ukraine expects another 700 of its people to come home from Russian captivity on Wednesday, in time for New Year, according to Ukrainian lawmaker David Arakhamia. The exchange follows earlier swaps between Russia and Ukraine this month. Who is on the list is not yet known."
   }
  }
 }
