@@ -401,7 +401,7 @@
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
-  "2026-12-29": "A day of warnings and fresh attacks. Scientists find climate change behind 19 of 24 extreme events studied this year. In the US, Democrats vow to stop more strikes on Cuba. Russian drones kill three in Ukraine's Sumy region. Gunmen kill seven in India's Manipur state. Later today, US flight limits over Cuba are due to end."
+  "2026-12-29": "A day of new tension and warnings. Bangladesh summons India's envoy over Sheikh Hasina's failed border return. Trump suggests Taiwan is part of China, and Taipei objects. Scientists link 19 of 24 studied extremes to warming. Russian oil falls below $50 a barrel. Later today, UN Security Council meets on the US strike on Cuba."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -443,10 +443,69 @@
   "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
-  "2026-12-29": "2026-12-29T10:44:00Z",
+  "2026-12-29": "2026-12-29T14:44:00Z",
   "2026-12-30": "2026-12-29T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T14:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Dhaka summons India's envoy",
+   "line": "Bangladesh protests to India over Hasina's border bid.",
+   "why": "Bangladesh summoned India's High Commissioner in Dhaka after ousted leader Sheikh Hasina's failed attempt to re-enter through the land border. Dhaka says India has given assurances that it will not happen again.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054539/bangladesh-summons-indian-envoy-over-ousted-sheikh-hasinas-staged-return-bid"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T14:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Taipei alarmed by Trump remark",
+   "line": "Trump suggests Taiwan is part of China; Taipei objects.",
+   "why": "In a Truth Social post, Trump suggested Taiwan is part of China while criticising a bill that limits China's access to AI chips. Taiwan rejected the remarks, and China warned of retaliation against the new US chip rules.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-29T14:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Russian oil falls below $50",
+   "line": "Russia's main oil grade drops below $50 a barrel.",
+   "why": "Urals crude sold at $48.72 a barrel at Novorossiysk on December 25, its lowest since June and July. Discounts to Indian buyers are the highest since April 2022.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-economy/4199961-russian-oil-prices-fall-below-50-per-barrel-for-first-time-in-six-months-media.html"
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "at": "2026-12-29T10:44:00Z",
@@ -6454,7 +6513,7 @@
   },
   "2026-12-29": {
    "topics": "Climate report 2026, Cuba strike",
-   "text": "Scientists link 19 of 24 studied 2026 extremes to warming. US Democrats move against Cuba strikes. Seven killed in Manipur, India."
+   "text": "Bangladesh protests to India over Hasina; Trump suggests Taiwan is part of China; UN Security Council meets on Cuba today."
   },
   "2026-12-30": {
    "topics": "Ukraine prisoner swap, truce",
