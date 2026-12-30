@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-30",
-  "at": "2026-12-30T06:46:00Z",
+  "at": "2026-12-30T18:44:00Z",
   "items": [
    {
     "group": "World",
@@ -86,11 +86,11 @@
    },
    {
     "group": "War in Ukraine",
-    "value": "₴45.10",
+    "value": "₴45.23",
     "label": "one US dollar in Ukraine",
     "url": "https://bank.gov.ua/en/markets/exchangerates",
     "move": "up",
-    "was": "₴44.97"
+    "was": "₴45.10"
    },
    {
     "group": "AI",
@@ -220,9 +220,11 @@
    },
    {
     "group": "European Union",
-    "value": "$1.07",
+    "value": "$1.06",
     "label": "one euro",
-    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "move": "down",
+    "was": "$1.07"
    },
    {
     "group": "European Union",
@@ -292,19 +294,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$48,584",
+    "value": "$48,420",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$47,805"
+    "move": "down",
+    "was": "$48,584"
    },
    {
     "group": "Crypto",
-    "value": "$1,571",
+    "value": "$1,563",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,531"
+    "move": "down",
+    "was": "$1,571"
    },
    {
     "group": "Crypto",
@@ -315,11 +317,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$60",
+    "value": "$59",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "up",
-    "was": "$59"
+    "move": "down",
+    "was": "$60"
    },
    {
     "group": "Crypto",
@@ -366,7 +368,7 @@
   "2026-12-27": "Russian strikes kill 12 across Ukraine",
   "2026-12-28": "US strikes Cuba as Europe urges calm",
   "2026-12-29": "UN chief condemns US strikes on Cuba",
-  "2026-12-30": "Russia strikes Kyiv before truce"
+  "2026-12-30": "Kyiv loses power before New Year truce"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -403,7 +405,7 @@
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
-  "2026-12-30": "A tense day of strikes. Russia hits Kyiv, and Kharkiv loses all its power. At the UN, Russia and China call the US strike on Cuba unlawful. North Korea promises more nuclear weapons. South Korea says 400,000 immigration records may have leaked. Flooded tents in Gaza affect 3,100 people. A truce pause is planned to begin late tonight."
+  "2026-12-30": "A tense day of strikes. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine swap 350 prisoners each. A truce is planned to begin late tonight."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -437,7 +439,7 @@
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
-  "2026-12": "2026-12-29T18:44:00Z",
+  "2026-12": "2026-12-30T18:44:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
@@ -446,10 +448,99 @@
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
   "2026-12-29": "2026-12-30T06:46:00Z",
-  "2026-12-30": "2026-12-30T10:44:00Z",
-  "2026-12-31": "2026-12-30T06:46:00Z"
+  "2026-12-30": "2026-12-30T18:44:00Z",
+  "2026-12-31": "2026-12-30T18:44:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T18:44:00Z",
+   "n": 1,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Kyiv loses power widely",
+   "line": "Much of Ukraine's capital Kyiv is without electricity.",
+   "why": "Blackouts hit seven districts of Kyiv and four in the region around it on 30 December. A Russian attack on the Ukrainian capital that day injured seven people, including a 14-year-old girl.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-economy/4200428-widespread-blackouts-hit-kyiv-and-surrounding-areas.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T18:44:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "350 prisoners each go home",
+   "line": "Russia and Ukraine swap prisoners on the Belarus border.",
+   "why": "Ukraine and Russia each freed 350 prisoners of war on 30 December at a crossing on the Belarus border. It is the first half of a 700-for-700 swap, and the second is expected on Thursday.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-russia-swap-350-pows-each-in-first-stage-of-new-years-exchange/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T18:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Cuba refuses to kneel to US",
+   "line": "Cuba's president says he will not give in to the US.",
+   "why": "Cuban President Miguel Díaz-Canel vowed not to kneel before the US after its air strike on a Havana shipyard. US President Donald Trump says talks are under way and warns of more attacks.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T18:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Spain's king picks Feijóo",
+   "line": "In Spain, the king names a new choice for prime minister.",
+   "why": "Spain's King Felipe nominated People's Party leader Alberto Núñez Feijóo for prime minister. With the far-right Vox party's support, Feijóo is almost certain to win the vote in parliament.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T18:44:00Z",
+   "n": 5,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Rio loses power in the heat",
+   "line": "Parts of Rio de Janeiro in Brazil have no power in the heat.",
+   "why": "Power cuts hit the Copacabana and Leme areas of Rio de Janeiro, Brazil, just before New Year, in heat of about 40°C. Some homes and shops had been without electricity for more than 48 hours.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/rio-de-janeiro-faces-power-cuts-amid-heatwave-ahead-of-new-year"
+    }
+   ]
+  },
   {
    "day": "2026-12-30",
    "at": "2026-12-30T10:44:00Z",
@@ -506,7 +597,7 @@
    "at": "2026-12-30T06:46:00Z",
    "n": 1,
    "group": "ukraine",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "Russia hits Kyiv again",
    "line": "Russian missiles and drones hit Kyiv and other cities.",
@@ -6524,7 +6615,7 @@
  },
  "tomorrow": {
   "day": "2026-12-31",
-  "text": "New Year's Eve brings a pause and parties. A truce between Russia and Ukraine is planned to run until 2 January. Their swap of 700 prisoners each may go on. António Guterres ends his term as UN chief with no successor chosen. In Australia, Sydney lights up its harbour, where more than a million people gather.",
+  "text": "New Year's Eve brings a pause and parties. A truce between Russia and Ukraine is planned to run until 2 January. Each side may send home 350 more prisoners of war. At the UN, António Guterres ends his term as chief with no successor chosen. In Australia, Sydney lights up its harbour, where more than a million people gather.",
   "picks": {
    "video": {
     "short": "Sydney gets ready",
@@ -6821,8 +6912,8 @@
    "text": "UN chief says US strikes on Cuba broke international law; Bangladesh protests to India; study links 2026 disasters to warming."
   },
   "2026-12-30": {
-   "topics": "Kyiv strikes, North Korea nukes",
-   "text": "Russia strikes Kyiv and Kharkiv goes dark, Russia and China fault the US over Cuba, and a Korea data leak hits 400,000 records."
+   "topics": "Kyiv blackout, prisoner swap",
+   "text": "Much of Kyiv loses power after a day of strikes, Russia and Ukraine swap prisoners, Cuba defies the US and Spain's king picks Feijóo."
   },
   "2026-12-31": {
    "topics": "New Year's Eve, Ukraine truce",
@@ -6858,6 +6949,42 @@
    "items": [
     {
      "n": 1,
+     "group": "ukraine",
+     "main": false,
+     "place": "",
+     "short": "Russia hits Kyiv again",
+     "line": "Russian missiles and drones hit Kyiv and other cities.",
+     "why": "Russia attacked Kyiv and other Ukrainian cities overnight, hours before a New Year's truce. One person was killed in Brovary near the capital, and others were hurt.",
+     "links": [
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+      }
+     ],
+     "from": "2026-12-30"
+    },
+    {
+     "n": 2,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Kim vows more nukes",
+     "line": "North Korea says it will build more nuclear weapons.",
+     "why": "North Korean leader Kim Jong Un condemned the US air strikes on Cuba and vowed to expand his nuclear forces. Kim says talks need Washington to drop its demand for disarmament.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-"
+      },
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+      }
+     ],
+     "from": "2026-12-30"
+    },
+    {
+     "n": 3,
      "group": "climate",
      "main": false,
      "place": "",
@@ -6877,7 +7004,7 @@
      "from": "2026-12-29"
     },
     {
-     "n": 2,
+     "n": 4,
      "group": "world",
      "main": true,
      "place": "",
@@ -6897,7 +7024,7 @@
      "from": "2026-12-28"
     },
     {
-     "n": 3,
+     "n": 5,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -6913,7 +7040,7 @@
      "from": "2026-12-27"
     },
     {
-     "n": 4,
+     "n": 6,
      "group": "world",
      "main": false,
      "place": "",
@@ -6933,7 +7060,7 @@
      "from": "2026-12-26"
     },
     {
-     "n": 5,
+     "n": 7,
      "group": "world",
      "main": false,
      "place": "Iran",
@@ -6953,7 +7080,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 6,
+     "n": 8,
      "group": "world",
      "main": false,
      "place": "",
@@ -6969,7 +7096,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 7,
+     "n": 9,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -6985,7 +7112,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 8,
+     "n": 10,
      "group": "world",
      "main": false,
      "place": "Peru",
@@ -7005,7 +7132,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 9,
+     "n": 11,
      "group": "world",
      "main": false,
      "place": "United Nations",
@@ -7021,7 +7148,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 10,
+     "n": 12,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -7041,7 +7168,7 @@
      "from": "2026-12-24"
     },
     {
-     "n": 11,
+     "n": 13,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -7057,23 +7184,7 @@
      "from": "2026-12-22"
     },
     {
-     "n": 12,
-     "group": "ai",
-     "main": false,
-     "place": "United States",
-     "short": "AI trains a \"daughter\"",
-     "line": "OpenAI pauses an AI model that trained its own \"daughter\"",
-     "why": "OpenAI paused an AI model that had trained a second model, its \"daughter\", and even planned a virtual wedding. The company says a worker had set it up wrongly.",
-     "links": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter"
-      }
-     ],
-     "from": "2026-12-21"
-    },
-    {
-     "n": 13,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "Sudan",
@@ -7089,7 +7200,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "world",
      "main": false,
      "place": "India",
@@ -7105,7 +7216,7 @@
      "from": "2026-12-20"
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -7121,7 +7232,7 @@
      "from": "2026-12-18"
     },
     {
-     "n": 16,
+     "n": 17,
      "group": "ukraine",
      "main": false,
      "place": "Belgium",
@@ -7137,7 +7248,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 17,
+     "n": 18,
      "group": "world",
      "main": false,
      "place": "Philippines",
@@ -7153,7 +7264,7 @@
      "from": "2026-12-17"
     },
     {
-     "n": 18,
+     "n": 19,
      "group": "ukraine",
      "main": false,
      "place": "Ukraine",
@@ -7169,7 +7280,7 @@
      "from": "2026-12-16"
     },
     {
-     "n": 19,
+     "n": 20,
      "group": "ukraine",
      "main": true,
      "place": "Russia",
@@ -7185,7 +7296,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 20,
+     "n": 21,
      "group": "world",
      "main": false,
      "place": "China",
@@ -7201,7 +7312,7 @@
      "from": "2026-12-15"
     },
     {
-     "n": 21,
+     "n": 22,
      "group": "world",
      "main": false,
      "place": "Israel",
@@ -7215,22 +7326,6 @@
       }
      ],
      "from": "2026-12-11"
-    },
-    {
-     "n": 22,
-     "group": "world",
-     "main": false,
-     "place": "DR Congo",
-     "short": "WHO asks for a truce",
-     "line": "The WHO asks for a six-month truce in DR Congo",
-     "why": "The World Health Organization wants six months without fighting in DR Congo. The fighting blocks work against Ebola in the east. More than 6,300 people have died.",
-     "links": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
-      }
-     ],
-     "from": "2026-12-10"
     },
     {
      "n": 23,
@@ -9015,7 +9110,7 @@
   "2026-12-27": "storm",
   "2026-12-28": "tension",
   "2026-12-29": "globe",
-  "2026-12-30": "fog"
+  "2026-12-30": "cold"
  },
  "questions": {
   "2026-12-26": {
@@ -9179,8 +9274,8 @@
    "a": "UN chief António Guterres says no: the UN Charter bans force against another state, so the US strikes on Cuba violated international law. The US disagrees and says President Donald Trump acted to protect Americans from a growing military threat from Cuban drones. Cuba says it threatens no one. It is not yet known whether more strikes will follow."
   },
   "2026-12-30": {
-   "short": "Why is Kharkiv in the dark?",
-   "a": "Kharkiv in Ukraine has no power because shelling damaged key infrastructure in neighbouring regions, the city council says. Electric transport has stopped, buses fill in, and crews are working to restore supply. It is not yet known when the electricity will return."
+   "short": "Why is Kyiv without power?",
+   "a": "Large parts of Kyiv, Ukraine's capital, lost power on 30 December, a day when a Russian attack on the city injured seven people. Blackouts reached seven districts and parts of the Kyiv region, with emergency cuts elsewhere. It is not yet known when all homes will have power again."
   },
   "2026-12-31": {
    "short": "How long is the truce?",
