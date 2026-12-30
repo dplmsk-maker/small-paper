@@ -403,7 +403,7 @@
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
-  "2026-12-30": "A tense day of waiting. Russia hits Kyiv and other cities with missiles and drones, and Kharkiv loses all its power. North Korea promises more nuclear weapons. Google says a hacker stole Gemini code. Russia and Ukraine are due to start swapping 700 prisoners each, and a new truce pause is planned to begin late tonight."
+  "2026-12-30": "A tense day of strikes. Russia hits Kyiv, and Kharkiv loses all its power. At the UN, Russia and China call the US strike on Cuba unlawful. North Korea promises more nuclear weapons. South Korea says 400,000 immigration records may have leaked. Flooded tents in Gaza affect 3,100 people. A truce pause is planned to begin late tonight."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -446,10 +446,61 @@
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
   "2026-12-29": "2026-12-30T06:46:00Z",
-  "2026-12-30": "2026-12-30T06:46:00Z",
+  "2026-12-30": "2026-12-30T10:44:00Z",
   "2026-12-31": "2026-12-30T06:46:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T10:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "US strike on Cuba at UN",
+   "line": "US airstrike on a Cuban shipyard; the UN debates it.",
+   "why": "The US bombed a naval shipyard in Havana on Monday, saying Cuba was building attack drones. Russia and China called it unlawful at the UN, while the UK, France and Germany distanced themselves from Washington.",
+   "links": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T10:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Floods hit Gaza tents",
+   "line": "Heavy rain floods tents for displaced people in Gaza.",
+   "why": "Heavy rain has flooded 16 displacement sites in Gaza, affecting more than 3,100 people. A Gaza committee says 22 people have died since the winter storms began, and pumps, fuel and tents are short.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T10:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Korea leak: 400,000 records",
+   "line": "Hackers may have taken foreigners' data in South Korea.",
+   "why": "South Korea says cyberattacks this month may have exposed nearly 400,000 immigration records, including names and passport numbers. The Justice Ministry has suspended online enquiries and is working with police.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/south-korea-says-cyberattacks-may-have-exposed-foreign-travellers-immigration-records"
+    }
+   ]
+  },
   {
    "day": "2026-12-30",
    "at": "2026-12-30T06:46:00Z",
@@ -6771,7 +6822,7 @@
   },
   "2026-12-30": {
    "topics": "Kyiv strikes, North Korea nukes",
-   "text": "Russia strikes Kyiv before a New Year truce, Kharkiv loses power, Kim Jong Un vows more nuclear arms and Google reports stolen Gemini code."
+   "text": "Russia strikes Kyiv and Kharkiv goes dark, Russia and China fault the US over Cuba, and a Korea data leak hits 400,000 records."
   },
   "2026-12-31": {
    "topics": "New Year's Eve, Ukraine truce",
