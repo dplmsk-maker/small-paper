@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2026-12-29",
-  "at": "2026-12-29T18:44:00Z",
+  "checked": "2026-12-30",
+  "at": "2026-12-30T06:46:00Z",
   "items": [
    {
     "group": "World",
@@ -284,27 +284,27 @@
    },
    {
     "group": "Economy",
-    "value": "$3,637",
+    "value": "$3,554",
     "label": "ounce of gold",
-    "url": "https://fortune.com/article/current-price-of-gold-12-24-2026/",
-    "move": "up",
-    "was": "$3,581"
+    "url": "https://www.kitco.com/charts/gold?EdNo=237",
+    "move": "down",
+    "was": "$3,637"
    },
    {
     "group": "Crypto",
-    "value": "$47,805",
+    "value": "$48,584",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "down",
-    "was": "$48,967"
+    "move": "up",
+    "was": "$47,805"
    },
    {
     "group": "Crypto",
-    "value": "$1,531",
+    "value": "$1,571",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "down",
-    "was": "$1,573"
+    "move": "up",
+    "was": "$1,531"
    },
    {
     "group": "Crypto",
@@ -315,19 +315,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$59",
+    "value": "$60",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "down",
-    "was": "$60"
+    "move": "up",
+    "was": "$59"
    },
    {
     "group": "Crypto",
-    "value": "12 of 100",
+    "value": "10 of 100",
     "label": "fear and greed index",
     "url": "https://alternative.me/crypto/fear-and-greed-index/",
     "move": "down",
-    "was": "13 of 100"
+    "was": "12 of 100"
    }
   ]
  },
@@ -365,7 +365,8 @@
   "2026-12-26": "Second Christmas crush hits Nigeria",
   "2026-12-27": "Russian strikes kill 12 across Ukraine",
   "2026-12-28": "US strikes Cuba as Europe urges calm",
-  "2026-12-29": "UN chief condemns US strikes on Cuba"
+  "2026-12-29": "UN chief condemns US strikes on Cuba",
+  "2026-12-30": "Russia strikes Kyiv before truce"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -401,7 +402,8 @@
   "2026-12-26": "A heavy day of crowds, missiles and sickness. A crush at a food handout in Nigeria kills at least 20 women. Russian missiles strike Kyiv after the Christmas truce ends. Congo's Ebola deaths pass 7,000. An Israeli strike near Beirut kills Hezbollah's military chief. In Vienna, 57 countries end a fight over who leads the OSCE.",
   "2026-12-27": "A day of strikes and loss. Russian attacks kill at least 12 people in Ukraine. In Cameroon, a crush before a concert kills 21. Heat may have killed 13 in Bolivia. Ukraine's own missiles hit a Russian plant, Zelensky says. Serbia votes, and the students' candidate wins clearly. Caribbean states offer to mediate between Cuba and the US.",
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
-  "2026-12-29": "A day of sharp words. In New York, the UN chief says the US strikes on Cuba broke international law. Washington calls them self-defence. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. And in Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader."
+  "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
+  "2026-12-30": "A tense day of waiting. Russia hits Kyiv and other cities with missiles and drones, and Kharkiv loses all its power. North Korea promises more nuclear weapons. Google says a hacker stole Gemini code. Russia and Ukraine are due to start swapping 700 prisoners each, and a new truce pause is planned to begin late tonight."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -443,10 +445,168 @@
   "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
-  "2026-12-29": "2026-12-29T18:44:00Z",
-  "2026-12-30": "2026-12-29T18:44:00Z"
+  "2026-12-29": "2026-12-30T06:46:00Z",
+  "2026-12-30": "2026-12-30T06:46:00Z",
+  "2026-12-31": "2026-12-30T06:46:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 1,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Russia hits Kyiv again",
+   "line": "Russian missiles and drones hit Kyiv and other cities.",
+   "why": "Russia attacked Kyiv and other Ukrainian cities overnight, hours before a New Year's truce. One person was killed in Brovary near the capital, and others were hurt.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Kharkiv loses all power",
+   "line": "The city of Kharkiv in Ukraine lost all its electricity.",
+   "why": "Kharkiv and its region have no electricity after shelling in neighbouring regions, the city council says. Ukrinform also reports 223 miners trapped in Kryvyi Rih.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-emergencies/4200164-kharkiv-left-completely-without-power-public-transport-suspended.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 3,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Kim vows more nukes",
+   "line": "North Korea says it will build more nuclear weapons.",
+   "why": "North Korean leader Kim Jong Un condemned the US air strikes on Cuba and vowed to expand his nuclear forces. Kim says talks need Washington to drop its demand for disarmament.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-"
+    },
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/north-korean-leader-condemns-u-s-over-cuba-strike-and-vows-to-expand-nuclear-arsenal"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 4,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "Gemini code stolen",
+   "line": "Hackers stole code from Google's AI models in the US.",
+   "why": "Google says a hacker used an employee's login details to copy code of two Gemini 4 AI models. The company says it has found no sign that user data was reached.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 5,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "North Korea's $7bn crypto haul",
+   "line": "South Korea says North Korea stole $7bn in crypto.",
+   "why": "South Korea's spy agency says North Korea stole a record $7 billion in cryptocurrency in 2026, including from Binance. North Korea denies the accusations.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 6,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Sudan: 33.7 million need aid",
+   "line": "In Sudan, 33.7 million people need help, the UN says.",
+   "why": "Sudan ends 2026 with the world's largest humanitarian crisis, the UN says: 33.7 million people need aid. Drones caused most of the confirmed civilian deaths this year.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 7,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Cadibarra wins Hobart race",
+   "line": "A yacht called Cadibarra won a sea race in Australia.",
+   "why": "The yacht Cadibarra finished first in the Melbourne to Hobart race in Australia. The route was moved to Tasmania's east coast because of forecast wild weather.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-30",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 8,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "Rare reefs at risk",
+   "line": "Very old kinds of reefs off Canada are in danger.",
+   "why": "Glass sponge reefs off western Canada are rated vulnerable to extinction on an IUCN list. Fishing and climate change threaten these deep-sea structures.",
+   "links": [
+    {
+     "name": "Mongabay",
+     "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-29",
+   "at": "2026-12-30T06:46:00Z",
+   "n": 9,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Nigeria truck crash kills 41",
+   "line": "A crowded truck crashed in Nigeria and 41 people died.",
+   "why": "An overloaded truck crashed in northern Nigeria on Monday, killing at least 41 people and injuring 71. Officials say the driver was speeding and lost control.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/an-overloaded-truck-crashes-in-nigeria-killing-at-least-41"
+    }
+   ]
+  },
   {
    "day": "2026-12-29",
    "at": "2026-12-29T18:44:00Z",
@@ -456,7 +616,7 @@
    "place": "",
    "short": "UN: strikes broke law",
    "line": "UN chief says US strikes on Cuba broke world law.",
-   "why": "UN chief António Guterres told the Security Council in New York that US strikes on Havana violated international law. The US ambassador said the strikes protected America from a growing military threat.",
+   "why": "UN chief António Guterres says the US strikes on Cuba broke international law. At the Security Council, the US defended them, Russia and China condemned them, and Britain, France and Germany kept their distance.",
    "links": [
     {
      "name": "Euronews",
@@ -6287,12 +6447,8 @@
     "by": "Sony Pictures",
     "url": "https://www.youtube.com/watch?v=P3uI5sLosKU"
    }
-  }
- },
- "tomorrow": {
-  "day": "2026-12-30",
-  "text": "A day of homecoming and relief. Russia and Ukraine are due to start swapping 700 prisoners each, a step expected to run over two days. A new stage of the truce is scheduled to begin late in the evening. Australia may get cooler weather after fierce heat. A SpaceX rocket is set to fly, and the Philippines honours its hero Jose Rizal.",
-  "picks": {
+  },
+  "2026-12-30": {
    "video": {
     "short": "Cool change forecast",
     "title": "Expected: cool change in Australia",
@@ -6313,6 +6469,32 @@
     "by": "Netflix",
     "url": "https://www.youtube.com/watch?v=r63W-zN3dg4"
    }
+  }
+ },
+ "tomorrow": {
+  "day": "2026-12-31",
+  "text": "New Year's Eve brings a pause and parties. A truce between Russia and Ukraine is planned to run until 2 January. Their swap of 700 prisoners each may go on. António Guterres ends his term as UN chief with no successor chosen. In Australia, Sydney lights up its harbour, where more than a million people gather.",
+  "picks": {
+   "video": {
+    "short": "Sydney gets ready",
+    "title": "Expected: Sydney Harbour fireworks preparations",
+    "about": "9 News Australia shows the final preparations on Sydney Harbour before the New Year's Eve fireworks. It fits the night when Sydney welcomes 2027.",
+    "url": "https://www.youtube.com/watch?v=klU_8qHN1OQ",
+    "by": "9 News Australia"
+   },
+   "music": {
+    "short": "Happy New Year",
+    "title": "Expected: ABBA, Happy New Year",
+    "about": "ABBA sing Happy New Year, a well-known song about looking ahead as one year ends. The video is on the band's official channel.",
+    "url": "https://www.youtube.com/watch?v=3Uo0JAUWijM"
+   },
+   "release": {
+    "short": "Hasan vs. Ronny",
+    "title": "Expected: Hasan vs. Ronny",
+    "about": "Hasan vs. Ronny is a joint stand-up special by comedians Hasan Minhaj and Ronny Chieng. It is expected on Netflix on 31 December, for a laugh on New Year's Eve.",
+    "url": "https://www.youtube.com/watch?v=3Cr3102NSyI",
+    "by": "Netflix"
+   }
   },
   "items": [
    {
@@ -6320,13 +6502,13 @@
     "group": "ukraine",
     "main": true,
     "place": "",
-    "short": "700 may come home",
-    "line": "Ukraine expects 700 more prisoners back from Russia.",
-    "why": "Ukraine expects another 700 of its people to return from Russian captivity on Wednesday, in time for New Year, according to lawmaker David Arakhamia.",
+    "short": "New Year truce planned",
+    "line": "Russia and Ukraine plan a short New Year truce.",
+    "why": "Russia and Ukraine plan to pause attacks from 31 December to 2 January. Another pause is planned for 6 to 8 January, around Orthodox Christmas.",
     "links": [
      {
-      "name": "Ukrinform",
-      "url": "https://www.ukrinform.net/rubric-society/4199667-ukrainerussia-pow-swap-set-for-december-30-700-defenders-to-return-home-arakhamia.html"
+      "name": "Euronews",
+      "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
      }
     ]
    },
@@ -6335,28 +6517,32 @@
     "group": "ukraine",
     "main": false,
     "place": "",
-    "short": "New truce stage is planned",
-    "line": "A new stage of the Ukraine truce is set to begin late.",
-    "why": "The third stage of the holiday ceasefire between Russia and Ukraine is scheduled to start at 11:01 p.m. on Wednesday.",
+    "short": "Prisoner swap may go on",
+    "line": "Ukraine and Russia may send more prisoners home.",
+    "why": "Russia and Ukraine are due to swap 700 prisoners each on Wednesday and Thursday under a deal reached in Abu Dhabi.",
     "links": [
      {
-      "name": "Ukrinform",
-      "url": "https://www.ukrinform.net/rubric-ato/4199738-ukraines-defense-ministry-analyzes-how-russia-exploited-christmas-ceasefire.html"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
+     },
+     {
+      "name": "PBS News",
+      "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-set-to-swap-700-more-pows-this-week"
      }
     ]
    },
    {
     "n": 3,
-    "group": "climate",
+    "group": "world",
     "main": true,
     "place": "",
-    "short": "Australia may cool down",
-    "line": "Cooler weather may bring relief to Australia after heat.",
-    "why": "Australia's heat is forecast to ease on Wednesday to about average summer temperatures. No fire bans are forecast, and more settled weather is expected for the rest of the week.",
+    "short": "Guterres's term ends",
+    "line": "At the UN in New York, the chief's term ends.",
+    "why": "António Guterres ends his term as UN chief on Thursday, and the Security Council has not agreed a successor. Catherine Pollard of Guyana is caretaker for two months.",
     "links": [
      {
-      "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346"
+      "name": "PBS News",
+      "url": "https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba"
      }
     ]
    },
@@ -6365,13 +6551,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "SpaceX plans secret launch",
-    "line": "SpaceX may launch US military satellites in the US.",
-    "why": "A SpaceX Falcon 9 rocket is set to carry classified US Space Force satellites from Vandenberg in California, at 1:20 UTC on December 30.",
+    "short": "Sydney's harbour fireworks",
+    "line": "Sydney in Australia welcomes 2027 with fireworks.",
+    "why": "More than a million people gather around Sydney Harbour in Australia for the New Year's Eve fireworks.",
     "links": [
      {
-      "name": "Starport",
-      "url": "https://starport.im/launches"
+      "name": "NSW Government",
+      "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/new-years-eve-sydney"
      }
     ]
    },
@@ -6380,13 +6566,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Big football night",
-    "line": "England's top football league plays seven matches.",
-    "why": "England's Premier League has seven matches planned on Wednesday, including Fulham against Arsenal and Aston Villa against Liverpool.",
+    "short": "Lithuania to lead EU Council",
+    "line": "Lithuania takes a turn leading EU talks from Friday.",
+    "why": "Ireland's turn leading the EU Council ends on Thursday, and Lithuania takes over on 1 January. Lithuania's priorities include enlargement, defence and Ukraine.",
     "links": [
      {
-      "name": "Betfred",
-      "url": "https://insights.betfred.com/football/fixtures/30-12-2026/"
+      "name": "LRT",
+      "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
      }
     ]
    },
@@ -6395,13 +6581,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Darts title race goes on",
-    "line": "The darts world championship goes on in London, England.",
-    "why": "The fourth round of the darts World Championship continues in London on Wednesday. The quarter-finals follow on January 1 and the final on January 3.",
+    "short": "Korean markets are closed",
+    "line": "South Korea's stock market is closed for two days.",
+    "why": "South Korea's stock market is closed on Thursday 31 December and Friday 1 January.",
     "links": [
      {
-      "name": "PinkNews",
-      "url": "https://www.thepinknews.com/2026/12/25/when-does-the-darts-start-again-world-darts-championship-2027-schedule-after-christmas/"
+      "name": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10983721"
      }
     ]
    },
@@ -6410,13 +6596,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Philippines honours Rizal",
-    "line": "The Philippines marks Rizal Day with a national holiday.",
-    "why": "The Philippines holds a national holiday for Jose Rizal on Wednesday, 130 years after the national hero was executed in 1896.",
+    "short": "Korean students to meet",
+    "line": "Students in South Korea meet to plan their next steps.",
+    "why": "University student assemblies in South Korea meet on their next steps after a rally at the National Assembly that organisers say drew 8,500 people.",
     "links": [
      {
-      "name": "Office Holidays",
-      "url": "https://www.officeholidays.com/holidays/philippines/rizal-day"
+      "name": "Korea Herald",
+      "url": "https://www.koreaherald.com/article/10984120"
      }
     ]
    }
@@ -6584,8 +6770,12 @@
    "text": "UN chief says US strikes on Cuba broke international law; Bangladesh protests to India; study links 2026 disasters to warming."
   },
   "2026-12-30": {
-   "topics": "Ukraine prisoner swap, truce",
-   "text": "Ukraine expects 700 prisoners home, a new truce stage is scheduled, Australia may cool down and SpaceX plans to launch a classified mission."
+   "topics": "Kyiv strikes, North Korea nukes",
+   "text": "Russia strikes Kyiv before a New Year truce, Kharkiv loses power, Kim Jong Un vows more nuclear arms and Google reports stolen Gemini code."
+  },
+  "2026-12-31": {
+   "topics": "New Year's Eve, Ukraine truce",
+   "text": "New Year's Eve: a planned Russia-Ukraine truce, a prisoner swap, the end of Guterres's UN term and fireworks in Sydney and New York."
   }
  },
  "months": {
@@ -8773,7 +8963,8 @@
   "2026-12-26": "smoke",
   "2026-12-27": "storm",
   "2026-12-28": "tension",
-  "2026-12-29": "globe"
+  "2026-12-29": "globe",
+  "2026-12-30": "fog"
  },
  "questions": {
   "2026-12-26": {
@@ -8937,8 +9128,12 @@
    "a": "UN chief António Guterres says no: the UN Charter bans force against another state, so the US strikes on Cuba violated international law. The US disagrees and says President Donald Trump acted to protect Americans from a growing military threat from Cuban drones. Cuba says it threatens no one. It is not yet known whether more strikes will follow."
   },
   "2026-12-30": {
-   "short": "Who returns to Ukraine?",
-   "a": "Ukraine expects another 700 of its people to come home from Russian captivity on Wednesday, in time for New Year, according to Ukrainian lawmaker David Arakhamia. The exchange follows earlier swaps between Russia and Ukraine this month. Who is on the list is not yet known."
+   "short": "Why is Kharkiv in the dark?",
+   "a": "Kharkiv in Ukraine has no power because shelling damaged key infrastructure in neighbouring regions, the city council says. Electric transport has stopped, buses fill in, and crews are working to restore supply. It is not yet known when the electricity will return."
+  },
+  "2026-12-31": {
+   "short": "How long is the truce?",
+   "a": "Russia and Ukraine plan to pause attacks from 31 December to 2 January, with another pause planned for 6 to 8 January around Orthodox Christmas. An earlier 48-hour pause was held at Christmas, and both sides said it was broken. It is not yet known whether this one will hold."
   }
  }
 }
