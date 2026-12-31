@@ -408,7 +408,7 @@
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
-  "2026-12-31": "The year ends with a pause and sorrow. A two-day truce holds in Ukraine, with no early reports of breaches. An avalanche buries a village in Indian Kashmir, and more than 60 people are feared dead. Rescue teams rush there. In Turkey, a bus crash kills 23 travellers. Tonight Sydney plans fireworks, and Rio expects 2.5 million revellers."
+  "2026-12-31": "The year ends with a pause and grief. A two-day truce holds in Ukraine. An avalanche in Indian Kashmir has buried a village, and more than 60 people are feared dead. In Turkey a bus fell off an icy road, killing 23. Cubans in Havana say they just want the US strikes to end. Tonight Rio expects 2.5 million people on one beach, and Sydney plans fireworks."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -452,10 +452,78 @@
   "2026-12-28": "2026-12-29T06:45:00Z",
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
-  "2026-12-31": "2026-12-31T10:44:00Z",
+  "2026-12-31": "2026-12-31T14:44:00Z",
   "2027-01-01": "2026-12-31T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T14:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Cubans want strikes to end",
+   "line": "Havana residents react to the US strikes on Cuba.",
+   "why": "US strikes hit a military site in Havana's port on December 28, aimed at drones and missiles. Residents say they did not expect the attack and want the fighting to end.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T14:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "UN passes trimmed 2027 budget",
+   "line": "The UN General Assembly cut its 2027 budget to $3.39bn.",
+   "why": "The General Assembly adopted a $3.39 billion budget for 2027 late on Wednesday. Staff face a two-year salary freeze and cuts to some allowances.",
+   "links": [
+    {
+     "name": "UN News",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169093"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T14:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "UN peacekeepers leave Lebanon",
+   "line": "UN peacekeepers begin leaving southern Lebanon in 2027.",
+   "why": "The UN mission in southern Lebanon ends on 31 December 2026 after 49 years. Local shops and restaurants benefited from it, and UNIFIL plans to cut 26% of its local posts.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/what-will-the-withdrawal-of-un-peacekeepers-mean-for-southern-lebanons-economy"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T14:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Russia restores old airfields",
+   "line": "Estonia says Russia restores airfields near its border.",
+   "why": "Estonia's defence minister says Russia is restoring WWII-era airfields less than 200 km from the border. Estonia closed all road crossings with Russia on Nov 30.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-moves-to-restore-world-war-ii-era-airfields-near-estonian-border-minister-says/"
+    }
+   ]
+  },
   {
    "day": "2026-12-31",
    "at": "2026-12-31T10:44:00Z",
@@ -464,7 +532,7 @@
    "main": true,
    "place": "",
    "short": "Avalanche in Kashmir",
-   "line": "An avalanche buries a village in Indian Kashmir.",
+   "line": "Over 60 feared dead in an avalanche in Indian Kashmir.",
    "why": "More than 60 people are feared dead after an avalanche buried a village in Gurez valley, Indian Kashmir. Rescue teams have been rushed there. A storm has already killed at least 30 people in the region.",
    "links": [
     {
@@ -7123,7 +7191,7 @@
   },
   "2026-12-31": {
    "topics": "Ukraine truce, Turkey bus crash",
-   "text": "A New Year truce holds in Ukraine, an avalanche buries a village in Indian Kashmir and a bus crash kills 23 in Turkey on the last day of 2026."
+   "text": "A New Year truce holds in Ukraine, an avalanche in Indian Kashmir leaves over 60 feared dead and a Turkish bus crash kills 23 on the last day of 2026."
   },
   "2027-01-01": {
    "topics": "New Year 2027, Greece social ban",
