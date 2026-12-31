@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2026-12-31",
-  "at": "2026-12-31T06:45:00Z",
+  "at": "2026-12-31T18:44:00Z",
   "items": [
    {
     "group": "World",
@@ -86,11 +86,11 @@
    },
    {
     "group": "War in Ukraine",
-    "value": "₴45.23",
+    "value": "₴45.36",
     "label": "one US dollar in Ukraine",
     "url": "https://bank.gov.ua/en/markets/exchangerates",
     "move": "up",
-    "was": "₴45.10"
+    "was": "₴45.23"
    },
    {
     "group": "AI",
@@ -294,35 +294,35 @@
    },
    {
     "group": "Crypto",
-    "value": "$51,131",
+    "value": "$49,084",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "up",
-    "was": "$48,420"
+    "move": "down",
+    "was": "$51,131"
    },
    {
     "group": "Crypto",
-    "value": "$1,647",
+    "value": "$1,579",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,563"
+    "move": "down",
+    "was": "$1,647"
    },
    {
     "group": "Crypto",
-    "value": "$1.9 trillion",
+    "value": "$1.8 trillion",
     "label": "all crypto together",
     "url": "https://www.coingecko.com/en/charts",
-    "move": "up",
-    "was": "$1.8 trillion"
+    "move": "down",
+    "was": "$1.9 trillion"
    },
    {
     "group": "Crypto",
-    "value": "$61",
+    "value": "$59",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "up",
-    "was": "$59"
+    "move": "down",
+    "was": "$61"
    },
    {
     "group": "Crypto",
@@ -408,7 +408,7 @@
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
-  "2026-12-31": "The year ends with a pause and grief. A two-day truce holds in Ukraine. An avalanche in Indian Kashmir has buried a village, and more than 60 people are feared dead. In Turkey a bus fell off an icy road, killing 23. Cubans in Havana say they just want the US strikes to end. Tonight Rio expects 2.5 million people on one beach, and Sydney plans fireworks."
+  "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir leaves more than 60 people feared dead. In Pakistan an attack kills 18 soldiers. Yet fireworks light up Sydney and Auckland as people around the world greet 2027."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -442,7 +442,7 @@
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
-  "2026-12": "2026-12-30T18:44:00Z",
+  "2026-12": "2026-12-31T18:44:00Z",
   "2027-01": "2026-12-25T18:19:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
@@ -452,10 +452,112 @@
   "2026-12-28": "2026-12-29T06:45:00Z",
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
-  "2026-12-31": "2026-12-31T14:44:00Z",
-  "2027-01-01": "2026-12-31T06:45:00Z"
+  "2026-12-31": "2026-12-31T18:44:00Z",
+  "2027-01-01": "2026-12-31T18:44:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T18:44:00Z",
+   "n": 1,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Power cuts before the truce",
+   "line": "Russian strikes leave many in Ukraine without power.",
+   "why": "Ukraine says Russia hit its power system again just hours before a 48-hour truce. Most regions face planned blackouts, and Kyiv and front-line areas are worst off.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T18:44:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Czechs buy army generators",
+   "line": "People in Czechia raise money for Ukraine's troops.",
+   "why": "Czech donors met a goal of 7.5 million crowns for 250 power units for Ukraine's army in three days. The organizers have now doubled the target to 500 units.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-society/4200787-czechs-raise-funds-for-250-generators-for-ukrainian-troops-in-three-days-double-fundraising-goal.html"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T18:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "US bans Chinese cars",
+   "line": "The US bans cars linked to China for at least 15 years.",
+   "why": "President Trump signed a US law that bans cars linked to China, Russia, Iran or North Korea for at least 15 years. China says it firmly opposes the move.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T18:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "18 Pakistani soldiers killed",
+   "line": "Attackers kill 18 soldiers at a post in Pakistan.",
+   "why": "Pakistan's army says militants attacked a border post near Noshki in Balochistan, killing 18 soldiers. The army says it killed 23 attackers in the area.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T18:44:00Z",
+   "n": 5,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Roma girl shot dead in Hungary",
+   "line": "A man shoots dead a 9-year-old Roma girl in Hungary.",
+   "why": "A 9-year-old Roma girl was shot in front of her parents in a village in western Hungary. The prime minister wants a racist motive checked. Police say a bad relationship with the family may be the reason.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T18:44:00Z",
+   "n": 6,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "The world greets 2027",
+   "line": "Fireworks welcome 2027 from Kiribati to Sydney.",
+   "why": "Fireworks lit up New Zealand and Australia as 2027 arrived. Sydney in Australia held its biggest midnight show yet, with more than 9 tonnes of fireworks over 12 minutes.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies"
+    }
+   ]
+  },
   {
    "day": "2026-12-31",
    "at": "2026-12-31T14:44:00Z",
@@ -6908,7 +7010,7 @@
  },
  "tomorrow": {
   "day": "2027-01-01",
-  "text": "A new year starts with new rules and new roles. At the UN, Catherine Pollard is due to take over for two months, the first woman in charge. Lithuania takes the lead of EU talks. Greece bans social media accounts for children under 15. The Ukraine truce is planned to end late in the evening. Old films become free.",
+  "text": "A new year starts with new rules and roles. At the UN, Catherine Pollard is due to take over temporarily, the first woman in charge. Greece bans social media accounts for children under 15. The Ukraine truce is planned to end late at night. In Budapest, a candlelight vigil is planned for a Roma girl shot dead.",
   "picks": {
    "video": {
     "short": "New Year's Concert preview",
@@ -6935,6 +7037,21 @@
    {
     "n": 1,
     "group": "world",
+    "main": false,
+    "place": "",
+    "short": "Vigil for a girl in Budapest",
+    "line": "A vigil in Hungary is planned for a girl who was shot.",
+    "why": "A candlelight vigil is planned in Budapest, Hungary, for a 9-year-old Roma girl who was shot dead in her home in a village in the west of the country.",
+    "links": [
+     {
+      "name": "Dawn",
+      "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation"
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "group": "world",
     "main": true,
     "place": "",
     "short": "A caretaker leads UN",
@@ -6948,7 +7065,7 @@
     ]
    },
    {
-    "n": 2,
+    "n": 3,
     "group": "ukraine",
     "main": true,
     "place": "",
@@ -6963,7 +7080,7 @@
     ]
    },
    {
-    "n": 3,
+    "n": 4,
     "group": "world",
     "main": false,
     "place": "",
@@ -6978,7 +7095,7 @@
     ]
    },
    {
-    "n": 4,
+    "n": 5,
     "group": "world",
     "main": false,
     "place": "",
@@ -6993,7 +7110,7 @@
     ]
    },
    {
-    "n": 5,
+    "n": 6,
     "group": "world",
     "main": false,
     "place": "",
@@ -7008,7 +7125,7 @@
     ]
    },
    {
-    "n": 6,
+    "n": 7,
     "group": "world",
     "main": false,
     "place": "",
@@ -7190,8 +7307,8 @@
    "text": "Much of Kyiv loses power after a day of strikes, Russia and Ukraine swap prisoners, Cuba defies the US and Spain's king picks Feijóo."
   },
   "2026-12-31": {
-   "topics": "Ukraine truce, Turkey bus crash",
-   "text": "A New Year truce holds in Ukraine, an avalanche in Indian Kashmir leaves over 60 feared dead and a Turkish bus crash kills 23 on the last day of 2026."
+   "topics": "Ukraine truce, New Year 2027",
+   "text": "A New Year truce starts in Ukraine, an avalanche in Indian Kashmir leaves over 60 feared dead and the world greets 2027 with fireworks."
   },
   "2027-01-01": {
    "topics": "New Year 2027, Greece social ban",
@@ -7227,6 +7344,46 @@
    "items": [
     {
      "n": 1,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Avalanche in Kashmir",
+     "line": "Over 60 feared dead in an avalanche in Indian Kashmir.",
+     "why": "More than 60 people are feared dead after an avalanche buried a village in Gurez valley, Indian Kashmir. Rescue teams have been rushed there. A storm has already killed at least 30 people in the region.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
+      },
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"
+      }
+     ],
+     "from": "2026-12-31"
+    },
+    {
+     "n": 2,
+     "group": "ukraine",
+     "main": false,
+     "place": "",
+     "short": "New Year truce begins",
+     "line": "A two-day truce starts between Russia and Ukraine.",
+     "why": "Russia and Ukraine began a two-day New Year truce late on Wednesday, and the US military is monitoring it. No breaches were reported at first. Ukraine tells people to still heed air raid alerts.",
+     "links": [
+      {
+       "name": "Korea Herald",
+       "url": "https://www.koreaherald.com/article/10985504"
+      },
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/us-monitors-new-year-ceasefire-as-2nd-russia-ukraine-holiday-truce-underway/"
+      }
+     ],
+     "from": "2026-12-31"
+    },
+    {
+     "n": 3,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -7242,7 +7399,7 @@
      "from": "2026-12-30"
     },
     {
-     "n": 2,
+     "n": 4,
      "group": "world",
      "main": false,
      "place": "",
@@ -7262,7 +7419,7 @@
      "from": "2026-12-30"
     },
     {
-     "n": 3,
+     "n": 5,
      "group": "climate",
      "main": false,
      "place": "",
@@ -7282,7 +7439,7 @@
      "from": "2026-12-29"
     },
     {
-     "n": 4,
+     "n": 6,
      "group": "world",
      "main": true,
      "place": "",
@@ -7302,23 +7459,7 @@
      "from": "2026-12-28"
     },
     {
-     "n": 5,
-     "group": "ukraine",
-     "main": false,
-     "place": "",
-     "short": "Ukraine's missiles hit Russia.",
-     "line": "Ukraine hits a Russian plant with its own missiles.",
-     "why": "President Zelensky says the Elektrodetal plant in Bryansk, which made parts for Iskander and Kinzhal missiles, was hit overnight. He says it is the first strike using only Ukraine's own missiles.",
-     "links": [
-      {
-       "name": "Ukrinform",
-       "url": "https://www.ukrinform.net/rubric-ato/4199355-ukraines-own-ballistic-missiles-strike-russian-military-facility-for-first-time-zelensky.html"
-      }
-     ],
-     "from": "2026-12-27"
-    },
-    {
-     "n": 6,
+     "n": 7,
      "group": "world",
      "main": false,
      "place": "",
@@ -7338,7 +7479,7 @@
      "from": "2026-12-26"
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "world",
      "main": false,
      "place": "Iran",
@@ -7358,7 +7499,7 @@
      "from": "2026-12-25"
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "",
@@ -7369,22 +7510,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19"
-      }
-     ],
-     "from": "2026-12-25"
-    },
-    {
-     "n": 9,
-     "group": "ukraine",
-     "main": false,
-     "place": "",
-     "short": "Finland: it was a missile",
-     "line": "Finland says it probably shot down a Russian missile",
-     "why": "Finland says it probably shot down a Russian missile, which flew over the country for about 35 minutes on Wednesday. The president sees no sign that Russia aimed at Finland, but Russia's ambassador has to explain.",
-     "links": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
       }
      ],
      "from": "2026-12-25"
@@ -9389,7 +9514,7 @@
   "2026-12-28": "tension",
   "2026-12-29": "globe",
   "2026-12-30": "cold",
-  "2026-12-31": "dusk"
+  "2026-12-31": "smoke"
  },
  "questions": {
   "2026-12-26": {
