@@ -408,7 +408,7 @@
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
-  "2026-12-31": "The year ends with a pause and some sorrow. A two-day truce holds off the war in Ukraine, with no early reports of breaches. In Turkey, a bus crash kills 23 travellers. António Guterres leaves the UN with no lasting successor. More prisoners may return home today. Tonight Sydney plans fireworks, and Rio expects 2.5 million revellers."
+  "2026-12-31": "The year ends with a pause and sorrow. A two-day truce holds in Ukraine, with no early reports of breaches. An avalanche buries a village in Indian Kashmir, and more than 60 people are feared dead. Rescue teams rush there. In Turkey, a bus crash kills 23 travellers. Tonight Sydney plans fireworks, and Rio expects 2.5 million revellers."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -452,10 +452,69 @@
   "2026-12-28": "2026-12-29T06:45:00Z",
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
-  "2026-12-31": "2026-12-31T06:45:00Z",
+  "2026-12-31": "2026-12-31T10:44:00Z",
   "2027-01-01": "2026-12-31T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T10:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "Avalanche in Kashmir",
+   "line": "An avalanche buries a village in Indian Kashmir.",
+   "why": "More than 60 people are feared dead after an avalanche buried a village in Gurez valley, Indian Kashmir. Rescue teams have been rushed there. A storm has already killed at least 30 people in the region.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T10:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Trump weighs new Iran strikes",
+   "line": "US media say Trump is weighing new strikes on Iran.",
+   "why": "The New York Times and Axios report Trump is weighing new strikes on Iran after a meeting at Mar-a-Lago. Brent crude rose more than 4 percent, topping $88 a barrel. Tehran says its forces are loaded and locked.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2026-12-31T10:44:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Ukraine regains land in 2026",
+   "line": "Ukraine says it won back more land than in three years.",
+   "why": "Commander-in-Chief Mykhailo Drapatyi says Ukraine regained more land in 2026 than in the past three years combined. The Defense Ministry counts over 1,200 square kilometres and 73 settlements.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukrainian-forces-regain-more-territory-in-2026-than-in-previous-3-years-altogether-commander-in-chief-says/"
+    }
+   ]
+  },
   {
    "day": "2026-12-31",
    "at": "2026-12-31T06:45:00Z",
@@ -499,7 +558,7 @@
    "at": "2026-12-31T06:45:00Z",
    "n": 3,
    "group": "world",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "Turkey bus crash: 23",
    "line": "A tour bus falls off an icy road in Turkey, killing 23.",
@@ -7064,7 +7123,7 @@
   },
   "2026-12-31": {
    "topics": "Ukraine truce, Turkey bus crash",
-   "text": "A New Year truce starts in Ukraine, a bus crash in Turkey kills 23, António Guterres leaves the UN and the world gets ready to welcome 2027."
+   "text": "A New Year truce holds in Ukraine, an avalanche buries a village in Indian Kashmir and a bus crash kills 23 in Turkey on the last day of 2026."
   },
   "2027-01-01": {
    "topics": "New Year 2027, Greece social ban",
