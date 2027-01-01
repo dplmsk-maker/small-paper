@@ -410,7 +410,7 @@
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
-  "2027-01-01": "A calm day brings new rules and hopes for talks. Britain bans tobacco sales to anyone born from 2009. The EU bans Russian LNG, and Russia loses its largest LNG market. Cuba says serious talks with the US are possible. The Ukraine truce is mostly holding and ends at 11:01 p.m. Kyiv time tonight."
+  "2027-01-01": "A quiet New Year's Day brings new rules and hopes for talks. Britain bans tobacco sales to anyone born from 2009. The EU stops Russian LNG imports, and Cuba says serious talks with the US are possible. Rescuers in Kashmir have recovered about 30 bodies from an avalanche. Tonight the Ukraine truce ends at 11:01 p.m. Kyiv time."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -455,11 +455,62 @@
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
-  "2027-01-01": "2027-01-01T10:44:00Z",
+  "2027-01-01": "2027-01-01T14:44:00Z",
   "2027-01-02": "2027-01-01T06:47:00Z",
   "2027-02": "2027-01-01T06:47:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T14:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Canada car tariffs rise to 35%",
+   "line": "The US raises car tariffs on Canada from 25% to 35%.",
+   "why": "The White House raised duties on passenger cars and car parts from Canada to 35%, up from 25%. Trump said a deal with Canada will probably come, but little progress was made at December trade talks.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T14:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Kashmir avalanche, 30 bodies",
+   "line": "An avalanche buried a remote village in Indian Kashmir.",
+   "why": "About 30 bodies are recovered from Gurez Valley in Kashmir, and 25 to 28 people are missing. Officials first feared 65 dead, and the toll is not yet final.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T14:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "US minimum wages rise",
+   "line": "Sixteen US states raise minimum wages on January 1.",
+   "why": "About 6.6 million US workers start the year with a bigger paycheck, as 16 states raise their minimum wages. Michigan has the biggest jump, to $15 an hour, and the federal minimum stays at $7.25.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us"
+    }
+   ]
+  },
   {
    "day": "2027-01-01",
    "at": "2027-01-01T10:44:00Z",
@@ -557,7 +608,7 @@
    "main": true,
    "place": "",
    "short": "Truce largely holds",
-   "line": "A New Year truce in Ukraine is mostly holding",
+   "line": "Ukraine says Russia broke the truce 5,000+ times.",
    "why": "The 48-hour New Year truce between Russia and Ukraine appears to be largely holding. Each side has reported some breaks, and a drone strike on a car killed one man in Kharkiv on Thursday.",
    "links": [
     {
@@ -7566,7 +7617,7 @@
   },
   "2027-01-01": {
    "topics": "Iran strikes, Ukraine truce",
-   "text": "Britain bans tobacco sales to people born from 2009, Russia loses its largest LNG market, Cuba says talks with the US are possible."
+   "text": "Rescuers recover about 30 bodies in Kashmir avalanche. Canada car tariffs rise to 35%. Ukraine truce ends at 11:01 p.m. Kyiv time."
   },
   "2027-01-02": {
    "topics": "Premier League, darts semi-finals",
