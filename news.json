@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2027-01-01",
-  "at": "2027-01-01T06:47:00Z",
+  "at": "2027-01-01T18:45:00Z",
   "items": [
    {
     "group": "World",
@@ -86,11 +86,11 @@
    },
    {
     "group": "War in Ukraine",
-    "value": "₴45.36",
+    "value": "₴45.18",
     "label": "one US dollar in Ukraine",
     "url": "https://bank.gov.ua/en/markets/exchangerates",
-    "move": "up",
-    "was": "₴45.23"
+    "move": "down",
+    "was": "₴45.36"
    },
    {
     "group": "AI",
@@ -294,19 +294,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$49,084",
+    "value": "$49,040",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
     "move": "down",
-    "was": "$51,131"
+    "was": "$49,084"
    },
    {
     "group": "Crypto",
-    "value": "$1,579",
+    "value": "$1,615",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "down",
-    "was": "$1,647"
+    "move": "up",
+    "was": "$1,579"
    },
    {
     "group": "Crypto",
@@ -318,11 +318,11 @@
    },
    {
     "group": "Crypto",
-    "value": "$59",
+    "value": "$61",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "down",
-    "was": "$61"
+    "move": "up",
+    "was": "$59"
    },
    {
     "group": "Crypto",
@@ -371,7 +371,7 @@
   "2026-12-29": "UN chief condemns US strikes on Cuba",
   "2026-12-30": "Kyiv loses power before New Year truce",
   "2026-12-31": "New Year truce begins in Ukraine",
-  "2027-01-01": "Trump signals no new Iran strike yet"
+  "2027-01-01": "Avalanches kill 72 in Indian Kashmir"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -410,7 +410,7 @@
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
-  "2027-01-01": "A quiet New Year's Day brings new rules and hopes for talks. Britain bans tobacco sales to anyone born from 2009. The EU stops Russian LNG imports, and Cuba says serious talks with the US are possible. Rescuers in Kashmir have recovered about 30 bodies from an avalanche. Tonight the Ukraine truce ends at 11:01 p.m. Kyiv time."
+  "2027-01-01": "A heavy New Year's Day brings loss in Asia and Gaza. Two avalanches in Indian Kashmir leave 72 people dead. Health officials say Israeli strikes kill 18 people in Gaza. In Kyiv, a tower block fire takes three lives. China proposes strict rules for AI. Britain counts the fewest Channel boat arrivals in six years."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -445,7 +445,7 @@
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
   "2026-12": "2027-01-01T06:47:00Z",
-  "2027-01": "2027-01-01T06:47:00Z",
+  "2027-01": "2027-01-01T18:45:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2027-01-01T06:47:00Z",
@@ -455,11 +455,96 @@
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
-  "2027-01-01": "2027-01-01T14:44:00Z",
-  "2027-01-02": "2027-01-01T06:47:00Z",
+  "2027-01-01": "2027-01-01T18:45:00Z",
+  "2027-01-02": "2027-01-01T18:45:00Z",
   "2027-02": "2027-01-01T06:47:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T18:45:00Z",
+   "n": 1,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "China drafts AI law",
+   "line": "China plans a strict law to keep AI under control.",
+   "why": "China has released a draft law that would make AI companies keep their systems under control, with penalties such as fines. The draft also backs AI development and may still change.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T18:45:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Norway pledges €7bn to Ukraine",
+   "line": "Norway will give Ukraine 7 billion euros for defence.",
+   "why": "Norway will set aside 7 billion euros for Ukraine's defence this year, President Volodymyr Zelensky says. That is no less than Norway's military help in 2026.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-polytics/4201032-norway-to-allocate-eur-7b-for-ukraines-defense-this-year-zelensky.html"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T18:45:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Kyiv tower block fire kills 3",
+   "line": "A fire in a Kyiv tower block kills 3, two of them children.",
+   "why": "A fire in a 28-storey block of flats in Kyiv killed three people, including two children, on Friday. Four people were hurt and 72 evacuated. The cause is being investigated.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/new-years-day-apartment-block-fire-kills-3-in-kyiv-including-2-children/"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T18:45:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Channel boat arrivals fall",
+   "line": "Fewer people reach Britain in small boats.",
+   "why": "Arrivals in Britain across the English Channel fell to 25,636 in 2026, government figures show. That is 38% fewer than in 2025 and the lowest total in six years.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T18:45:00Z",
+   "n": 5,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Cuba shows bombed drone site",
+   "line": "Cuba says drones at a bombed site were only for defence.",
+   "why": "Cuba showed reporters a military site near Havana that US bombs hit on Monday. Officials confirm drones were made there, for defence only. President Trump says they were attack drones.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence"
+    }
+   ]
+  },
   {
    "day": "2027-01-01",
    "at": "2027-01-01T14:44:00Z",
@@ -482,15 +567,15 @@
    "at": "2027-01-01T14:44:00Z",
    "n": 2,
    "group": "world",
-   "main": false,
+   "main": true,
    "place": "",
-   "short": "Kashmir avalanche, 30 bodies",
-   "line": "An avalanche buried a remote village in Indian Kashmir.",
-   "why": "About 30 bodies are recovered from Gurez Valley in Kashmir, and 25 to 28 people are missing. Officials first feared 65 dead, and the toll is not yet final.",
+   "short": "Avalanches kill 72",
+   "line": "Two avalanches kill 72 people in Indian Kashmir.",
+   "why": "Two avalanches in Indian-administered Kashmir killed 72 people this week, most of them in Gund Gul Sheikh village. People are still missing in the remote mountain area.",
    "links": [
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
     }
    ]
   },
@@ -569,13 +654,13 @@
    "group": "world",
    "main": false,
    "place": "",
-   "short": "12 killed in Gaza strikes",
-   "line": "Strikes across Gaza kill 12 people, officials say.",
-   "why": "Gaza health officials say 12 died in three strikes, including a woman and two children. At least 1,851 people have been killed since the October 2025 ceasefire.",
+   "short": "Gaza strikes kill 18",
+   "line": "Israeli strikes kill 18 people in Gaza, officials say.",
+   "why": "Israeli strikes killed at least 18 people across Gaza on Friday, including seven from one family, local health officials say. Israel's army says it targeted Hamas members.",
    "links": [
     {
-     "name": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508"
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
     }
    ]
   },
@@ -584,7 +669,7 @@
    "at": "2027-01-01T06:47:00Z",
    "n": 1,
    "group": "world",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "No Iran strike for now",
    "line": "Trump says no new attack on Iran is about to happen",
@@ -608,16 +693,12 @@
    "main": true,
    "place": "",
    "short": "Truce largely holds",
-   "line": "Ukraine says Russia broke the truce 5,000+ times.",
-   "why": "The 48-hour New Year truce between Russia and Ukraine appears to be largely holding. Each side has reported some breaks, and a drone strike on a car killed one man in Kharkiv on Thursday.",
+   "line": "Ukraine says Russian attacks kill 6 despite the truce.",
+   "why": "Russian attacks killed six people across Ukraine despite the New Year truce, Ukraine's military says. Ukraine reports over 5,700 Russian breaches. Russia accuses Ukraine of over 4,000.",
    "links": [
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace"
-    },
-    {
      "name": "PBS News",
-     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+     "url": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations"
     }
    ]
   },
@@ -7337,7 +7418,7 @@
  },
  "tomorrow": {
   "day": "2027-01-02",
-  "text": "A day of sport follows the holiday. In England, Arsenal, Liverpool and Manchester United all play. In London, darts players meet in the world semi-finals. American football brings two NFL games and several college bowls. The New Year truce in Ukraine is over by then, and the next one is planned for January 6.",
+  "text": "A day of sport follows the holiday. In England, Arsenal, Liverpool and Manchester United are due to play. In London, darts players meet in the world semi-finals. In the US, two NFL games and more college bowls are planned. The New Year truce in Ukraine is over, and the next one is planned for January 6.",
   "picks": {
    "video": {
     "short": "Darts evening highlights",
@@ -7351,6 +7432,13 @@
     "title": "Expected: Queen, We Are The Champions",
     "url": "https://www.youtube.com/watch?v=04854XqcfCY",
     "about": "Queen's We Are The Champions is one of the best-known songs in sport. The official remastered video shows the British band with singer Freddie Mercury, and it fits a day full of big games."
+   },
+   "release": {
+    "short": "The Rockford Files",
+    "title": "The Rockford Files, expected",
+    "about": "The Rockford Files returns as a new NBC series, expected on Saturday at 8 p.m. David Boreanaz stars in this revival of the detective show, a choice for the evening after a day of sport.",
+    "by": "NBC",
+    "url": "https://www.youtube.com/watch?v=oDIRMsrnAEU"
    }
   },
   "items": [
@@ -7616,8 +7704,8 @@
    "text": "A New Year truce starts in Ukraine, an avalanche in Indian Kashmir leaves over 60 feared dead and the world greets 2027 with fireworks."
   },
   "2027-01-01": {
-   "topics": "Iran strikes, Ukraine truce",
-   "text": "Rescuers recover about 30 bodies in Kashmir avalanche. Canada car tariffs rise to 35%. Ukraine truce ends at 11:01 p.m. Kyiv time."
+   "topics": "Kashmir avalanche, Gaza strikes",
+   "text": "Avalanches in Kashmir leave 72 dead. Israeli strikes kill 18 in Gaza, a Kyiv tower fire kills three, and China drafts a strict law to control AI."
   },
   "2027-01-02": {
    "topics": "Premier League, darts semi-finals",
@@ -8990,6 +9078,22 @@
     {
      "n": 4,
      "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Avalanches kill 72",
+     "line": "Two avalanches kill 72 people in Indian Kashmir.",
+     "why": "Two avalanches in Indian-administered Kashmir killed 72 people this week, most of them in Gund Gul Sheikh village. People are still missing in the remote mountain area.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+      }
+     ],
+     "from": "2027-01-01"
+    },
+    {
+     "n": 5,
+     "group": "world",
      "main": true,
      "place": "United States",
      "short": "A new US Congress",
@@ -9007,7 +9111,7 @@
      ]
     },
     {
-     "n": 5,
+     "n": 6,
      "group": "ukraine",
      "main": true,
      "place": "Ukraine",
@@ -9022,7 +9126,7 @@
      ]
     },
     {
-     "n": 6,
+     "n": 7,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -9037,7 +9141,7 @@
      ]
     },
     {
-     "n": 7,
+     "n": 8,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -9056,7 +9160,7 @@
      ]
     },
     {
-     "n": 8,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "World",
@@ -9075,7 +9179,7 @@
      ]
     },
     {
-     "n": 9,
+     "n": 10,
      "group": "world",
      "main": false,
      "place": "Europe",
@@ -9090,7 +9194,7 @@
      ]
     },
     {
-     "n": 10,
+     "n": 11,
      "group": "ukraine",
      "main": false,
      "place": "Europe",
@@ -9109,7 +9213,7 @@
      ]
     },
     {
-     "n": 11,
+     "n": 12,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -9124,7 +9228,7 @@
      ]
     },
     {
-     "n": 12,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "Germany",
@@ -9139,7 +9243,7 @@
      ]
     },
     {
-     "n": 13,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -9154,7 +9258,7 @@
      ]
     },
     {
-     "n": 14,
+     "n": 15,
      "group": "world",
      "main": false,
      "place": "Switzerland",
@@ -9169,7 +9273,7 @@
      ]
     },
     {
-     "n": 15,
+     "n": 16,
      "group": "world",
      "main": false,
      "place": "Kyrgyzstan",
@@ -9184,7 +9288,7 @@
      ]
     },
     {
-     "n": 16,
+     "n": 17,
      "group": "world",
      "main": false,
      "place": "Germany",
@@ -10091,7 +10195,7 @@
   "2026-12-29": "globe",
   "2026-12-30": "cold",
   "2026-12-31": "smoke",
-  "2027-01-01": "fireworks"
+  "2027-01-01": "smoke"
  },
  "questions": {
   "2026-12-26": {
@@ -10263,8 +10367,8 @@
    "a": "Yes, Russia and Ukraine have begun a two-day ceasefire, and Russia's Defense Ministry says its forces will observe it. The US military is monitoring it, and there were no immediate reports of breaches. It is short: it is due to end late on 1 January. The earlier Christmas truce saw reported violations, so nobody knows yet how well this one will hold."
   },
   "2027-01-01": {
-   "short": "Will the US attack Iran?",
-   "a": "Not right now, says US President Donald Trump: he calls nothing imminent, but adds that Iran is misbehaving and that he would not announce a strike. US media reported that he discussed new attacks with his security team. Iran's foreign minister says his country is ready for war. Nobody knows yet what Trump will decide."
+   "short": "How bad are the avalanches?",
+   "a": "Very bad: officials in India say two avalanches in Indian-administered Kashmir killed 72 people this week. Most died in Gund Gul Sheikh village and 13 in nearby Abdulahan, both remote mountain places that were cut off. Some people are still missing, and the exact date of the Abdulahan slide is not yet confirmed."
   },
   "2027-01-02": {
    "short": "When is the next truce?",
