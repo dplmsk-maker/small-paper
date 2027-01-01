@@ -410,7 +410,7 @@
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
-  "2027-01-01": "A new year opens with hope in some places and tension in others. A truce in Ukraine is largely holding and is set to end tonight. Donald Trump says no new attack on Iran is imminent. A 15 percent US tariff on copper starts. And across Europe, crowds welcome 2027 with fireworks and hopes for peace."
+  "2027-01-01": "A calm day brings new rules and hopes for talks. Britain bans tobacco sales to anyone born from 2009. The EU bans Russian LNG, and Russia loses its largest LNG market. Cuba says serious talks with the US are possible. The Ukraine truce is mostly holding and ends at 11:01 p.m. Kyiv time tonight."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -455,11 +455,79 @@
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
-  "2027-01-01": "2027-01-01T06:47:00Z",
+  "2027-01-01": "2027-01-01T10:44:00Z",
   "2027-01-02": "2027-01-01T06:47:00Z",
   "2027-02": "2027-01-01T06:47:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T10:44:00Z",
+   "n": 1,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Russia loses top LNG market",
+   "line": "The EU stops all imports of Russian LNG from today.",
+   "why": "The EU ban on Russian LNG took effect on January 1. The EU was Russia's largest LNG market, worth an estimated 11 billion euros in 2026, and Russia is struggling to find new buyers.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/russia-loses-largest-lng-market-as-eu-ban-takes-effect/"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T10:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "US-Cuba talks possible",
+   "line": "Cuba says serious talks with the US could happen.",
+   "why": "Cuba's deputy foreign minister says serious talks with Washington are possible after a US strike on Havana. Cuba says the US must respect its sovereignty and international law.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T10:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "UK tobacco sales ban starts",
+   "line": "Britain's generational tobacco sales ban starts today.",
+   "why": "From today, shops in Britain cannot sell cigarettes to anyone born on or after 1 January 2009. Britain is the first country in Europe to enforce such a ban, after the Maldives in 2025.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2055220/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T10:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "12 killed in Gaza strikes",
+   "line": "Strikes across Gaza kill 12 people, officials say.",
+   "why": "Gaza health officials say 12 died in three strikes, including a woman and two children. At least 1,851 people have been killed since the October 2025 ceasefire.",
+   "links": [
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508"
+    }
+   ]
+  },
   {
    "day": "2027-01-01",
    "at": "2027-01-01T06:47:00Z",
@@ -7498,7 +7566,7 @@
   },
   "2027-01-01": {
    "topics": "Iran strikes, Ukraine truce",
-   "text": "Trump says no new strike on Iran is imminent, a New Year truce in Ukraine largely holds, a US copper tariff starts and Europe welcomes 2027."
+   "text": "Britain bans tobacco sales to people born from 2009, Russia loses its largest LNG market, Cuba says talks with the US are possible."
   },
   "2027-01-02": {
    "topics": "Premier League, darts semi-finals",
