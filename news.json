@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2026-12-31",
-  "at": "2026-12-31T18:44:00Z",
+  "checked": "2027-01-01",
+  "at": "2027-01-01T06:47:00Z",
   "items": [
    {
     "group": "World",
@@ -370,7 +370,8 @@
   "2026-12-28": "US strikes Cuba as Europe urges calm",
   "2026-12-29": "UN chief condemns US strikes on Cuba",
   "2026-12-30": "Kyiv loses power before New Year truce",
-  "2026-12-31": "New Year truce begins in Ukraine"
+  "2026-12-31": "New Year truce begins in Ukraine",
+  "2027-01-01": "Trump signals no new Iran strike yet"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -408,7 +409,8 @@
   "2026-12-28": "A day of strikes and alarm. US forces hit military sites in Havana, Cuba, and airlines halt flights there. Europe urges restraint. Gaza's Health Ministry says the war's death toll reaches 75,000. Ukraine warns of a coming Russian strike, and Putin admits a Russian missile entered Finland. A US storm kills three.",
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
-  "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir leaves more than 60 people feared dead. In Pakistan an attack kills 18 soldiers. Yet fireworks light up Sydney and Auckland as people around the world greet 2027."
+  "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
+  "2027-01-01": "A new year opens with hope in some places and tension in others. A truce in Ukraine is largely holding and is set to end tonight. Donald Trump says no new attack on Iran is imminent. A 15 percent US tariff on copper starts. And across Europe, crowds welcome 2027 with fireworks and hopes for peace."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -442,20 +444,208 @@
   "2026-11-27": "2026-12-25T18:19:00Z",
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
-  "2026-12": "2026-12-31T18:44:00Z",
-  "2027-01": "2026-12-25T18:19:00Z",
+  "2026-12": "2027-01-01T06:47:00Z",
+  "2027-01": "2027-01-01T06:47:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
-  "2027": "2026-12-25T19:46:00Z",
+  "2027": "2027-01-01T06:47:00Z",
   "2026": "2026-12-28T18:44:00Z",
   "2026-12-27": "2026-12-28T06:45:00Z",
   "2026-12-28": "2026-12-29T06:45:00Z",
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
-  "2026-12-31": "2026-12-31T18:44:00Z",
-  "2027-01-01": "2026-12-31T18:44:00Z"
+  "2026-12-31": "2027-01-01T06:47:00Z",
+  "2027-01-01": "2027-01-01T06:47:00Z",
+  "2027-01-02": "2027-01-01T06:47:00Z",
+  "2027-02": "2027-01-01T06:47:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "No Iran strike for now",
+   "line": "Trump says no new attack on Iran is about to happen",
+   "why": "US President Donald Trump says there is \"nothing imminent\" about new strikes on Iran. Hours before, Iran's foreign minister said his country is ready to go back to war.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    },
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "Truce largely holds",
+   "line": "A New Year truce in Ukraine is mostly holding",
+   "why": "The 48-hour New Year truce between Russia and Ukraine appears to be largely holding. Each side has reported some breaks, and a drone strike on a car killed one man in Kharkiv on Thursday.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace"
+    },
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "US taxes copper imports",
+   "line": "A new US tax on copper from abroad starts",
+   "why": "The US now has a 15% tariff on refined copper from other countries, and it is to double in 2028. Copper is used in wires, homes and the data centres behind AI.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Europe welcomes 2027",
+   "line": "Crowds across Europe welcome 2027 with fireworks",
+   "why": "Crowds from Paris to Rome welcomed 2027 with fireworks and hopes for peace. In Paris, hundreds of thousands stood on the Champs-Élysées in the rain, and France sent out 93,000 police.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 5,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Kyiv wants 100 new F-16s",
+   "line": "Ukraine talks with the US about 100 new F-16 jets",
+   "why": "President Zelensky says Ukraine is negotiating with the US for 100 new F-16 fighter jets. Swedish Gripen jets are expected in February to help stop Russian glide bombs.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4200843-ukraine-in-talks-with-us-on-delivery-of-100-new-f16-fighter-jets-zelensky.html"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 6,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "UK clean power grows",
+   "line": "Britain used more power in 2026, covered by clean energy",
+   "why": "Britain used about 1.5% more electricity in 2026, mostly for electric cars, data centres and cooling. Record output from wind, sun and other renewables covered all of the extra demand.",
+   "links": [
+    {
+     "name": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 7,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Macron's last New Year speech",
+   "line": "In France, Macron gives his last New Year speech",
+   "why": "French President Emmanuel Macron used his last New Year speech to say that history will judge his 10 years. A new president takes over in May, because Macron can't run again.",
+   "links": [
+    {
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 8,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Xi calls Taiwan to unite",
+   "line": "China's leader asks people in Taiwan to back unity",
+   "why": "China's President Xi Jinping asked more people in Taiwan to support \"reunification\" with China, but gave no date. Taiwan rejects China's claim and says only its own people can decide.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 9,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "US targets ties to Cuba",
+   "line": "In the US, Trump orders a check on ties to Cuba",
+   "why": "US President Donald Trump told his attorney general to study using a 1954 anti-communist law against people and groups involved with Cuba's government. The order names nobody.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba"
+    }
+   ]
+  },
+  {
+   "day": "2026-12-31",
+   "at": "2027-01-01T06:47:00Z",
+   "n": 10,
+   "group": "ai",
+   "main": false,
+   "place": "",
+   "short": "AI tackles a famous puzzle",
+   "line": "OpenAI's AI finds math that experts find strange",
+   "why": "TechCrunch reports that AI agents from OpenAI solved the Riemann hypothesis, a famous open problem in math. Even top experts say they don't fully understand the new method yet.",
+   "links": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    }
+   ]
+  },
   {
    "day": "2026-12-31",
    "at": "2026-12-31T18:44:00Z",
@@ -633,17 +823,13 @@
    "group": "world",
    "main": true,
    "place": "",
-   "short": "Avalanche in Kashmir",
-   "line": "Over 60 feared dead in an avalanche in Indian Kashmir.",
-   "why": "More than 60 people are feared dead after an avalanche buried a village in Gurez valley, Indian Kashmir. Rescue teams have been rushed there. A storm has already killed at least 30 people in the region.",
+   "short": "65 die in avalanche",
+   "line": "An avalanche in Indian Kashmir kills at least 65",
+   "why": "An avalanche buried GG Sheikh, a remote village in Indian Kashmir, after days of heavy snow. An Indian minister says at least 65 people were killed. Bad weather makes it hard to recover the bodies.",
    "links": [
     {
-     "name": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
-    },
-    {
-     "name": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/avalanche-hits-himalayan-village-in-kashmir-after-heavy-snowfall-killing-at-least-65-people"
     }
    ]
   },
@@ -7006,12 +7192,8 @@
     "url": "https://www.youtube.com/watch?v=3Cr3102NSyI",
     "by": "Netflix"
    }
-  }
- },
- "tomorrow": {
-  "day": "2027-01-01",
-  "text": "A new year starts with new rules and roles. At the UN, Catherine Pollard is due to take over temporarily, the first woman in charge. Greece bans social media accounts for children under 15. The Ukraine truce is planned to end late at night. In Budapest, a candlelight vigil is planned for a Roma girl shot dead.",
-  "picks": {
+  },
+  "2027-01-01": {
    "video": {
     "short": "New Year's Concert preview",
     "title": "Expected: New Year's Concert",
@@ -7032,20 +7214,39 @@
     "by": "Netflix",
     "url": "https://www.youtube.com/watch?v=OCdw-QVXUbU"
    }
+  }
+ },
+ "tomorrow": {
+  "day": "2027-01-02",
+  "text": "A day of sport follows the holiday. In England, Arsenal, Liverpool and Manchester United all play. In London, darts players meet in the world semi-finals. American football brings two NFL games and several college bowls. The New Year truce in Ukraine is over by then, and the next one is planned for January 6.",
+  "picks": {
+   "video": {
+    "short": "Darts evening highlights",
+    "title": "Expected: A marathon session, darts world championship day 17 highlights",
+    "by": "Professional Darts Corporation",
+    "url": "https://www.youtube.com/watch?v=oqu05dTlwHs",
+    "about": "The Professional Darts Corporation shows the best moments of one long evening at the World Darts Championship in London. It is a good warm-up for the semi-finals on Saturday."
+   },
+   "music": {
+    "short": "We Are The Champions",
+    "title": "Expected: Queen, We Are The Champions",
+    "url": "https://www.youtube.com/watch?v=04854XqcfCY",
+    "about": "Queen's We Are The Champions is one of the best-known songs in sport. The official remastered video shows the British band with singer Freddie Mercury, and it fits a day full of big games."
+   }
   },
   "items": [
    {
     "n": 1,
-    "group": "world",
-    "main": false,
+    "group": "ukraine",
+    "main": true,
     "place": "",
-    "short": "Vigil for a girl in Budapest",
-    "line": "A vigil in Hungary is planned for a girl who was shot.",
-    "why": "A candlelight vigil is planned in Budapest, Hungary, for a 9-year-old Roma girl who was shot dead in her home in a village in the west of the country.",
+    "short": "New Year truce runs out",
+    "line": "The New Year truce in Ukraine is over",
+    "why": "The 48-hour New Year truce between Russia and Ukraine runs out as Saturday begins. Another one is planned from January 6 to 8, for Orthodox Christmas.",
     "links": [
      {
-      "name": "Dawn",
-      "url": "https://www.dawn.com/news/2055012/man-shoots-dead-9-year-old-roma-girl-in-hungary-shocking-nation"
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
      }
     ]
    },
@@ -7054,28 +7255,28 @@
     "group": "world",
     "main": true,
     "place": "",
-    "short": "A caretaker leads UN",
-    "line": "In New York, a woman takes charge of the UN for a while.",
-    "why": "Catherine Pollard of Guyana is due to lead the United Nations for two months from Friday. The big powers could not agree on a new chief, and the UN also faces a serious money crisis.",
+    "short": "Big English matches",
+    "line": "Arsenal, Liverpool and Man United play in England",
+    "why": "In England's Premier League, Manchester United visit Brighton, Arsenal host Ipswich and Liverpool host Coventry. Bournemouth and Aston Villa play the late game.",
     "links": [
      {
-      "name": "PBS News",
-      "url": "https://www.pbs.org/newshour/world/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers"
+      "name": "Betfred",
+      "url": "https://insights.betfred.com/football/fixtures/02-01-2027/"
      }
     ]
    },
    {
     "n": 3,
-    "group": "ukraine",
-    "main": true,
+    "group": "world",
+    "main": false,
     "place": "",
-    "short": "Truce due to end",
-    "line": "The New Year truce in Ukraine is set to end at night.",
-    "why": "The New Year truce between Russia and Ukraine is planned to run until 11:01 pm on 1 January, covering all of Ukraine and the Black Sea. Another is planned from 5 to 7 January.",
+    "short": "Darts semi-finals in London",
+    "line": "London hosts the darts world semi-finals",
+    "why": "The World Darts Championship in London reaches its semi-finals on Saturday evening at Alexandra Palace.",
     "links": [
      {
-      "name": "Ukrinform",
-      "url": "https://www.ukrinform.net/rubric-ato/4200525-new-year-ceasefire-to-cover-all-of-ukraine-and-black-sea.html"
+      "name": "Ticket-Compare",
+      "url": "https://ticket-compare.com/2026-27-paddy-power-world-darts-championship-evening-session-2x-semi-finals-matches-alexandra-palace-evening-2-jan-2027-1636115"
      }
     ]
    },
@@ -7084,13 +7285,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Greece bans social media, u15",
-    "line": "Greece stops children under 15 from having social accounts.",
-    "why": "From 1 January, children under 15 in Greece may no longer hold social media accounts. Platforms must check ages and can be fined. It is the first nationwide ban of this kind in the EU.",
+    "short": "Two NFL games on Saturday",
+    "line": "In the US, two NFL games are on Saturday",
+    "why": "The US football league NFL plays two games on Saturday in week 17, shown on NBC and Peacock. The Kansas City Chiefs are due to play at the Los Angeles Chargers.",
     "links": [
      {
-      "name": "PBS News",
-      "url": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day"
+      "name": "NBC Sports",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nbc-peacock-will-broadcast-week-17-doubleheader-on-saturday-january-2"
      }
     ]
    },
@@ -7099,13 +7300,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Lithuania takes EU role",
-    "line": "Lithuania starts to lead talks of EU governments.",
-    "why": "Lithuania takes over the EU Council presidency from Ireland for six months. Its priorities include defence and security, Ukraine, new members joining and the next EU budget.",
+    "short": "More college bowl games",
+    "line": "In the US, college teams play more bowl games",
+    "why": "US college football goes on with several bowl games on Saturday. Oklahoma meets Wisconsin in the Citrus Bowl, and Iowa State meets LSU in the Liberty Bowl.",
     "links": [
      {
-      "name": "LRT",
-      "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+      "name": "Deseret News",
+      "url": "https://www.deseret.com/sports/2026/12/27/sports-on-the-air-heres-what-games-are-on-tv-and-radio-for-the-week-of-dec-27-jan-2/"
      }
     ]
    },
@@ -7114,28 +7315,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Old films and books go free",
-    "line": "In the US, works from 1931 become free for all to use.",
-    "why": "On 1 January, US copyright ends on works from 1931, including the films City Lights and Dracula. In many other countries, works by authors who died in 1956, such as A. A. Milne, become free.",
+    "short": "Junior ice hockey last eight",
+    "line": "Young ice hockey teams play quarter-finals",
+    "why": "The world junior ice hockey championship reaches the last eight, with four quarter-final games on Saturday.",
     "links": [
      {
-      "name": "Public Domain Review",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
-     }
-    ]
-   },
-   {
-    "n": 7,
-    "group": "world",
-    "main": false,
-    "place": "",
-    "short": "US college football playoffs",
-    "line": "Three big college football games are played in the US.",
-    "why": "Three US college football playoff quarterfinals are set for 1 January: Iowa plays Notre Dame, BYU plays Georgia and Texas plays Wake Forest.",
-    "links": [
-     {
-      "name": "NBC Washington",
-      "url": "https://www.nbcwashington.com/news/sports/ncaaf/cfp-quarterfinals-schedule-bracket-bowl-game-locations/4199184/"
+      "name": "Deseret News",
+      "url": "https://www.deseret.com/sports/2026/12/27/sports-on-the-air-heres-what-games-are-on-tv-and-radio-for-the-week-of-dec-27-jan-2/"
      }
     ]
    }
@@ -7279,8 +7465,8 @@
    "text": "World news of November 2026: Democrats win the US Congress, COP31 ends without a deal, Trump, Xi and Putin meet, and a strike kills 72 in Ukraine."
   },
   "2027-01": {
-   "topics": "truces, Nigeria votes, Davos",
-   "text": "What to expect in January 2027: two truces in Ukraine, a new US Congress, a vote in Nigeria, Davos, the CES tech show and the peak of El Niño."
+   "topics": "Ukraine truce, Iran, Nigeria vote",
+   "text": "January 2027: a truce in Ukraine, the first woman to lead the UN, a US copper tariff, the CES tech show, a vote in Nigeria and the Davos meeting."
   },
   "2026": {
    "topics": "Iran war, El Niño, AI, World Cup",
@@ -7311,14 +7497,22 @@
    "text": "A New Year truce starts in Ukraine, an avalanche in Indian Kashmir leaves over 60 feared dead and the world greets 2027 with fireworks."
   },
   "2027-01-01": {
-   "topics": "New Year 2027, Greece social ban",
-   "text": "On 1 January 2027, a caretaker leads the UN, Lithuania takes over the EU Council, Greece bans social media for under-15s and old works become free."
+   "topics": "Iran strikes, Ukraine truce",
+   "text": "Trump says no new strike on Iran is imminent, a New Year truce in Ukraine largely holds, a US copper tariff starts and Europe welcomes 2027."
+  },
+  "2027-01-02": {
+   "topics": "Premier League, darts semi-finals",
+   "text": "Premier League games, the darts world semi-finals and NFL football fill Saturday, as Ukraine's New Year truce runs out before the next one on January 6."
+  },
+  "2027-02": {
+   "topics": "Super Bowl, ski worlds, eclipse",
+   "text": "What to expect in February 2027: the Super Bowl, ski and biathlon world titles, a solar eclipse and five years of full war in Ukraine."
   }
  },
  "months": {
   "2026-12": {
    "head": "US strikes Cuba after Christmas truce",
-   "text": "A hard month ends with new shocks. US forces strike Cuba's capital. Russia and Ukraine swap about 3,400 prisoners and pause attacks for Christmas. In Israel, Gadi Eisenkot replaces Netanyahu. The strongest El Niño on record floods South America. A quake in China kills 62 people. And the UN will have its first woman leader.",
+   "text": "December ends with shocks and a pause. US forces strike Cuba's capital. Russia and Ukraine swap prisoners and pause attacks for Christmas and New Year. The strongest El Niño on record floods South America. And Catherine Pollard is chosen as the first woman to lead the UN.",
    "picks": {
     "video": {
      "short": "The biggest prisoner swap",
@@ -8593,9 +8787,8 @@
    ]
   },
   "2027-01": {
-   "head": "",
-   "text": "Ukraine and Russia plan two short truces, at New Year and at Orthodox Christmas. The new US Congress starts work under the Democrats. Catherine Pollard becomes the first woman to lead the UN. Nigeria votes on January 16, and leaders meet in Davos two days later. El Niño peaks and may bring floods and droughts. The big tech show CES opens on January 6.",
-   "ahead": true,
+   "head": "Ukraine truce opens the new year",
+   "text": "January opens with a truce in Ukraine and new rules in many places. Catherine Pollard becomes the first woman to lead the UN. A US tariff on copper starts. Trump says no attack on Iran is imminent. Still ahead are a second truce, the CES tech show, Nigeria's vote on January 16 and a big meeting in Davos.",
    "picks": {
     "video": {
      "short": "Blood and Bone, trailer",
@@ -8622,6 +8815,62 @@
     {
      "n": 1,
      "group": "world",
+     "main": false,
+     "place": "",
+     "short": "No Iran strike for now",
+     "line": "Trump says no new attack on Iran is about to happen",
+     "why": "US President Donald Trump says there is \"nothing imminent\" about new strikes on Iran. Hours before, Iran's foreign minister said his country is ready to go back to war.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+      },
+      {
+       "name": "Dawn",
+       "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes"
+      }
+     ],
+     "from": "2027-01-01"
+    },
+    {
+     "n": 2,
+     "group": "ukraine",
+     "main": false,
+     "place": "",
+     "short": "Truce largely holds",
+     "line": "A New Year truce in Ukraine is mostly holding",
+     "why": "The 48-hour New Year truce between Russia and Ukraine appears to be largely holding. Each side has reported some breaks, and a drone strike on a car killed one man in Kharkiv on Thursday.",
+     "links": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace"
+      },
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
+      }
+     ],
+     "from": "2027-01-01"
+    },
+    {
+     "n": 3,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "US taxes copper imports",
+     "line": "A new US tax on copper from abroad starts",
+     "why": "The US now has a 15% tariff on refined copper from other countries, and it is to double in 2028. Copper is used in wires, homes and the data centres behind AI.",
+     "links": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
+      }
+     ],
+     "from": "2027-01-01"
+    },
+    {
+     "n": 4,
+     "group": "world",
      "main": true,
      "place": "United States",
      "short": "A new US Congress",
@@ -8639,7 +8888,7 @@
      ]
     },
     {
-     "n": 2,
+     "n": 5,
      "group": "ukraine",
      "main": true,
      "place": "Ukraine",
@@ -8654,7 +8903,7 @@
      ]
     },
     {
-     "n": 3,
+     "n": 6,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -8669,7 +8918,7 @@
      ]
     },
     {
-     "n": 4,
+     "n": 7,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -8688,7 +8937,7 @@
      ]
     },
     {
-     "n": 5,
+     "n": 8,
      "group": "world",
      "main": false,
      "place": "World",
@@ -8707,7 +8956,7 @@
      ]
     },
     {
-     "n": 6,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "Europe",
@@ -8722,7 +8971,7 @@
      ]
     },
     {
-     "n": 7,
+     "n": 10,
      "group": "ukraine",
      "main": false,
      "place": "Europe",
@@ -8741,7 +8990,7 @@
      ]
     },
     {
-     "n": 8,
+     "n": 11,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -8756,7 +9005,7 @@
      ]
     },
     {
-     "n": 9,
+     "n": 12,
      "group": "world",
      "main": false,
      "place": "Germany",
@@ -8771,7 +9020,7 @@
      ]
     },
     {
-     "n": 10,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -8786,7 +9035,7 @@
      ]
     },
     {
-     "n": 11,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "Switzerland",
@@ -8801,7 +9050,7 @@
      ]
     },
     {
-     "n": 12,
+     "n": 15,
      "group": "world",
      "main": false,
      "place": "Kyrgyzstan",
@@ -8816,7 +9065,7 @@
      ]
     },
     {
-     "n": 13,
+     "n": 16,
      "group": "world",
      "main": false,
      "place": "Germany",
@@ -9194,9 +9443,8 @@
    ]
   },
   "2027": {
-   "head": "",
+   "head": "France heads for a new president",
    "text": "France chooses a new president in April, and Emmanuel Macron can't run again. Nigeria, Kenya and Argentina vote too. 2027 is very likely to be the hottest year on record. Brazil hosts the women's football World Cup, Britain the G20 and Ethiopia the climate summit. NASA plans to test new Moon ships. On August 2 the sun goes dark over Spain and Egypt.",
-   "ahead": true,
    "picks": {
     "video": {
      "short": "Zelda film, trailer",
@@ -9410,7 +9658,7 @@
      "why": "Kenya's election commission has set the general election for August 10. Voters choose the president and the parliament on the same day.",
      "links": [
       {
-       "name": "The Star, Kenya",
+       "name": "The Star Kenya",
        "url": "https://the-star.co.ke/news/2026-06-24-ebc-confirms-august-10-as-date-for-2027-general-election"
       }
      ]
@@ -9476,6 +9724,215 @@
      ]
     }
    ]
+  },
+  "2027-02": {
+   "head": "",
+   "text": "February brings big sport and the fifth anniversary of the full war in Ukraine. The Super Bowl is set for February 14. Skiers race in Switzerland and Sweden, and biathletes meet in Estonia. The Moon partly hides the sun on February 6. Ukraine expects Swedish fighter jets, and Blondie plans a new album.",
+   "ahead": true,
+   "picks": {
+    "video": {
+     "short": "Ice Age 6, trailer",
+     "title": "Ice Age: Boiling Point, official trailer",
+     "by": "Disney",
+     "url": "https://www.youtube.com/watch?v=e67Qtn_3hkc",
+     "about": "Disney shows the official trailer of Ice Age: Boiling Point, a new film in the Ice Age series. It is expected in cinemas on February 5, so the trailer gives a first look."
+    },
+    "music": {
+     "short": "Blondie, new album",
+     "title": "Blondie, Spectral Eyes. The album High Noon is expected on February 26",
+     "url": "https://www.youtube.com/watch?v=_Q1YKwCYb7Q",
+     "about": "The US band Blondie plans its album High Noon for February 26. You can already hear the song Spectral Eyes on the band's official video channel."
+    },
+    "release": {
+     "short": "Ice Age: Boiling Point",
+     "title": "Ice Age: Boiling Point, film, expected on February 5",
+     "by": "Disney",
+     "url": "https://www.youtube.com/watch?v=e67Qtn_3hkc",
+     "about": "The animated film Ice Age: Boiling Point from Disney is expected in cinemas on February 5. It brings the Ice Age series back to the big screen."
+    }
+   },
+   "items": [
+    {
+     "n": 1,
+     "group": "world",
+     "main": true,
+     "place": "",
+     "short": "Super Bowl in the US",
+     "line": "February 14: the Super Bowl is played in the US",
+     "why": "The Super Bowl, the biggest game in American football, is set for February 14 at SoFi Stadium in Inglewood, California.",
+     "links": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/das-sind-die-sport-highlights-2027,jahresvorschau-2027-sport-highlights-100.html"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Ski worlds in Switzerland",
+     "line": "February 1 to 14: ski worlds in Switzerland",
+     "why": "The Alpine Ski World Championships are planned in Crans-Montana, Switzerland, from February 1 to 14.",
+     "links": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/das-sind-die-sport-highlights-2027,jahresvorschau-2027-sport-highlights-100.html"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Biathlon worlds in Estonia",
+     "line": "February 7 to 21: biathlon worlds in Estonia",
+     "why": "The Biathlon World Championships, which mix skiing and shooting, are planned in Otepaa, Estonia, from February 7 to 21.",
+     "links": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/das-sind-die-sport-highlights-2027,jahresvorschau-2027-sport-highlights-100.html"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Nordic ski worlds in Sweden",
+     "line": "From February 24: Nordic ski worlds in Sweden",
+     "why": "The Nordic Ski World Championships are planned in Falun, Sweden, from February 24 to March 7.",
+     "links": [
+      {
+       "name": "Sportschau",
+       "url": "https://www.sportschau.de/das-sind-die-sport-highlights-2027,jahresvorschau-2027-sport-highlights-100.html"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "A ring-shaped solar eclipse",
+     "line": "February 6: the Moon covers most of the sun",
+     "why": "An annular solar eclipse is due on February 6. The Moon covers the middle of the sun and leaves a bright ring around it.",
+     "links": [
+      {
+       "name": "WordDisk",
+       "url": "https://worddisk.com/wiki/Solar_eclipse_of_February_6,_2027"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Japan tests a new rocket",
+     "line": "February 1: Japan plans a rocket test flight",
+     "why": "Japan plans a demo flight of its Epsilon S rocket from Uchinoura on February 1.",
+     "links": [
+      {
+       "name": "Starport",
+       "url": "https://starport.im/launches"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Japan plans a satellite launch",
+     "line": "February 27: Japan plans a satellite launch",
+     "why": "Japan plans to launch a satellite for its space defence agency from Tanegashima on February 27.",
+     "links": [
+      {
+       "name": "Starport",
+       "url": "https://starport.im/launches"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Ice Age returns to cinemas",
+     "line": "February 5: a new Ice Age film in US cinemas",
+     "why": "Disney's film Ice Age: Boiling Point is set to open in cinemas on February 5.",
+     "links": [
+      {
+       "name": "YouTube",
+       "url": "https://www.youtube.com/watch?v=e67Qtn_3hkc"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Blondie's new album",
+     "line": "February 26: the band Blondie has a new album",
+     "why": "The US band Blondie plans to release its album High Noon on February 26.",
+     "links": [
+      {
+       "name": "Official Charts",
+       "url": "https://www.officialcharts.com/chart-news/new-album-releases-2027/"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "group": "world",
+     "main": false,
+     "place": "",
+     "short": "Oswald comes to Disney+",
+     "line": "February 17: the series Oswald starts on Disney+",
+     "why": "The new series Oswald is set to start on the streaming service Disney+ on February 17.",
+     "links": [
+      {
+       "name": "YouTube",
+       "url": "https://www.youtube.com/watch?v=RUEoBAXjhls"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "group": "ukraine",
+     "main": true,
+     "place": "",
+     "short": "War enters year six",
+     "line": "February 24: the full war in Ukraine is five years old",
+     "why": "Russia began its full attack on Ukraine on February 24, 2022. On that day the war enters its sixth year.",
+     "links": [
+      {
+       "name": "Israel Hayom",
+       "url": "https://www.israelhayom.com/2026/12/21/will-the-war-in-ukraine-end-in-2027/"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "group": "ukraine",
+     "main": false,
+     "place": "",
+     "short": "Gripen jets due in Ukraine",
+     "line": "February: Ukraine expects Swedish fighter jets",
+     "why": "President Zelensky says Ukraine expects Swedish Gripen fighter jets in February, to help stop Russian glide bombs.",
+     "links": [
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/"
+      }
+     ]
+    }
+   ]
   }
  },
  "looks": {
@@ -9514,7 +9971,8 @@
   "2026-12-28": "tension",
   "2026-12-29": "globe",
   "2026-12-30": "cold",
-  "2026-12-31": "smoke"
+  "2026-12-31": "smoke",
+  "2027-01-01": "fireworks"
  },
  "questions": {
   "2026-12-26": {
@@ -9686,8 +10144,16 @@
    "a": "Yes, Russia and Ukraine have begun a two-day ceasefire, and Russia's Defense Ministry says its forces will observe it. The US military is monitoring it, and there were no immediate reports of breaches. It is short: it is due to end late on 1 January. The earlier Christmas truce saw reported violations, so nobody knows yet how well this one will hold."
   },
   "2027-01-01": {
-   "short": "Who will run the UN now?",
-   "a": "Catherine Pollard of Guyana is due to run the United Nations as caretaker secretary-general for two months from 1 January. The big powers on the Security Council, including the US, Russia and China, failed to agree on a successor to António Guterres in 11 test votes. Nobody knows yet who will get the job for good."
+   "short": "Will the US attack Iran?",
+   "a": "Not right now, says US President Donald Trump: he calls nothing imminent, but adds that Iran is misbehaving and that he would not announce a strike. US media reported that he discussed new attacks with his security team. Iran's foreign minister says his country is ready for war. Nobody knows yet what Trump will decide."
+  },
+  "2027-01-02": {
+   "short": "When is the next truce?",
+   "a": "The next truce between Russia and Ukraine is planned from January 6 to 8, for Orthodox Christmas. The New Year pause runs only until Saturday begins. Both sides accused each other of breaking the Christmas truce last week, and most short truces before have fallen apart. Nobody knows yet whether the next one will hold or lead to peace talks."
+  },
+  "2027-02": {
+   "short": "When is the Super Bowl?",
+   "a": "The Super Bowl in the US is set for Sunday, February 14, 2027, at SoFi Stadium in Inglewood, near Los Angeles, California. It is the final game of the NFL season and one of the most watched sports events in the United States. Which two teams will play is not known yet, because the season and the playoffs come first."
   }
  }
 }
