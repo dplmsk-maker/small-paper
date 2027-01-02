@@ -1,7 +1,7 @@
 {
  "stats": {
   "checked": "2027-01-02",
-  "at": "2027-01-02T06:45:00Z",
+  "at": "2027-01-02T18:45:00Z",
   "items": [
    {
     "group": "World",
@@ -294,27 +294,27 @@
    },
    {
     "group": "Crypto",
-    "value": "$46,899",
+    "value": "$47,418",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "move": "down",
-    "was": "$49,040"
+    "move": "up",
+    "was": "$46,899"
    },
    {
     "group": "Crypto",
-    "value": "$1,525",
+    "value": "$1,512",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
     "move": "down",
-    "was": "$1,615"
+    "was": "$1,525"
    },
    {
     "group": "Crypto",
-    "value": "$1.8 trillion",
+    "value": "$1.7 trillion",
     "label": "all crypto together",
     "url": "https://www.coingecko.com/en/charts",
     "move": "down",
-    "was": "$1.9 trillion"
+    "was": "$1.8 trillion"
    },
    {
     "group": "Crypto",
@@ -372,7 +372,7 @@
   "2026-12-30": "Kyiv loses power before New Year truce",
   "2026-12-31": "New Year truce begins in Ukraine",
   "2027-01-01": "Avalanches kill 72 in Indian Kashmir",
-  "2027-01-02": "US and Israel strike Iran again"
+  "2027-01-02": "US says strikes killed Iran's leader"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -412,7 +412,7 @@
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
   "2027-01-01": "A heavy New Year's Day brings loss in Asia and Gaza. Two avalanches in Indian Kashmir leave 72 people dead. Health officials say Israeli strikes kill 18 people in Gaza. In Kyiv, a tower block fire takes three lives. A storm cuts power to 550,000 French homes. China proposes strict rules for AI.",
-  "2027-01-02": "A grim war day begins. The US and Israel strike Iran again, and Iran fires back at Gulf states, hitting a school in Doha. Ukraine's New Year truce ends, and Russian strikes hurt people in Sumy and Zaporizhzhia. Turkey offers to help restart talks. Tehran warns more strikes are coming. Trump says it is not over."
+  "2027-01-02": "A grim day of war ends with a huge claim. The US and Israel say their strikes killed Iran's leader, Mojtaba Khamenei. Iran's Guards deny it. Iran reports at least 97 dead, and attacks in Iraq kill 42. In Bangladesh, clashes kill nine. There is some hope for families: Ukraine and Russia plan to swap 500 prisoners each."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -447,7 +447,7 @@
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
   "2026-12": "2027-01-01T06:47:00Z",
-  "2027-01": "2027-01-02T06:45:00Z",
+  "2027-01": "2027-01-02T18:45:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2027-01-01T06:47:00Z",
@@ -458,11 +458,79 @@
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
   "2027-01-01": "2027-01-02T06:45:00Z",
-  "2027-01-02": "2027-01-02T14:44:00Z",
+  "2027-01-02": "2027-01-02T18:45:00Z",
   "2027-02": "2027-01-01T06:47:00Z",
-  "2027-01-03": "2027-01-02T06:45:00Z"
+  "2027-01-03": "2027-01-02T18:45:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T18:45:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Attacks in Iraq kill 42",
+   "line": "Attacks across Iraq kill at least 42 people.",
+   "why": "Iraq's army says attacks in 10 provinces killed at least 42 people and wounded 165. The violence came as the US-Israeli war on Iran resumed, and Iraq has closed its airspace for 24 hours.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T18:45:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Nine die in Bangladesh clashes",
+   "line": "Nine people die in clashes in Bangladesh.",
+   "why": "Police in Bangladesh say at least nine people died as supporters of ousted leader Sheikh Hasina clashed with security forces in Gopalganj. The government says officers were attacked first.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T18:45:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "New prisoner swap set",
+   "line": "Ukraine and Russia plan to swap 500 prisoners each.",
+   "why": "Ukraine's top negotiator says Ukraine and Russia agreed to swap 500 prisoners of war each. The exchange is set, for now, for January 7.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-russia-may-conduct-500-for-500-pow-exchange-on-jan-7-kyivs-negotiator-says/"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T18:45:00Z",
+   "n": 4,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "Anthropic says sorry",
+   "line": "US AI firm Anthropic says sorry over user data.",
+   "why": "US company Anthropic, maker of the Claude AI, admits it sent some users' chat titles and page addresses to a fraud-checking firm. Its technology chief apologized.",
+   "links": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/"
+    }
+   ]
+  },
   {
    "day": "2027-01-02",
    "at": "2027-01-02T14:44:00Z",
@@ -576,17 +644,17 @@
    "group": "world",
    "main": true,
    "place": "",
-   "short": "US and Israel hit Iran",
-   "line": "The US and Israel attack Iran again; Iran fires back.",
-   "why": "The US and Israel launched new strikes on Iran on Saturday, and Iran fired missiles at Israel. President Trump says Iran's supreme leader may be dead, but this is not confirmed.",
+   "short": "Iran leader 'killed'",
+   "line": "US and Israel say they killed Iran's top leader.",
+   "why": "The US and Israel say Saturday's strikes killed Iran's supreme leader, Mojtaba Khamenei. Iran's Revolutionary Guards deny it. Iran fired back at Israel and Gulf states, and its official toll is at least 97 dead.",
    "links": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+     "name": "PBS News",
+     "url": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf"
     },
     {
      "name": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172"
+     "url": "https://www.abc.net.au/news/2027-01-03/donald-trump-says-iran-supreme-leader-khamenei-killed/107551798"
     }
    ]
   },
@@ -667,7 +735,7 @@
    "at": "2027-01-02T06:45:00Z",
    "n": 6,
    "group": "ai",
-   "main": true,
+   "main": false,
    "place": "",
    "short": "SK hynix: change faster",
    "line": "A Korean chip maker's boss says it must change faster.",
@@ -7693,7 +7761,7 @@
  },
  "tomorrow": {
   "day": "2027-01-03",
-  "text": "Sunday brings politics and sport. Iran's leaders are under close watch after the strikes. A new US Congress takes over, with Democrats in control. Venezuela marks a year since the US operation against Maduro. London is due to see the darts final, and at night a meteor shower may light the sky.",
+  "text": "Sunday mixes big politics with sport and the night sky. The world waits for proof of what happened to Iran's supreme leader. Democrats take control of the US Congress. Venezuela marks a year since the US removed Maduro. London is due to see the darts final, and later that night a meteor shower may light up the sky.",
   "picks": {
    "music": {
     "short": "Sky Full Of Stars",
@@ -7707,6 +7775,13 @@
     "about": "A new version of the beach lifeguard series Baywatch is expected on Fox on January 3. The names in its teaser include Stephen Amell and Shay Mitchell.",
     "by": "FOX",
     "url": "https://www.youtube.com/watch?v=ojBcQO3XGvQ"
+   },
+   "video": {
+    "short": "NASA's January sky",
+    "title": "What's Up: January 2027 Skywatching Tips from NASA, expected",
+    "about": "NASA's Jet Propulsion Laboratory shares its skywatching tips for January 2027. It is a handy guide before the Quadrantid meteor shower that peaks on Sunday night.",
+    "by": "NASA JPL",
+    "url": "https://www.youtube.com/watch?v=B6NBQfMWEek"
    }
   },
   "items": [
@@ -7991,8 +8066,8 @@
    "text": "Avalanches in Kashmir leave 72 dead. Israeli strikes kill 18 in Gaza, a Kyiv tower fire kills three, and China drafts a strict law to control AI."
   },
   "2027-01-02": {
-   "topics": "Iran strikes, Ukraine truce",
-   "text": "The US and Israel strike Iran again, and Iran hits Gulf states, a Doha school among them. Ukraine's New Year truce ends with Russian strikes."
+   "topics": "Khamenei killed, Iran strikes",
+   "text": "The US and Israel say strikes killed Iran's leader Mojtaba Khamenei. Iraq counts 42 dead, and Ukraine and Russia plan a new prisoner swap."
   },
   "2027-02": {
    "topics": "Super Bowl, ski worlds, eclipse",
@@ -9281,8 +9356,8 @@
    ]
   },
   "2027-01": {
-   "head": "New strikes on Iran open January",
-   "text": "January opens with new war. The US and Israel strike Iran again, and Iran fires back. In Ukraine, a New Year truce ends, and another is planned. Catherine Pollard becomes the first woman to lead the UN. Still ahead are the CES tech show, Nigeria's vote on January 16 and a big meeting in Davos.",
+   "head": "US says it killed Iran's leader",
+   "text": "January opens with war. The US and Israel strike Iran again and say they killed its supreme leader, which Iran's Guards deny. Iran fires back. In Ukraine, a New Year truce ends, and another is planned. Catherine Pollard is the first woman to lead the UN. Still ahead are the CES tech show, Nigeria's vote and a big meeting in Davos.",
    "picks": {
     "video": {
      "short": "Blood and Bone, trailer",
@@ -9308,6 +9383,26 @@
    "items": [
     {
      "n": 1,
+     "group": "world",
+     "main": true,
+     "place": "",
+     "short": "Iran leader 'killed'",
+     "line": "US and Israel say they killed Iran's top leader.",
+     "why": "The US and Israel say Saturday's strikes killed Iran's supreme leader, Mojtaba Khamenei. Iran's Revolutionary Guards deny it. Iran fired back at Israel and Gulf states, and its official toll is at least 97 dead.",
+     "links": [
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/world/u-s-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf"
+      },
+      {
+       "name": "ABC News Australia",
+       "url": "https://www.abc.net.au/news/2027-01-03/donald-trump-says-iran-supreme-leader-khamenei-killed/107551798"
+      }
+     ],
+     "from": "2027-01-02"
+    },
+    {
+     "n": 2,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -9322,22 +9417,6 @@
       {
        "name": "PBS News",
        "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-enter-48-hour-new-years-ceasefire-swap-hundreds-more-prisoners"
-      }
-     ],
-     "from": "2027-01-01"
-    },
-    {
-     "n": 2,
-     "group": "world",
-     "main": false,
-     "place": "",
-     "short": "US taxes copper imports",
-     "line": "A new US tax on copper from abroad starts",
-     "why": "The US now has a 15% tariff on refined copper from other countries, and it is to double in 2028. Copper is used in wires, homes and the data centres behind AI.",
-     "links": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
       }
      ],
      "from": "2027-01-01"
@@ -9361,7 +9440,7 @@
     {
      "n": 4,
      "group": "world",
-     "main": true,
+     "main": false,
      "place": "United States",
      "short": "A new US Congress",
      "line": "The new US Congress starts work under the Democrats",
@@ -10639,8 +10718,8 @@
    "a": "Very bad: officials in India say two avalanches in Indian-administered Kashmir killed 72 people this week. Most died in Gund Gul Sheikh village and 13 in nearby Abdulahan, both remote mountain places that were cut off. Some people are still missing, and the exact date of the Abdulahan slide is not yet confirmed."
   },
   "2027-01-02": {
-   "short": "Why did the US strike Iran?",
-   "a": "The US and President Trump say Iran is again seeking nuclear weapons, plotting against Americans and threatening ships in the Strait of Hormuz. Iran denies it wants nuclear weapons. Israel joined the strikes, and Iran fired missiles at Israel. It is not yet known whether Iran's supreme leader survived or how far the fighting will go."
+   "short": "Was Khamenei killed?",
+   "a": "The United States and Israel say yes: Iran's supreme leader, Mojtaba Khamenei, died in Saturday's strikes. Iran's Revolutionary Guards deny it, and Iran's foreign minister has said he is alive. The strikes are part of a war over Iran that Trump says will go on. Independent proof has not yet been shown."
   },
   "2027-02": {
    "short": "When is the Super Bowl?",
