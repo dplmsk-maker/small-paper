@@ -412,7 +412,7 @@
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
   "2027-01-01": "A heavy New Year's Day brings loss in Asia and Gaza. Two avalanches in Indian Kashmir leave 72 people dead. Health officials say Israeli strikes kill 18 people in Gaza. In Kyiv, a tower block fire takes three lives. A storm cuts power to 550,000 French homes. China proposes strict rules for AI.",
-  "2027-01-02": "A heavy war-news day begins. The US and Israel strike Iran again, and Iran fires missiles back at Gulf countries. Pakistan's national airline halts UAE flights until midnight. In Ukraine, the New Year truce ends, and a strike on Sumy injures 13 people. In Colombia, an air strike on a drug gang kills 31 people."
+  "2027-01-02": "A grim war day begins. The US and Israel strike Iran again, and Iran fires back at Gulf states, hitting a school in Doha. Ukraine's New Year truce ends, and Russian strikes hurt people in Sumy and Zaporizhzhia. Turkey offers to help restart talks. Tehran warns more strikes are coming. Trump says it is not over."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -458,11 +458,79 @@
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
   "2027-01-01": "2027-01-02T06:45:00Z",
-  "2027-01-02": "2027-01-02T10:44:00Z",
+  "2027-01-02": "2027-01-02T14:44:00Z",
   "2027-02": "2027-01-01T06:47:00Z",
   "2027-01-03": "2027-01-02T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T14:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Oil may hit $100 a barrel",
+   "line": "Oil could hit $100 a barrel after strikes on Iran",
+   "why": "Brent oil ended 2026 at $90.33 a barrel. Analysts say a jump to about $100 is plausible, depending on how Iran's retaliation hits supply.",
+   "links": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2027/01/02/oil-could-return-to-us-100-after-new-strikes-on-iran-analysts-warn"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T14:44:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Zelensky and Trump talk",
+   "line": "Zelensky talks to Trump about a new ceasefire with Russia",
+   "why": "Zelensky said he spoke to Trump on January 2 about a third ceasefire, which is set for January 5 to 7. They also discussed a shortage of Ukrainian air defence interceptors.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T14:44:00Z",
+   "n": 3,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Turkey offers to help talks",
+   "line": "Turkey offers to help restart talks on the Iran war",
+   "why": "Turkey's foreign minister Hakan Fidan told Iran's foreign minister that Ankara is ready to help restart diplomacy. Iran's health ministry says the US and Israeli attacks killed nearly 100 people.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T14:44:00Z",
+   "n": 4,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Iran drone hits Doha school",
+   "line": "Iranian drone hits a school in Doha, Qatar says",
+   "why": "Qatar says an Iranian drone hit the Awsaj Academy, a school for students with mild to moderate learning needs. Qatar calls it a dangerous pattern of attacks on civilian sites.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha"
+    }
+   ]
+  },
   {
    "day": "2027-01-02",
    "at": "2027-01-02T10:44:00Z",
@@ -7924,7 +7992,7 @@
   },
   "2027-01-02": {
    "topics": "Iran strikes, Ukraine truce",
-   "text": "The US and Israel strike Iran again and Iran hits Gulf states. Ukraine's New Year truce ends, and Colombia's air strike kills 31."
+   "text": "The US and Israel strike Iran again, and Iran hits Gulf states, a Doha school among them. Ukraine's New Year truce ends with Russian strikes."
   },
   "2027-02": {
    "topics": "Super Bowl, ski worlds, eclipse",
