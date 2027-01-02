@@ -1,7 +1,7 @@
 {
  "stats": {
-  "checked": "2027-01-01",
-  "at": "2027-01-01T18:45:00Z",
+  "checked": "2027-01-02",
+  "at": "2027-01-02T06:45:00Z",
   "items": [
    {
     "group": "World",
@@ -116,11 +116,11 @@
    },
    {
     "group": "AI",
-    "value": "$3.4 trillion",
+    "value": "$3.2 trillion",
     "label": "value of Nvidia, AI chips",
     "url": "https://companiesmarketcap.com/nvidia/marketcap/",
-    "move": "up",
-    "was": "$3.38 trillion"
+    "move": "down",
+    "was": "$3.4 trillion"
    },
    {
     "group": "AI",
@@ -286,27 +286,27 @@
    },
    {
     "group": "Economy",
-    "value": "$3,574",
+    "value": "$3,575",
     "label": "ounce of gold",
     "url": "https://www.kitco.com/charts/gold?EdNo=237",
     "move": "up",
-    "was": "$3,554"
+    "was": "$3,574"
    },
    {
     "group": "Crypto",
-    "value": "$49,040",
+    "value": "$46,899",
     "label": "bitcoin",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
     "move": "down",
-    "was": "$49,084"
+    "was": "$49,040"
    },
    {
     "group": "Crypto",
-    "value": "$1,615",
+    "value": "$1,525",
     "label": "ether",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "move": "up",
-    "was": "$1,579"
+    "move": "down",
+    "was": "$1,615"
    },
    {
     "group": "Crypto",
@@ -318,19 +318,19 @@
    },
    {
     "group": "Crypto",
-    "value": "$61",
+    "value": "$58",
     "label": "solana",
     "url": "https://www.coingecko.com/en/coins/solana",
-    "move": "up",
-    "was": "$59"
+    "move": "down",
+    "was": "$61"
    },
    {
     "group": "Crypto",
-    "value": "19 of 100",
+    "value": "12 of 100",
     "label": "fear and greed index",
     "url": "https://alternative.me/crypto/fear-and-greed-index/",
-    "move": "up",
-    "was": "10 of 100"
+    "move": "down",
+    "was": "19 of 100"
    }
   ]
  },
@@ -371,7 +371,8 @@
   "2026-12-29": "UN chief condemns US strikes on Cuba",
   "2026-12-30": "Kyiv loses power before New Year truce",
   "2026-12-31": "New Year truce begins in Ukraine",
-  "2027-01-01": "Avalanches kill 72 in Indian Kashmir"
+  "2027-01-01": "Avalanches kill 72 in Indian Kashmir",
+  "2027-01-02": "US and Israel strike Iran again"
  },
  "days": {
   "2026-12-25": "A sad Christmas. In Kinshasa, families mourn 115 people killed by floods this week. In Nigeria, 19 people die in a crush at a charity event. Drones hurt three people near Kherson, and Ukraine's truce ends late in the evening. Finland says it probably shot down a Russian missile. The Pope puts people before money and AI.",
@@ -410,7 +411,8 @@
   "2026-12-29": "A day of sharp words. At the UN, Secretary-General Guterres says the US strikes on Cuba broke international law. Washington defends them, and Russia and China condemn them. Bangladesh protests to India over Sheikh Hasina. Scientists link 19 of 24 studied extremes to warming. In Mongolia, an 11-year-old boy becomes the Buddhist spiritual leader.",
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
-  "2027-01-01": "A heavy New Year's Day brings loss in Asia and Gaza. Two avalanches in Indian Kashmir leave 72 people dead. Health officials say Israeli strikes kill 18 people in Gaza. In Kyiv, a tower block fire takes three lives. China proposes strict rules for AI. Britain counts the fewest Channel boat arrivals in six years."
+  "2027-01-01": "A heavy New Year's Day brings loss in Asia and Gaza. Two avalanches in Indian Kashmir leave 72 people dead. Health officials say Israeli strikes kill 18 people in Gaza. In Kyiv, a tower block fire takes three lives. A storm cuts power to 550,000 French homes. China proposes strict rules for AI.",
+  "2027-01-02": "A day of war news begins. The US and Israel strike Iran again, and Iran fires missiles back at Israel. In Ukraine, the New Year truce is over, and a strike on Sumy hurts 11 people. Floods in Uruguay drive 2,879 people from home. The next Ukraine truce is planned for January 5 to 7."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -445,7 +447,7 @@
   "2026-11-26": "2026-12-25T18:19:00Z",
   "2026-12-26": "2026-12-27T06:46:00Z",
   "2026-12": "2027-01-01T06:47:00Z",
-  "2027-01": "2027-01-01T18:45:00Z",
+  "2027-01": "2027-01-02T06:45:00Z",
   "2026-11": "2026-12-25T18:19:00Z",
   "2026-10": "2026-12-25T18:19:00Z",
   "2027": "2027-01-01T06:47:00Z",
@@ -455,11 +457,156 @@
   "2026-12-29": "2026-12-30T06:46:00Z",
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
-  "2027-01-01": "2027-01-01T18:45:00Z",
-  "2027-01-02": "2027-01-01T18:45:00Z",
-  "2027-02": "2027-01-01T06:47:00Z"
+  "2027-01-01": "2027-01-02T06:45:00Z",
+  "2027-01-02": "2027-01-02T06:45:00Z",
+  "2027-02": "2027-01-01T06:47:00Z",
+  "2027-01-03": "2027-01-02T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 1,
+   "group": "world",
+   "main": true,
+   "place": "",
+   "short": "US and Israel hit Iran",
+   "line": "The US and Israel attack Iran again; Iran fires back.",
+   "why": "The US and Israel launched new strikes on Iran on Saturday, and Iran fired missiles at Israel. President Trump says Iran's supreme leader may be dead, but this is not confirmed.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+     "name": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 2,
+   "group": "ukraine",
+   "main": true,
+   "place": "",
+   "short": "New Year truce is over",
+   "line": "Ukraine's truce ends without any mass Russian attack.",
+   "why": "The 48-hour New Year truce in Ukraine ended without major long-range strikes. Ukraine's army still counts 9,775 Russian violations and 16 civilians killed. Russia also accused Ukraine of breaking it.",
+   "links": [
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 3,
+   "group": "ukraine",
+   "main": false,
+   "place": "",
+   "short": "Strike on Sumy flats hurts 11",
+   "line": "A Russian strike on a block of flats in Sumy hurts 11.",
+   "why": "A Russian strike hit a nine-storey block of flats in Sumy, Ukraine, overnight. Rescuers say 11 people are hurt, including two children, and 54 were brought to safety.",
+   "links": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4201082-injury-toll-from-russian-strike-on-apartment-building-in-sumy-rises-to-11.html"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 4,
+   "group": "climate",
+   "main": true,
+   "place": "",
+   "short": "Floods in Uruguay",
+   "line": "Floods force 2,900 people from their homes in Uruguay.",
+   "why": "Heavy rain in Uruguay has driven 2,879 people from their homes, most of them in Artigas. Two people died in Salto. Officials warn that El Niño could bring more floods.",
+   "links": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2027/01/02/uruguay-floods-leave-nearly-2-900-displaced-and-two-dead"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 5,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Uganda moves hill villagers",
+   "line": "Uganda wants people to leave slopes where land slides.",
+   "why": "Uganda wants thousands of people to leave Mount Elgon, where landslides destroy homes. Each household is offered about $4,900, which many residents say is too little to start again.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 6,
+   "group": "ai",
+   "main": true,
+   "place": "",
+   "short": "SK hynix: change faster",
+   "line": "A Korean chip maker's boss says it must change faster.",
+   "why": "The head of SK hynix, a South Korean maker of memory chips for AI, told staff the company must change faster than AI changes the world. He wants more research and faster hiring.",
+   "links": [
+    {
+     "name": "Korea Herald",
+     "url": "https://www.koreaherald.com/article/10986186"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 7,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Maduro planned to fire deputy",
+   "line": "A report says Venezuela's Maduro planned to fire his deputy.",
+   "why": "Venezuela's Nicolás Maduro planned to fire Vice-President Delcy Rodríguez just before a US operation removed him in January 2026, El País reports, citing two sources close to her.",
+   "links": [
+    {
+     "name": "MercoPress",
+     "url": "https://en.mercopress.com/2027/01/02/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-operation-that-ousted-him"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-01",
+   "at": "2027-01-02T06:45:00Z",
+   "n": 8,
+   "group": "climate",
+   "main": false,
+   "place": "",
+   "short": "Storm Eric cuts French power",
+   "line": "A storm leaves 550,000 homes in France without power.",
+   "why": "Storm Eric hit France with strong winds, heavy rain and snow. More than 550,000 homes lost power and at least three people were hurt, two of them seriously.",
+   "links": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+    }
+   ]
+  },
   {
    "day": "2027-01-01",
    "at": "2027-01-01T18:45:00Z",
@@ -7414,18 +7561,14 @@
     "by": "Netflix",
     "url": "https://www.youtube.com/watch?v=OCdw-QVXUbU"
    }
-  }
- },
- "tomorrow": {
-  "day": "2027-01-02",
-  "text": "A day of sport follows the holiday. In England, Arsenal, Liverpool and Manchester United are due to play. In London, darts players meet in the world semi-finals. In the US, two NFL games and more college bowls are planned. The New Year truce in Ukraine is over, and the next one is planned for January 6.",
-  "picks": {
+  },
+  "2027-01-02": {
    "video": {
-    "short": "Darts evening highlights",
-    "title": "Expected: A marathon session, darts world championship day 17 highlights",
+    "short": "Darts final four",
+    "title": "Final Four Confirmed, darts highlights",
+    "about": "Highlights from day 18 of the World Darts Championship, posted by the Professional Darts Corporation. They show how the final four were decided, ahead of the semi-finals and the final.",
     "by": "Professional Darts Corporation",
-    "url": "https://www.youtube.com/watch?v=oqu05dTlwHs",
-    "about": "The Professional Darts Corporation shows the best moments of one long evening at the World Darts Championship in London. It is a good warm-up for the semi-finals on Saturday."
+    "url": "https://www.youtube.com/watch?v=XKg5eP5A3mM"
    },
    "music": {
     "short": "We Are The Champions",
@@ -7440,35 +7583,54 @@
     "by": "NBC",
     "url": "https://www.youtube.com/watch?v=oDIRMsrnAEU"
    }
+  }
+ },
+ "tomorrow": {
+  "day": "2027-01-03",
+  "text": "Sunday brings politics and sport. Iran's leaders are under close watch after the strikes. A new US Congress takes over, with Democrats in control. Venezuela marks a year since the US operation against Maduro. London is due to see the darts final, and at night a meteor shower may light the sky.",
+  "picks": {
+   "music": {
+    "short": "Sky Full Of Stars",
+    "title": "Expected: A Sky Full Of Stars",
+    "about": "A Sky Full Of Stars is a song by the British band Coldplay, shown here in its official video. It suits a night when a meteor shower may fill the sky.",
+    "url": "https://www.youtube.com/watch?v=VPRjCeoBqrI"
+   },
+   "release": {
+    "short": "Baywatch, new series",
+    "title": "Expected: Baywatch",
+    "about": "A new version of the beach lifeguard series Baywatch is expected on Fox on January 3. The names in its teaser include Stephen Amell and Shay Mitchell.",
+    "by": "FOX",
+    "url": "https://www.youtube.com/watch?v=ojBcQO3XGvQ"
+   }
   },
   "items": [
    {
     "n": 1,
-    "group": "ukraine",
+    "group": "world",
     "main": true,
     "place": "",
-    "short": "New Year truce runs out",
-    "line": "The New Year truce in Ukraine is over",
-    "why": "The 48-hour New Year truce between Russia and Ukraine runs out as Saturday begins. Another one is planned from January 6 to 8, for Orthodox Christmas.",
+    "short": "Iran waits for answers",
+    "line": "The fate of Iran's supreme leader may become clearer.",
+    "why": "President Trump says it may be known within 24 to 48 hours from Saturday whether US and Israeli strikes killed Iran's supreme leader, Mojtaba Khamenei.",
     "links": [
      {
-      "name": "ABC News Australia",
-      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+      "name": "MercoPress",
+      "url": "https://en.mercopress.com/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran-targeting-supreme-leader"
      }
     ]
    },
    {
     "n": 2,
     "group": "world",
-    "main": true,
+    "main": false,
     "place": "",
-    "short": "Big English matches",
-    "line": "Arsenal, Liverpool and Man United play in England",
-    "why": "In England's Premier League, Manchester United visit Brighton, Arsenal host Ipswich and Liverpool host Coventry. Bournemouth and Aston Villa play the late game.",
+    "short": "New US Congress takes over",
+    "line": "Democrats take control of the US Congress on Sunday.",
+    "why": "A new US Congress takes over on Sunday, January 3. The Democrats take control from the Republicans after winning the November midterm elections.",
     "links": [
      {
-      "name": "Betfred",
-      "url": "https://insights.betfred.com/football/fixtures/02-01-2027/"
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172"
      }
     ]
    },
@@ -7477,13 +7639,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Darts semi-finals in London",
-    "line": "London hosts the darts world semi-finals",
-    "why": "The World Darts Championship in London reaches its semi-finals on Saturday evening at Alexandra Palace.",
+    "short": "A year after Maduro's capture",
+    "line": "Venezuela marks a year since the US removed Maduro.",
+    "why": "Sunday is one year since a US military operation removed Venezuela's Nicolás Maduro from power on January 3, 2026. He is in custody and faces charges.",
     "links": [
      {
-      "name": "Ticket-Compare",
-      "url": "https://ticket-compare.com/2026-27-paddy-power-world-darts-championship-evening-session-2x-semi-finals-matches-alexandra-palace-evening-2-jan-2027-1636115"
+      "name": "MercoPress",
+      "url": "https://en.mercopress.com/2027/01/02/maduro-was-set-to-remove-delcy-rodriguez-two-days-after-the-operation-that-ousted-him"
      }
     ]
    },
@@ -7492,13 +7654,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Two NFL games on Saturday",
-    "line": "In the US, two NFL games are on Saturday",
-    "why": "The US football league NFL plays two games on Saturday in week 17, shown on NBC and Peacock. The Kansas City Chiefs are due to play at the Los Angeles Chargers.",
+    "short": "Darts world final in London",
+    "line": "London is due to see the world darts final.",
+    "why": "The World Darts Championship final is planned for Sunday at Alexandra Palace in London, for the first time in the Great Hall with more than 5,200 seats.",
     "links": [
      {
-      "name": "NBC Sports",
-      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/nbc-peacock-will-broadcast-week-17-doubleheader-on-saturday-january-2"
+      "name": "Sky Sports",
+      "url": "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time"
      }
     ]
    },
@@ -7507,13 +7669,13 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "More college bowl games",
-    "line": "In the US, college teams play more bowl games",
-    "why": "US college football goes on with several bowl games on Saturday. Oklahoma meets Wisconsin in the Citrus Bowl, and Iowa State meets LSU in the Liberty Bowl.",
+    "short": "Man City play Tottenham",
+    "line": "Two big football matches are planned in England.",
+    "why": "In England's Premier League on Sunday, Chelsea are due to play Newcastle and Manchester City are due to play Tottenham.",
     "links": [
      {
-      "name": "Deseret News",
-      "url": "https://www.deseret.com/sports/2026/12/27/sports-on-the-air-heres-what-games-are-on-tv-and-radio-for-the-week-of-dec-27-jan-2/"
+      "name": "Football Web Pages",
+      "url": "https://www.footballwebpages.co.uk/premier-league/20270103"
      }
     ]
    },
@@ -7522,13 +7684,28 @@
     "group": "world",
     "main": false,
     "place": "",
-    "short": "Junior ice hockey last eight",
-    "line": "Young ice hockey teams play quarter-finals",
-    "why": "The world junior ice hockey championship reaches the last eight, with four quarter-final games on Saturday.",
+    "short": "Meteor shower may light sky",
+    "line": "A meteor shower peaks; Europe may see it best.",
+    "why": "The Quadrantid meteor shower is due to peak around 03:30 UTC on January 4. At best it can show over 100 meteors an hour, and Europe is well placed before dawn.",
     "links": [
      {
-      "name": "Deseret News",
-      "url": "https://www.deseret.com/sports/2026/12/27/sports-on-the-air-heres-what-games-are-on-tv-and-radio-for-the-week-of-dec-27-jan-2/"
+      "name": "EarthSky",
+      "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/"
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "group": "world",
+    "main": false,
+    "place": "",
+    "short": "Baywatch returns on TV",
+    "line": "A new Baywatch series is due on US television.",
+    "why": "A new version of the series Baywatch is due to premiere on Fox in the US on Sunday evening, after the American football games.",
+    "links": [
+     {
+      "name": "TVLine",
+      "url": "https://www.tvline.com/2350915/january-2027-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/"
      }
     ]
    }
@@ -7708,12 +7885,16 @@
    "text": "Avalanches in Kashmir leave 72 dead. Israeli strikes kill 18 in Gaza, a Kyiv tower fire kills three, and China drafts a strict law to control AI."
   },
   "2027-01-02": {
-   "topics": "Premier League, darts semi-finals",
-   "text": "Premier League games, the darts world semi-finals and NFL football fill Saturday, as Ukraine's New Year truce runs out before the next one on January 6."
+   "topics": "Iran strikes, Ukraine truce",
+   "text": "The US and Israel strike Iran again and Iran fires missiles at Israel. Ukraine's New Year truce ends, and floods hit Uruguay."
   },
   "2027-02": {
    "topics": "Super Bowl, ski worlds, eclipse",
    "text": "What to expect in February 2027: the Super Bowl, ski and biathlon world titles, a solar eclipse and five years of full war in Ukraine."
+  },
+  "2027-01-03": {
+   "topics": "Iran leader, darts final",
+   "text": "On January 3: news of Iran's leader is awaited, a new US Congress takes over, London hosts the darts final and meteors may fill the night sky."
   }
  },
  "months": {
@@ -8994,8 +9175,8 @@
    ]
   },
   "2027-01": {
-   "head": "Ukraine truce opens the new year",
-   "text": "January opens with a truce in Ukraine and new rules in many places. Catherine Pollard becomes the first woman to lead the UN. A US tariff on copper starts. Trump says no attack on Iran is imminent. Still ahead are a second truce, the CES tech show, Nigeria's vote on January 16 and a big meeting in Davos.",
+   "head": "New strikes on Iran open January",
+   "text": "January opens with new war. The US and Israel strike Iran again, and Iran fires back. In Ukraine, a New Year truce ends, and another is planned. Catherine Pollard becomes the first woman to lead the UN. Still ahead are the CES tech show, Nigeria's vote on January 16 and a big meeting in Davos.",
    "picks": {
     "video": {
      "short": "Blood and Bone, trailer",
@@ -9021,26 +9202,6 @@
    "items": [
     {
      "n": 1,
-     "group": "world",
-     "main": false,
-     "place": "",
-     "short": "No Iran strike for now",
-     "line": "Trump says no new attack on Iran is about to happen",
-     "why": "US President Donald Trump says there is \"nothing imminent\" about new strikes on Iran. Hours before, Iran's foreign minister said his country is ready to go back to war.",
-     "links": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
-      },
-      {
-       "name": "Dawn",
-       "url": "https://www.dawn.com/news/2055145/iran-ready-for-war-as-trump-weighs-fresh-strikes"
-      }
-     ],
-     "from": "2027-01-01"
-    },
-    {
-     "n": 2,
      "group": "ukraine",
      "main": false,
      "place": "",
@@ -9060,7 +9221,7 @@
      "from": "2027-01-01"
     },
     {
-     "n": 3,
+     "n": 2,
      "group": "world",
      "main": false,
      "place": "",
@@ -9076,7 +9237,7 @@
      "from": "2027-01-01"
     },
     {
-     "n": 4,
+     "n": 3,
      "group": "world",
      "main": false,
      "place": "",
@@ -9092,7 +9253,7 @@
      "from": "2027-01-01"
     },
     {
-     "n": 5,
+     "n": 4,
      "group": "world",
      "main": true,
      "place": "United States",
@@ -9111,7 +9272,7 @@
      ]
     },
     {
-     "n": 6,
+     "n": 5,
      "group": "ukraine",
      "main": true,
      "place": "Ukraine",
@@ -9126,7 +9287,7 @@
      ]
     },
     {
-     "n": 7,
+     "n": 6,
      "group": "ai",
      "main": true,
      "place": "United States",
@@ -9141,7 +9302,7 @@
      ]
     },
     {
-     "n": 8,
+     "n": 7,
      "group": "climate",
      "main": true,
      "place": "World",
@@ -9160,7 +9321,7 @@
      ]
     },
     {
-     "n": 9,
+     "n": 8,
      "group": "world",
      "main": false,
      "place": "World",
@@ -9179,7 +9340,7 @@
      ]
     },
     {
-     "n": 10,
+     "n": 9,
      "group": "world",
      "main": false,
      "place": "Europe",
@@ -9194,7 +9355,7 @@
      ]
     },
     {
-     "n": 11,
+     "n": 10,
      "group": "ukraine",
      "main": false,
      "place": "Europe",
@@ -9213,7 +9374,7 @@
      ]
     },
     {
-     "n": 12,
+     "n": 11,
      "group": "ai",
      "main": false,
      "place": "United States",
@@ -9228,7 +9389,7 @@
      ]
     },
     {
-     "n": 13,
+     "n": 12,
      "group": "world",
      "main": false,
      "place": "Germany",
@@ -9243,7 +9404,7 @@
      ]
     },
     {
-     "n": 14,
+     "n": 13,
      "group": "world",
      "main": false,
      "place": "Nigeria",
@@ -9258,7 +9419,7 @@
      ]
     },
     {
-     "n": 15,
+     "n": 14,
      "group": "world",
      "main": false,
      "place": "Switzerland",
@@ -9273,7 +9434,7 @@
      ]
     },
     {
-     "n": 16,
+     "n": 15,
      "group": "world",
      "main": false,
      "place": "Kyrgyzstan",
@@ -9288,7 +9449,7 @@
      ]
     },
     {
-     "n": 17,
+     "n": 16,
      "group": "world",
      "main": false,
      "place": "Germany",
@@ -10195,7 +10356,8 @@
   "2026-12-29": "globe",
   "2026-12-30": "cold",
   "2026-12-31": "smoke",
-  "2027-01-01": "smoke"
+  "2027-01-01": "smoke",
+  "2027-01-02": "storm"
  },
  "questions": {
   "2026-12-26": {
@@ -10371,12 +10533,16 @@
    "a": "Very bad: officials in India say two avalanches in Indian-administered Kashmir killed 72 people this week. Most died in Gund Gul Sheikh village and 13 in nearby Abdulahan, both remote mountain places that were cut off. Some people are still missing, and the exact date of the Abdulahan slide is not yet confirmed."
   },
   "2027-01-02": {
-   "short": "When is the next truce?",
-   "a": "The next truce between Russia and Ukraine is planned from January 6 to 8, for Orthodox Christmas. The New Year pause runs only until Saturday begins. Both sides accused each other of breaking the Christmas truce last week, and most short truces before have fallen apart. Nobody knows yet whether the next one will hold or lead to peace talks."
+   "short": "Why did the US strike Iran?",
+   "a": "The US and President Trump say Iran is again seeking nuclear weapons, plotting against Americans and threatening ships in the Strait of Hormuz. Iran denies it wants nuclear weapons. Israel joined the strikes, and Iran fired missiles at Israel. It is not yet known whether Iran's supreme leader survived or how far the fighting will go."
   },
   "2027-02": {
    "short": "When is the Super Bowl?",
    "a": "The Super Bowl in the US is set for Sunday, February 14, 2027, at SoFi Stadium in Inglewood, near Los Angeles, California. It is the final game of the NFL season and one of the most watched sports events in the United States. Which two teams will play is not known yet, because the season and the playoffs come first."
+  },
+  "2027-01-03": {
+   "short": "Is Iran's leader alive?",
+   "a": "It is not known yet whether Mojtaba Khamenei, Iran's supreme leader, is alive. US President Donald Trump says the strikes may have killed him and put the chance of success at about 50-50, maybe 70-30. He said the answer may come within 24 or 48 hours. Iran's fate under new attacks and its next answer are still open."
   }
  }
 }
