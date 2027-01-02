@@ -412,7 +412,7 @@
   "2026-12-30": "A tense day of strikes comes before a holiday truce. Russia hits Kyiv, injuring seven, and much of the city loses power. Kharkiv goes dark too. Cuba vows not to kneel before the US. In Spain, the king nominates Alberto Núñez Feijóo for prime minister. Russia and Ukraine each free 350 prisoners, who head home.",
   "2026-12-31": "The year ends with a pause and grief. A two-day truce starts in Ukraine, but many homes there have little power. An avalanche in Indian Kashmir kills at least 65 people. In Pakistan, attackers kill 18 soldiers. President Macron gives his last New Year speech in France. Then fireworks light up Sydney as the world greets 2027.",
   "2027-01-01": "A heavy New Year's Day brings loss in Asia and Gaza. Two avalanches in Indian Kashmir leave 72 people dead. Health officials say Israeli strikes kill 18 people in Gaza. In Kyiv, a tower block fire takes three lives. A storm cuts power to 550,000 French homes. China proposes strict rules for AI.",
-  "2027-01-02": "A day of war news begins. The US and Israel strike Iran again, and Iran fires missiles back at Israel. In Ukraine, the New Year truce is over, and a strike on Sumy hurts 11 people. Floods in Uruguay drive 2,879 people from home. The next Ukraine truce is planned for January 5 to 7."
+  "2027-01-02": "A heavy war-news day begins. The US and Israel strike Iran again, and Iran fires missiles back at Gulf countries. Pakistan's national airline halts UAE flights until midnight. In Ukraine, the New Year truce ends, and a strike on Sumy injures 13 people. In Colombia, an air strike on a drug gang kills 31 people."
  },
  "updated": {
   "2026-12-25": "2026-12-26T06:48:00Z",
@@ -458,11 +458,49 @@
   "2026-12-30": "2026-12-31T06:45:00Z",
   "2026-12-31": "2027-01-01T06:47:00Z",
   "2027-01-01": "2027-01-02T06:45:00Z",
-  "2027-01-02": "2027-01-02T06:45:00Z",
+  "2027-01-02": "2027-01-02T10:44:00Z",
   "2027-02": "2027-01-01T06:47:00Z",
   "2027-01-03": "2027-01-02T06:45:00Z"
  },
  "stories": [
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T10:44:00Z",
+   "n": 1,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Colombian air strike kills 31",
+   "line": "Colombia's president says an air strike killed 31 people.",
+   "why": "Colombian President Abelardo De la Espriella says an air strike hit a drug gang in La Guajira, killing at least 31. Two people were captured. Authorities are still identifying bodies.",
+   "links": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31"
+    }
+   ]
+  },
+  {
+   "day": "2027-01-02",
+   "at": "2027-01-02T10:44:00Z",
+   "n": 2,
+   "group": "world",
+   "main": false,
+   "place": "",
+   "short": "Gulf flights hit by Iran war",
+   "line": "Airlines cancel and delay flights to Gulf cities.",
+   "why": "Pakistan's PIA suspended flights to the UAE, Dammam and Riyadh until midnight on January 3. Iraq closed its airspace for 24 hours, and Dubai reported delays and cancellations after renewed US-Iran hostilities.",
+   "links": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east"
+    }
+   ]
+  },
   {
    "day": "2027-01-02",
    "at": "2027-01-02T06:45:00Z",
@@ -512,8 +550,8 @@
    "group": "ukraine",
    "main": false,
    "place": "",
-   "short": "Strike on Sumy flats hurts 11",
-   "line": "A Russian strike on a block of flats in Sumy hurts 11.",
+   "short": "Sumy strike hurts 13",
+   "line": "A Russian strike on a Sumy block of flats hurts 13.",
    "why": "A Russian strike hit a nine-storey block of flats in Sumy, Ukraine, overnight. Rescuers say 11 people are hurt, including two children, and 54 were brought to safety.",
    "links": [
     {
@@ -7886,7 +7924,7 @@
   },
   "2027-01-02": {
    "topics": "Iran strikes, Ukraine truce",
-   "text": "The US and Israel strike Iran again and Iran fires missiles at Israel. Ukraine's New Year truce ends, and floods hit Uruguay."
+   "text": "The US and Israel strike Iran again and Iran hits Gulf states. Ukraine's New Year truce ends, and Colombia's air strike kills 31."
   },
   "2027-02": {
    "topics": "Super Bowl, ski worlds, eclipse",
